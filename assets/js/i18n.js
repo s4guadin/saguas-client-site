@@ -1,0 +1,1124 @@
+/* SAGUAS Client — PT/EN interface switch. No dependencies. */
+(() => {
+  'use strict';
+
+  const STRINGS = [
+  [
+    "Pular para o conteúdo",
+    "Skip to content"
+  ],
+  [
+    "Início",
+    "Home"
+  ],
+  [
+    "Recursos",
+    "Features"
+  ],
+  [
+    "Galeria",
+    "Gallery"
+  ],
+  [
+    "Dúvidas",
+    "FAQ"
+  ],
+  [
+    "Comunidade",
+    "Community"
+  ],
+  [
+    "Baixar",
+    "Download"
+  ],
+  [
+    "Baixar agora",
+    "Download now"
+  ],
+  [
+    "Ver recursos",
+    "Explore features"
+  ],
+  [
+    "DDNet 20.2.1 · Cliente customizado",
+    "DDNet 20.2.1 · Custom client"
+  ],
+  [
+    "Leve sua",
+    "Take your"
+  ],
+  [
+    "experiência DDNet",
+    "DDNet experience"
+  ],
+  [
+    "mais longe.",
+    "further."
+  ],
+  [
+    "Editor de HUD, temas, perfis, ferramentas de treino e ajustes de jogabilidade em um cliente DDNet 20.2.1 — sem alterar o jogo, as regras ou o servidor.",
+    "HUD editor, themes, profiles, training tools and gameplay tweaks in a DDNet 20.2.1 client — without changing the game, the rules or the server."
+  ],
+  [
+    "Versão",
+    "Version"
+  ],
+  [
+    "Gratuito",
+    "Free"
+  ],
+  [
+    "— Menu principal",
+    "— Main menu"
+  ],
+  [
+    "Saguas · Entrada",
+    "Saguas · Input"
+  ],
+  [
+    "10 modos",
+    "10 modes"
+  ],
+  [
+    "em jogo",
+    "in game"
+  ],
+  [
+    "Plataforma",
+    "Platform"
+  ],
+  [
+    "Escopo",
+    "Scope"
+  ],
+  [
+    "Somente cliente",
+    "Client only"
+  ],
+  [
+    "Licença base",
+    "Base license"
+  ],
+  [
+    "Tudo que o cliente adiciona.",
+    "Everything the client adds."
+  ],
+  [
+    "Nada que muda o jogo.",
+    "Nothing that changes the game."
+  ],
+  [
+    "Recursos reais da versão 0.1.0, organizados por área. Tudo opcional, pensado para melhorar a experiência sem mudar as regras do DDNet.",
+    "Real features from version 0.1.0, organized by area. All optional, built to improve the experience without changing DDNet's rules."
+  ],
+  [
+    "Todos",
+    "All"
+  ],
+  [
+    "Jogabilidade",
+    "Gameplay"
+  ],
+  [
+    "Interface e HUD",
+    "Interface & HUD"
+  ],
+  [
+    "Customização",
+    "Customization"
+  ],
+  [
+    "Desempenho",
+    "Performance"
+  ],
+  [
+    "Ferramentas",
+    "Tools"
+  ],
+  [
+    "Modo foco",
+    "Focus mode"
+  ],
+  [
+    "Oculte chat, nomes, placar e HUD para focar na corrida, escolhendo o que fica visível. Você continua podendo digitar e receber mensagens normalmente.",
+    "Hide chat, names, scoreboard and HUD to focus on the run, choosing what stays visible. You can still type and receive messages normally."
+  ],
+  [
+    "Predefinição de antiping",
+    "Antiping preset"
+  ],
+  [
+    "Aplique uma predefinição competitiva de antiping com um clique e restaure os valores anteriores quando quiser.",
+    "Apply a competitive antiping preset in one click and restore your previous values whenever you want."
+  ],
+  [
+    "Editor de HUD",
+    "HUD editor"
+  ],
+  [
+    "Arraste os módulos, redimensione pelo canto, encaixe nas bordas ou no centro e redefina a disposição. Sua organização fica salva automaticamente.",
+    "Drag the modules, resize from the corner, snap to edges or center and reset the layout. Your arrangement is saved automatically."
+  ],
+  [
+    "7 elementos de HUD",
+    "7 HUD elements"
+  ],
+  [
+    "Marca d'água, relógio, velocidade, aviso de predição, cronômetro de corrida, combo de gancho e previsão de chegada — todos posicionáveis no editor e ativados de forma independente.",
+    "Watermark, clock, speed, prediction warning, run timer, hook combo and finish ETA — all positionable in the editor and toggled independently."
+  ],
+  [
+    "Indicador fora da tela",
+    "Off-screen indicator"
+  ],
+  [
+    "Uma seta aponta para a sua tee quando ela sai da câmera, com escala ajustável, distância opcional em tiles e opção de aparecer só em modos de corrida.",
+    "An arrow points to your tee when it leaves the camera, with adjustable scale, optional distance in tiles and an option to appear in race modes only."
+  ],
+  [
+    "Tee congelada e rastros",
+    "Frozen tee and trails"
+  ],
+  [
+    "Marca tees congeladas com um losango de gelo e desenha um rastro que desvanece atrás da sua própria tee, com duração configurável.",
+    "Marks frozen tees with an ice diamond and draws a fading trail behind your own tee, with a configurable duration."
+  ],
+  [
+    "Fontes do HUD",
+    "HUD fonts"
+  ],
+  [
+    "Escolha entre as fontes disponíveis no DDNet — DejaVu Sans, Glow Sans J Compressed Book e Source Han Sans — para deixar o HUD com o seu estilo.",
+    "Choose from the fonts available in DDNet — DejaVu Sans, Glow Sans J Compressed Book and Source Han Sans — to give the HUD your own style."
+  ],
+  [
+    "Estúdio de temas",
+    "Theme Studio"
+  ],
+  [
+    "Personalize as cores principais da interface ao vivo, ajuste os tons que preferir e salve sua paleta. Volte ao tema padrão quando quiser.",
+    "Customize the main interface colors live, tweak the shades you prefer and save your palette. Return to the default theme whenever you want."
+  ],
+  [
+    "Perfis e sincronização",
+    "Profiles and sync"
+  ],
+  [
+    "Salve perfis nomeados com suas configurações, compare diferenças e combine apenas os ajustes que quiser de cada perfil.",
+    "Save named profiles with your settings, compare differences and merge only the adjustments you want from each profile."
+  ],
+  [
+    "Lista de guerra e notas",
+    "War list and notes"
+  ],
+  [
+    "Cadastre nomes ou clãs com motivo, receba aviso no chat ao entrar e destaque o nome em vermelho. Notas locais por jogador ou servidor avisam quando alguém entra.",
+    "Register names or clans with a reason, get a chat notice when they join and highlight the name in red. Local per-player or per-server notes warn you when someone joins."
+  ],
+  [
+    "Roda de atalhos",
+    "Bind wheel"
+  ],
+  [
+    "Roda radial com até 12 atalhos: segure a tecla, escolha o segmento com o mouse e solte para executar. Esc cancela sem executar.",
+    "A radial wheel with up to 12 shortcuts: hold the key, pick a segment with the mouse and release to run it. Esc cancels without running."
+  ],
+  [
+    "Entrada rápida",
+    "Fast input"
+  ],
+  [
+    "Reduz o atraso visual dos seus comandos no cliente, sem alterar o que é enviado ao servidor.",
+    "Reduces the visual delay of your commands on the client, without changing what is sent to the server."
+  ],
+  [
+    "Previsão de chegada",
+    "Finish prediction"
+  ],
+  [
+    "Estima o progresso e o tempo restante até a linha de chegada, exibindo a previsão direto no HUD.",
+    "Estimates progress and time left to the finish line, showing the prediction right on the HUD."
+  ],
+  [
+    "Previsão mais rápida",
+    "Faster prediction"
+  ],
+  [
+    "O cálculo da previsão é reaproveitado ao voltar para um mapa já visitado, deixando a estimativa pronta mais rápido.",
+    "The prediction calculation is reused when you return to a map you already visited, so the estimate is ready sooner."
+  ],
+  [
+    "Laboratório Sg",
+    "Sg Lab"
+  ],
+  [
+    "Cronômetro por mapa com tempos parciais manuais, recorde pessoal salvo e comparação de tempos no HUD durante a corrida.",
+    "Per-map timer with manual splits, a saved personal record and time comparison on the HUD during the run."
+  ],
+  [
+    "Mapa e estatísticas Sg",
+    "Sg map and stats"
+  ],
+  [
+    "Consultas rápidas do mapa carregado e da sessão, com as teclas mais usadas e o desempenho do jogo.",
+    "Quick lookups of the loaded map and the session, with your most used keys and game performance."
+  ],
+  [
+    "Diagnóstico de atalhos Sg",
+    "Sg bind doctor"
+  ],
+  [
+    "Verifica seus atalhos e aponta teclas duplicadas ou comandos inválidos, ajudando a limpar predefinições antigas.",
+    "Checks your binds and points out duplicate keys or invalid commands, helping clean up old presets."
+  ],
+  [
+    "Kit de demos Sg",
+    "Sg demo kit"
+  ],
+  [
+    "Atalhos para marcar a linha do tempo, cortar início e fim, pausar, ajustar a velocidade e salvar reproduções das demos do DDNet.",
+    "Shortcuts to mark the timeline, trim start and end, pause, adjust speed and save DDNet demo replays."
+  ],
+  [
+    "Veja o cliente",
+    "See the client"
+  ],
+  [
+    "em ação.",
+    "in action."
+  ],
+  [
+    "Capturas reais da nova versão do SAGUAS Client, com o visual em verde, azul e amarelo. Clique em qualquer imagem para ampliar e navegar pela galeria.",
+    "Real screenshots of the new SAGUAS Client version, with its green, blue and yellow look. Click any image to enlarge and browse the gallery."
+  ],
+  [
+    "Todas",
+    "All"
+  ],
+  [
+    "Configurações",
+    "Settings"
+  ],
+  [
+    "Novo visual",
+    "New look"
+  ],
+  [
+    "Menu principal",
+    "Main menu"
+  ],
+  [
+    "Aparência",
+    "Appearance"
+  ],
+  [
+    "Gráficos",
+    "Graphics"
+  ],
+  [
+    "Recursos do jogo",
+    "Game assets"
+  ],
+  [
+    "Entrada",
+    "Input"
+  ],
+  [
+    "Selo",
+    "Badge"
+  ],
+  [
+    "Tela",
+    "Screen"
+  ],
+  [
+    "Vídeos",
+    "Videos"
+  ],
+  [
+    "Espaço para clipes de jogabilidade",
+    "Room for gameplay clips"
+  ],
+  [
+    "Área pronta para receber vídeos oficiais do SAGUAS Client diretamente na página. A galeria acima reúne capturas reais da nova versão do SAGUAS Client.",
+    "A space ready for official SAGUAS Client videos right on the page. The gallery above collects real screenshots of the new SAGUAS Client version."
+  ],
+  [
+    "Em breve",
+    "Coming soon"
+  ],
+  [
+    "Sem vídeos publicados",
+    "No videos published yet"
+  ],
+  [
+    "Quando um clipe oficial for divulgado, ele aparece aqui.",
+    "When an official clip is released, it will appear here."
+  ],
+  [
+    "Pronto para entrar",
+    "Ready to jump"
+  ],
+  [
+    "no jogo?",
+    "into the game?"
+  ],
+  [
+    "Baixe o pacote portátil do SAGUAS Client 0.1.0, extraia e execute DDNet.exe. Sem instalador — suas configurações e dados ficam guardados na sua pasta de usuário.",
+    "Download the portable SAGUAS Client 0.1.0 package, extract it and run DDNet.exe. No installer — your settings and data stay in your user folder."
+  ],
+  [
+    "Ver histórico",
+    "View changelog"
+  ],
+  [
+    "59,3 MB",
+    "59.3 MB"
+  ],
+  [
+    "· Pacote ZIP portátil",
+    "· Portable ZIP package"
+  ],
+  [
+    "Extraia",
+    "Extract"
+  ],
+  [
+    "Descompacte o ZIP em uma pasta.",
+    "Unzip the ZIP into a folder."
+  ],
+  [
+    "Execute",
+    "Run"
+  ],
+  [
+    "Abra DDNet.exe para iniciar o jogo.",
+    "Open DDNet.exe to start the game."
+  ],
+  [
+    "Configure",
+    "Configure"
+  ],
+  [
+    "Entre no jogo e abra Configurações → SAGUAS.",
+    "Launch the game and open Settings → SAGUAS."
+  ],
+  [
+    "Ficha do pacote",
+    "Package details"
+  ],
+  [
+    "Disponível",
+    "Available"
+  ],
+  [
+    "Pacote",
+    "Package"
+  ],
+  [
+    "ZIP portátil ·",
+    "Portable ZIP ·"
+  ],
+  [
+    "Conteúdo",
+    "Contents"
+  ],
+  [
+    "Jogo completo, mapas e recursos",
+    "Full game, maps and assets"
+  ],
+  [
+    "O executável não é assinado digitalmente nesta versão; o Windows SmartScreen pode exibir um aviso. Seus dados de jogo são preservados entre atualizações.",
+    "The executable is not digitally signed in this version; Windows SmartScreen may show a warning. Your game data is preserved across updates."
+  ],
+  [
+    "Perguntas",
+    "Frequently"
+  ],
+  [
+    "frequentes.",
+    "asked questions."
+  ],
+  [
+    "O básico sobre instalação, atualização, gratuidade e escopo do SAGUAS Client 0.1.0. Se o seu canal de suporte ainda não aparecer, veja a seção",
+    "The basics about installing, updating, pricing and scope of SAGUAS Client 0.1.0. If your support channel isn't listed yet, check the"
+  ],
+  [
+    ".",
+    " section."
+  ],
+  [
+    "Como instalar o cliente?",
+    "How do I install the client?"
+  ],
+  [
+    "Baixe o arquivo ZIP, extraia",
+    "Download the ZIP file, extract"
+  ],
+  [
+    "todo o conteúdo",
+    "all of the contents"
+  ],
+  [
+    "para uma pasta e execute DDNet.exe. Não há instalador. Seus dados de jogo ficam guardados na pasta de usuário do DDNet.",
+    "into a folder and run DDNet.exe. There is no installer. Your game data stays in the DDNet user folder."
+  ],
+  [
+    "Como atualizar?",
+    "How do I update?"
+  ],
+  [
+    "Baixe o pacote mais recente e substitua os arquivos do jogo pelos novos. Mantenha seus dados de usuário salvos — é onde ficam suas configurações, HUD, perfis, lista de guerra, atalhos, notas e temas. O SAGUAS Client 0.1.0 não tem atualização automática.",
+    "Download the latest package and replace the game files with the new ones. Keep your user data — it holds your settings, HUD, profiles, war list, binds, notes and themes. SAGUAS Client 0.1.0 has no automatic updates."
+  ],
+  [
+    "O cliente é gratuito?",
+    "Is the client free?"
+  ],
+  [
+    "Sim. O SAGUAS Client é gratuito, sem mensalidade ou assinatura. A base DDNet 20.2.1 e o código do cliente seguem a licença zlib. O executável não tem assinatura digital nesta versão, então o Windows SmartScreen pode exibir um aviso ao abrir.",
+    "Yes. SAGUAS Client is free, with no subscription. The DDNet 20.2.1 base and the client code follow the zlib license. The executable is not digitally signed in this version, so Windows SmartScreen may show a warning when you open it."
+  ],
+  [
+    "Quais funcionalidades estão disponíveis?",
+    "Which features are available?"
+  ],
+  [
+    "Editor de HUD, Estúdio de temas, perfis e sincronização, lista de guerra, notas, roda de atalhos, entrada rápida, modo foco, predefinição de antiping, Laboratório Sg, Mapa e estatísticas Sg, Diagnóstico de atalhos Sg, previsão de chegada e Kit de demos Sg. Ficam fora da versão 0.1.0: chat de voz, mídia no chat, multimapas e minijogos.",
+    "HUD editor, Theme Studio, profiles and sync, war list, notes, bind wheel, fast input, focus mode, antiping preset, Sg Lab, Sg map and stats, Sg bind doctor, finish prediction and Sg demo kit. Not included in 0.1.0: voice chat, chat media, multimapping and minigames."
+  ],
+  [
+    "O cliente muda o jogo ou o servidor?",
+    "Does the client change the game or the server?"
+  ],
+  [
+    "Não. O SAGUAS Client não altera as regras, a física nem a comunicação com os servidores do DDNet. Recursos de câmera de demo só atuam durante a reprodução de demos, e lista de guerra, notas e perfis são dados locais. Todos os módulos são opcionais.",
+    "No. SAGUAS Client does not change DDNet's rules, physics or communication with servers. Demo camera features only act during demo playback, and war list, notes and profiles are local data. All modules are optional."
+  ],
+  [
+    "Como reportar problemas?",
+    "How do I report issues?"
+  ],
+  [
+    "Ainda não há canal oficial de suporte do SAGUAS publicado. Quando o Discord ou outro canal for definido, ele aparecerá na seção",
+    "There is no official SAGUAS support channel yet. When Discord or another channel is defined, it will appear in the"
+  ],
+  [
+    "e o link de suporte ficará disponível aqui. Para problemas da base DDNet, use os canais oficiais do DDNet.",
+    "section and the support link will be available here. For issues with the DDNet base, use the official DDNet channels."
+  ],
+  [
+    "Abrir canal de suporte",
+    "Open support channel"
+  ],
+  [
+    "Fora do jogo,",
+    "Beyond the game,"
+  ],
+  [
+    "na comunidade.",
+    "in the community."
+  ],
+  [
+    "O SAGUAS Client nasce da comunidade DDNet. Estes são os canais oficiais do DDNet; os canais próprios do SAGUAS aparecem aqui assim que forem publicados.",
+    "SAGUAS Client is born from the DDNet community. These are the official DDNet channels; SAGUAS's own channels will appear here once they are published."
+  ],
+  [
+    "Comunidade DDNet",
+    "DDNet community"
+  ],
+  [
+    "Site oficial, downloads, notícias e documentação do DDNet.",
+    "Official DDNet site, downloads, news and documentation."
+  ],
+  [
+    "Visitar site",
+    "Visit site"
+  ],
+  [
+    "Discussões de desenvolvimento e comunidade no servidor oficial do DDNet.",
+    "Development and community discussions on the official DDNet server."
+  ],
+  [
+    "Entrar no Discord",
+    "Join the Discord"
+  ],
+  [
+    "Código",
+    "Code"
+  ],
+  [
+    "Repositório oficial da base DDNet no GitHub.",
+    "Official DDNet base repository on GitHub."
+  ],
+  [
+    "Ver repositório",
+    "View repository"
+  ],
+  [
+    "Canais SAGUAS",
+    "SAGUAS channels"
+  ],
+  [
+    "Discord, suporte e redes sociais",
+    "Discord, support and social media"
+  ],
+  [
+    "Os canais oficiais do SAGUAS ainda não foram publicados. Quando o Discord, o suporte e as redes sociais forem definidos, eles aparecerão aqui.",
+    "Official SAGUAS channels have not been published yet. When Discord, support and social media are defined, they will appear here."
+  ],
+  [
+    "Um cliente DDNet 20.2.1 customizado, focado em HUD, ferramentas de treino e qualidade de vida — sem alterar o jogo.",
+    "A customized DDNet 20.2.1 client focused on HUD, training tools and quality of life — without changing the game."
+  ],
+  [
+    "Histórico",
+    "Changelog"
+  ],
+  [
+    "© 2026 SAGUAS Client. Base DDNet 20.2.1 © DDNet Team · licença zlib. Projeto baseado em DDNet, não mantido pela equipe do DDNet. Créditos de referência: TClient e BestClient.",
+    "© 2026 SAGUAS Client. DDNet 20.2.1 base © DDNet Team · zlib license. Project based on DDNet, not maintained by the DDNet team. Reference credits: TClient and BestClient."
+  ],
+  [
+    "Voltar ao topo",
+    "Back to top"
+  ],
+  [
+    "Use ← → para navegar · Esc para fechar",
+    "Use ← → to navigate · Esc to close"
+  ],
+  [
+    "Anterior",
+    "Previous"
+  ],
+  [
+    "Próxima",
+    "Next"
+  ],
+  [
+    "Base DDNet 20.2.1 · Etapas 0 a 7 concluídas",
+    "DDNet 20.2.1 base · Stages 0 to 7 complete"
+  ],
+  [
+    "Estúdio de temas, notas, sincronização e kit de demos",
+    "Theme Studio, notes, sync and demo kit"
+  ],
+  [
+    "Edição de paleta ao vivo, notas locais por jogador com aviso na entrada, comparação e combinação de perfis e atalhos para marcar, cortar e salvar reproduções de demo.",
+    "Live palette editing, local per-player notes with a join notice, profile comparison and merging, plus shortcuts to mark, trim and save demo replays."
+  ],
+  [
+    "Previsão de conclusão com progresso e tempo estimado no HUD, cálculo aos poucos para não pesar e reaproveitamento de mapas já visitados.",
+    "Finish estimate with progress and estimated time on the HUD, computed gradually to stay light and reused for maps already visited."
+  ],
+  [
+    "Ferramentas SAGUAS 1",
+    "SAGUAS Tools 1"
+  ],
+  [
+    "Laboratório Sg com cronômetro, recorde e tempos parciais; consultas do mapa e da sessão; verificação de atalhos; câmera de demo com desvio e campo de visão; cronômetro de corrida e combo de gancho no HUD.",
+    "Sg Lab with timer, personal record and splits; map and session lookups; shortcut checking; demo camera with drift and field of view; run timer and hook combo on the HUD."
+  ],
+  [
+    "Perfis de configuração nomeados, lista de guerra com aviso e destaque no nome, e roda de atalhos radial de até 12 atalhos.",
+    "Named config profiles, war list with a join notice and name highlight, and a radial bind wheel with up to 12 shortcuts."
+  ],
+  [
+    "Melhorias de jogabilidade",
+    "Gameplay QoL"
+  ],
+  [
+    "Entrada rápida, modo foco com opções independentes, predefinição de antiping com restauração, aviso de predição no HUD e melhorias no indicador de jogador.",
+    "Fast input, focus mode with independent options, antiping preset with restore, prediction warning on the HUD and player indicator improvements."
+  ],
+  [
+    "HUD e visuais base",
+    "HUD and base visuals"
+  ],
+  [
+    "Layout de HUD salvo automaticamente, editor com arrastar, redimensionar, encaixar e redefinir, além de marca d'água, relógio, velocidade, tee congelada, rastros e escolha de fonte.",
+    "Automatically saved HUD layout, editor with drag, resize, snap and reset, plus watermark, clock, speed, frozen tee, trails and font choice."
+  ],
+  [
+    "Casca SAGUAS",
+    "SAGUAS shell"
+  ],
+  [
+    "Estrutura inicial do SAGUAS, temas personalizáveis, página de configurações com 7 categorias e busca rápida pelos recursos.",
+    "Initial SAGUAS structure, customizable themes, settings page with 7 categories and quick feature search."
+  ],
+  [
+    "Fundação",
+    "Foundation"
+  ],
+  [
+    "Base DDNet 20.2.1 preparada para receber as modificações do SAGUAS Client.",
+    "DDNet 20.2.1 base prepared to receive the SAGUAS Client changes."
+  ],
+  [
+    "Fora desta versão: chat de voz, mídia no chat, multimapas e minijogos.",
+    "Not in this version: voice chat, chat media, multimapping and minigames."
+  ],
+  [
+    "SAGUAS Client — DDNet 20.2.1 customizado",
+    "SAGUAS Client — Custom DDNet 20.2.1"
+  ],
+  [
+    "SAGUAS Client: cliente DDNet 20.2.1 com editor de HUD, temas, perfis, ferramentas de treino e qualidade de vida. Sem alterar o jogo ou as regras.",
+    "SAGUAS Client: a DDNet 20.2.1 client with HUD editor, themes, profiles, training tools and quality-of-life features. Without changing the game or its rules."
+  ],
+  [
+    "SAGUAS Client — Leve sua experiência DDNet mais longe.",
+    "SAGUAS Client — Take your DDNet experience further."
+  ],
+  [
+    "Cliente DDNet 20.2.1 customizado: editor de HUD, estúdio de temas, Laboratório Sg, previsão de chegada e mais. Grátis para Windows x64.",
+    "Custom DDNet 20.2.1 client: HUD editor, Theme Studio, Sg Lab, finish prediction and more. Free for Windows x64."
+  ],
+  [
+    "SAGUAS Client — início",
+    "SAGUAS Client — home"
+  ],
+  [
+    "Navegação principal",
+    "Main navigation"
+  ],
+  [
+    "Mudar para inglês",
+    "Switch to English"
+  ],
+  [
+    "Abrir menu",
+    "Open menu"
+  ],
+  [
+    "Fechar menu",
+    "Close menu"
+  ],
+  [
+    "Navegação em dispositivos móveis",
+    "Mobile navigation"
+  ],
+  [
+    "Informações rápidas",
+    "Quick facts"
+  ],
+  [
+    "Capturas da interface do SAGUAS Client",
+    "SAGUAS Client interface screenshots"
+  ],
+  [
+    "Menu principal da nova versão do SAGUAS Client com logo dourado, PLAY, DEMOS, EDITOR e CONFIGURAÇÕES.",
+    "Main menu of the new SAGUAS Client version with a gold logo, PLAY, DEMOS, EDITOR and SETTINGS."
+  ],
+  [
+    "Tela Saguas com opções de previsão de entrada",
+    "Saguas screen with input prediction options"
+  ],
+  [
+    "Menu principal da nova versão do SAGUAS Client com botões PLAY, DEMOS, EDITOR e CONFIGURAÇÕES",
+    "Main menu of the new SAGUAS Client version with PLAY, DEMOS, EDITOR and SETTINGS buttons"
+  ],
+  [
+    "Tee em partida no mapa Sunny Side Up",
+    "Tee in a match on the Sunny Side Up map"
+  ],
+  [
+    "Resumo do cliente",
+    "Client overview"
+  ],
+  [
+    "Filtrar recursos por categoria",
+    "Filter features by category"
+  ],
+  [
+    "Filtrar capturas",
+    "Filter screenshots"
+  ],
+  [
+    "Novo visual do SAGUAS Client: logo dourado, letreiro verde e fundo de montanhas azuis.",
+    "New SAGUAS Client look: gold logo, green wordmark and blue mountain background."
+  ],
+  [
+    "Ampliar: Menu principal",
+    "Zoom: Main menu"
+  ],
+  [
+    "Partida no mapa Sunny Side Up com o HUD de tempo e o placar do cliente.",
+    "Match on the Sunny Side Up map with the time HUD and the client scoreboard."
+  ],
+  [
+    "Ampliar: Jogabilidade em Sunny Side Up",
+    "Zoom: Gameplay on Sunny Side Up"
+  ],
+  [
+    "Tee jogando o mapa Sunny Side Up com HUD de tempo e placar",
+    "Tee playing the Sunny Side Up map with time HUD and scoreboard"
+  ],
+  [
+    "Jogabilidade no mapa CTF5 com o HUD e o placar da nova versão.",
+    "Gameplay on the CTF5 map with the HUD and scoreboard of the new version."
+  ],
+  [
+    "Ampliar: Jogabilidade em CTF5",
+    "Zoom: Gameplay on CTF5"
+  ],
+  [
+    "Partida no mapa CTF5 com HUD de tempo e placar",
+    "Match on the CTF5 map with time HUD and scoreboard"
+  ],
+  [
+    "Configurações · Aparência",
+    "Settings · Appearance"
+  ],
+  [
+    "Opções de HUD, chat, placa de nome, colisões de gancho, mensagens de informação e laser.",
+    "HUD, chat, name plate, hook collisions, info messages and laser options."
+  ],
+  [
+    "Ampliar: Configurações, Aparência",
+    "Zoom: Settings, Appearance"
+  ],
+  [
+    "Tela de configurações Aparência com opções de HUD, chat, placa de nome, colisões de gancho, mensagens e laser",
+    "Appearance settings screen with HUD, chat, name plate, hook collision, message and laser options"
+  ],
+  [
+    "Configurações · Gráficos",
+    "Settings · Graphics"
+  ],
+  [
+    "Resolução, taxa de atualização, renderizador e filtros de imagem.",
+    "Resolution, refresh rate, renderer and image filters."
+  ],
+  [
+    "Ampliar: Configurações, Gráficos",
+    "Zoom: Settings, Graphics"
+  ],
+  [
+    "Tela de configurações Gráficos com lista de resoluções e renderizador",
+    "Graphics settings screen with a resolution list and renderer"
+  ],
+  [
+    "Configurações · Tee",
+    "Settings · Tee"
+  ],
+  [
+    "Escolha de skin, cores personalizadas e banco de skins do cliente.",
+    "Skin selection, custom colors and the client's skin bank."
+  ],
+  [
+    "Ampliar: Configurações, Tee",
+    "Zoom: Settings, Tee"
+  ],
+  [
+    "Tela de configurações Tee com seleção de skins e cores personalizadas",
+    "Tee settings screen with skin selection and custom colors"
+  ],
+  [
+    "Configurações · Recursos do jogo",
+    "Settings · Game assets"
+  ],
+  [
+    "Gerenciador de assets: entidades, jogo, emoticons, partículas, HUD, extras e loja.",
+    "Asset manager: entities, game, emoticons, particles, HUD, extras and shop."
+  ],
+  [
+    "Ampliar: Configurações, Recursos do jogo",
+    "Zoom: Settings, Game assets"
+  ],
+  [
+    "Tela de configurações Recursos do jogo com pré-visualização de recursos do cliente",
+    "Game assets settings screen with a preview of client resources"
+  ],
+  [
+    "Previsão de entrada com os modos Off, Fast, Best, Saiko, Delta, F, Cloud, Meow, Snow e Next.",
+    "Input prediction with the Off, Fast, Best, Saiko, Delta, F, Cloud, Meow, Snow and Next modes."
+  ],
+  [
+    "Ampliar: Saguas, Entrada",
+    "Zoom: Saguas, Input"
+  ],
+  [
+    "Aba Entrada do Saguas com modos de previsão de entrada",
+    "Saguas Input tab with input prediction modes"
+  ],
+  [
+    "Saguas · Selo",
+    "Saguas · Badge"
+  ],
+  [
+    "Selo exibido para jogadores que usam o client, visível no placar.",
+    "Badge shown for players using the client, visible on the scoreboard."
+  ],
+  [
+    "Ampliar: Saguas, Selo",
+    "Zoom: Saguas, Badge"
+  ],
+  [
+    "Aba Selo do Saguas com a opção Selo do cliente sempre ativo",
+    "Saguas Badge tab with the always-on client badge option"
+  ],
+  [
+    "Conexão com canal da Twitch, notificações e volume.",
+    "Twitch channel connection, notifications and volume."
+  ],
+  [
+    "Ampliar: Saguas, Twitch",
+    "Zoom: Saguas, Twitch"
+  ],
+  [
+    "Aba Twitch do Saguas com conexão ao canal e opções de notificação",
+    "Saguas Twitch tab with channel connection and notification options"
+  ],
+  [
+    "Consulta de estatísticas do jogador em kog.tw.",
+    "Player stats lookup on kog.tw."
+  ],
+  [
+    "Ampliar: Saguas, KoG",
+    "Zoom: Saguas, KoG"
+  ],
+  [
+    "Aba KoG do Saguas com campo de jogador e botão Pesquisar",
+    "Saguas KoG tab with a player field and Search button"
+  ],
+  [
+    "Saguas · Tela",
+    "Saguas · Screen"
+  ],
+  [
+    "Proporção de tela personalizada com escala horizontal e proporções 4:3, 16:10, 16:9 e 21:9.",
+    "Custom screen ratio with horizontal scale and 4:3, 16:10, 16:9 and 21:9 presets."
+  ],
+  [
+    "Ampliar: Saguas, Tela",
+    "Zoom: Saguas, Screen"
+  ],
+  [
+    "Aba Tela do Saguas com proporção de tela e escala horizontal",
+    "Saguas Screen tab with screen ratio and horizontal scale"
+  ],
+  [
+    "Como instalar",
+    "How to install"
+  ],
+  [
+    "Copiar SHA-256",
+    "Copy SHA-256"
+  ],
+  [
+    "Navegação do rodapé",
+    "Footer navigation"
+  ],
+  [
+    "Recursos em destaque",
+    "Featured features"
+  ],
+  [
+    "Visualizador de capturas",
+    "Screenshot viewer"
+  ],
+  [
+    "Fechar visualizador",
+    "Close viewer"
+  ],
+  [
+    "Fechar histórico",
+    "Close changelog"
+  ],
+  [
+    "Suporte",
+    "Support"
+  ],
+  [
+    "Canais oficiais do SAGUAS Client. Os links abrem em uma nova aba.",
+    "Official SAGUAS Client channels. Links open in a new tab."
+  ],
+  [
+    "Vídeo do SAGUAS Client",
+    "SAGUAS Client video"
+  ],
+  [
+    "SHA-256 copiado.",
+    "SHA-256 copied."
+  ],
+  [
+    "SHA-256 copiado",
+    "SHA-256 copied"
+  ],
+  [
+    "Não foi possível copiar. Selecione o hash manualmente.",
+    "Could not copy. Select the hash manually."
+  ]
+];
+  const DICT = new Map(STRINGS);
+  const STORAGE_KEY = 'saguas-lang';
+  const ATTRS = ['alt', 'aria-label', 'title', 'placeholder', 'content', 'data-title', 'data-desc'];
+  const SKIP = 'script, style, noscript, [data-i18n-skip]';
+  const RULES = [
+    [/^(\d+) recursos? exibidos?\.$/, (m) => `${m[1]} ${m[1] === '1' ? 'feature' : 'features'} shown.`],
+    [/^(\d+) capturas? exibidas?\.$/, (m) => `${m[1]} ${m[1] === '1' ? 'screenshot' : 'screenshots'} shown.`],
+    [/^(\d+) vídeos?$/, (m) => `${m[1]} ${m[1] === '1' ? 'video' : 'videos'}`],
+    [/^Etapa (\d+)$/, (m) => `Stage ${m[1]}`]
+  ];
+
+  const textOrigin = new WeakMap();
+  const attrOrigin = new WeakMap();
+  let lang = 'pt';
+  let applying = false;
+  let observer = null;
+
+  const translate = (raw) => {
+    const text = raw.trim();
+    if (!text) return raw;
+    let out = DICT.get(text);
+    if (out === undefined) {
+      for (const [pattern, render] of RULES) {
+        const match = text.match(pattern);
+        if (match) { out = render(match); break; }
+      }
+    }
+    if (out === undefined || out === text) return raw;
+    const start = raw.indexOf(text);
+    return raw.slice(0, start) + out + raw.slice(start + text.length);
+  };
+
+  const acceptText = (node) => {
+    if (!node.nodeValue || !node.nodeValue.trim()) return false;
+    const parent = node.parentElement;
+    return !(parent && parent.closest(SKIP));
+  };
+
+  const applyText = (node) => {
+    if (!acceptText(node)) return;
+    const next = translate(node.nodeValue);
+    if (next === node.nodeValue) return;
+    if (!textOrigin.has(node)) textOrigin.set(node, node.nodeValue);
+    node.nodeValue = next;
+  };
+
+  const restoreText = (node) => {
+    if (!textOrigin.has(node)) return;
+    const original = textOrigin.get(node);
+    if (node.nodeValue !== original) node.nodeValue = original;
+  };
+
+  const applyAttr = (el, name) => {
+    const raw = el.getAttribute(name);
+    if (!raw) return;
+    const next = translate(raw);
+    if (next === raw) return;
+    let store = attrOrigin.get(el);
+    if (!store) { store = {}; attrOrigin.set(el, store); }
+    if (!(name in store)) store[name] = raw;
+    el.setAttribute(name, next);
+  };
+
+  const restoreAttr = (el, name) => {
+    const store = attrOrigin.get(el);
+    if (!store || !(name in store)) return;
+    if (el.getAttribute(name) !== store[name]) el.setAttribute(name, store[name]);
+  };
+
+  const attrSelector = ATTRS.map((name) => `[${name}]`).join(',');
+
+  const walk = (root, textFn, attrFn) => {
+    const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, {
+      acceptNode(node) {
+        return acceptText(node) ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_REJECT;
+      }
+    });
+    while (walker.nextNode()) textFn(walker.currentNode);
+    root.querySelectorAll(attrSelector).forEach((el) => {
+      if (el.closest(SKIP)) return;
+      for (const name of ATTRS) attrFn(el, name);
+    });
+  };
+
+  const applyEn = () => {
+    if (applying) return;
+    applying = true;
+    walk(document.documentElement, applyText, applyAttr);
+    applying = false;
+  };
+
+  const restorePt = () => {
+    if (applying) return;
+    applying = true;
+    walk(document.documentElement, restoreText, restoreAttr);
+    applying = false;
+  };
+
+  const updateButton = () => {
+    const button = document.getElementById('lang-toggle');
+    const label = document.getElementById('lang-toggle-label');
+    if (!button || !label) return;
+    const toEnglish = lang !== 'en';
+    label.textContent = toEnglish ? 'EN' : 'PT';
+    const text = toEnglish ? 'Mudar para inglês' : 'Switch to Portuguese';
+    button.setAttribute('aria-label', text);
+    button.setAttribute('title', text);
+  };
+
+  const setLang = (next, persist = true) => {
+    lang = next === 'en' ? 'en' : 'pt';
+    document.documentElement.lang = lang === 'en' ? 'en' : 'pt-BR';
+    if (lang === 'en') applyEn();
+    else restorePt();
+    updateButton();
+    if (persist) {
+      try { localStorage.setItem(STORAGE_KEY, lang); } catch (error) { /* storage blocked */ }
+    }
+    document.dispatchEvent(new CustomEvent('saguas:langchange', { detail: { lang } }));
+  };
+
+  const startObserver = () => {
+    if (observer) return;
+    observer = new MutationObserver((records) => {
+      if (lang !== 'en' || applying) return;
+      applying = true;
+      for (const record of records) {
+        if (record.type === 'characterData') {
+          applyText(record.target);
+        } else if (record.type === 'attributes' && record.attributeName) {
+          applyAttr(record.target, record.attributeName);
+        } else if (record.type === 'childList') {
+          record.addedNodes.forEach((node) => {
+            if (node.nodeType === Node.TEXT_NODE) applyText(node);
+            else if (node.nodeType === Node.ELEMENT_NODE) walk(node, applyText, applyAttr);
+          });
+        }
+      }
+      applying = false;
+    });
+    observer.observe(document.documentElement, {
+      subtree: true,
+      childList: true,
+      characterData: true,
+      attributes: true,
+      attributeFilter: ATTRS
+    });
+  };
+
+  const init = () => {
+    let saved = null;
+    try { saved = localStorage.getItem(STORAGE_KEY); } catch (error) { /* storage blocked */ }
+    if (saved === 'en') setLang('en', false);
+    else updateButton();
+    startObserver();
+    const button = document.getElementById('lang-toggle');
+    if (button) {
+      button.addEventListener('click', () => setLang(lang === 'en' ? 'pt' : 'en'));
+    }
+  };
+
+  window.SG_I18N = {
+    get lang() { return lang; },
+    setLang,
+    t: (text) => (lang === 'en' ? translate(text) : text)
+  };
+
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init, { once: true });
+  else init();
+})();
