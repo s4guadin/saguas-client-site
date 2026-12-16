@@ -360,7 +360,7 @@ function buildItemCard(item) {
   fields.append(media);
 
   const evidence = el('details', { class: 'admin-evidence' });
-  evidence.append(el('summary', {}, `Verificação automática — ${item.verified ? 'implementação confirmada' : 'precisa de revisão'}`));
+  evidence.append(el('summary', {}, `Verificação automática — ${item.verified ? 'estrutura confirmada' : 'precisa de revisão'}`));
   const list = el('ul');
   if (item.checks.length) {
     for (const check of item.checks) {
@@ -376,6 +376,7 @@ function buildItemCard(item) {
     ]));
   }
   evidence.append(list);
+  evidence.append(el('p', { class: 'admin-help' }, 'Confira a novidade no cliente em execução antes de publicar.'));
   fields.append(evidence);
 
   const actions = el('div', { class: 'admin-actions' });

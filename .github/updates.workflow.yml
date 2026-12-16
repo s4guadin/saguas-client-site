@@ -1,0 +1,57 @@
+# Verificação automática de novidades.
+#
+# O GitHub exige o escopo `workflow` para criar arquivos em `.github/workflows/`.
+# Para ativar este workflow:
+#
+#   gh auth refresh -h github.com -s workflow
+#   gh auth setup-git
+#   mkdir .github\workflows
+#   copy .github\updates.workflow.yml .github\workflows\updates.yml
+#   git add .github/workflows/updates.yml
+#   git commit -m "CI: verificacao automatica de novidades"
+#   git push
+#
+# Depois disso, a verificação roda a cada 3 horas e pelo botão
+# "Verificar agora" na área administrativa (workflow_dispatch).
+
+name: Novidades
+
+on:
+  schedule:
+    - cron: "17 */3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: novidades
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout do site
+        uses: actions/checkout@v4
+
+      - name: Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Procurar novidades no cliente
+        run: node .github/scripts/scan.mjs
+
+      - name: Salvar propostas
+        run: |
+          if git diff --quiet -- data/updates.json; then
+            echo "Sem mudanças."
+            exit 0
+          fi
+          git config user.name "saguas-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/updates.json
+          git commit -m "Novidades: propostas automáticas"
+          git push
