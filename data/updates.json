@@ -1,25 +1,25 @@
 {
   "schema": 2,
-  "updatedAt": null,
+  "updatedAt": "2026-12-16T16:27:42.957Z",
   "scan": {
-    "lastSha": "426817d7116d35feff956bbfa6f198539e654547",
-    "at": null,
+    "lastSha": "6876904efa63277b2611298d5355b49885f31efd",
+    "at": "2026-12-16T16:27:42.957Z",
     "branch": "main"
   },
   "items": [
     {
       "id": "in-client-music-player-44ded70",
-      "status": "pending",
+      "status": "approved",
       "category": "feature",
       "date": "2026-12-16",
       "title": "Player de música dentro do cliente",
       "title_en": "In-client music player",
-      "summary": "Player de mídia em overlay durante o jogo, com controles de reprodução e escala ajustável. Pode ser ativado ou desativado nas configurações do cliente.",
-      "summary_en": "Media player overlay during gameplay, with playback controls and adjustable scale. Can be enabled or disabled in the client settings.",
+      "summary": "Overlay de mídia durante o jogo: mostra a faixa e a capa quando o chat está aberto e mantém só o logo SAGUAS na tela nos demais momentos. Play, pausa, troca de faixa e avanço são repassados ao app de mídia do Windows, com escala ajustável e duas opções nas configurações do cliente.",
+      "summary_en": "Media overlay during gameplay: shows the current track and cover while the chat is open and keeps only the SAGUAS logo on screen otherwise. Play, pause, track skip and seeking are forwarded to the Windows media app, with adjustable scale and two client settings.",
       "image": "",
       "link": "",
       "commit": "44ded70f156195981fe1beb08bdc6243199b480b",
-      "commitUrl": "",
+      "commitUrl": "https://github.com/s4guadin/saguas-client/commit/44ded70f156195981fe1beb08bdc6243199b480b",
       "source": "manual",
       "verified": true,
       "needsReview": false,
@@ -56,7 +56,97 @@
         }
       ],
       "createdAt": "2026-12-16T12:00:00.000Z",
-      "publishedAt": null
+      "publishedAt": "2026-12-16T16:27:42.957Z"
+    },
+    {
+      "id": "new-main-menu-1f72ec9",
+      "status": "approved",
+      "category": "feature",
+      "date": "2026-12-15",
+      "title": "Novo menu principal",
+      "title_en": "New main menu",
+      "summary": "Tela inicial redesenhada: cinco botões em pílula — Jogar, Demos, Editor, Servidor e Configurações — com borda amarela, ícone azul e o novo logo SAGUAS no topo. O servidor local ganhou um card inteiro e vira Entrar/Parar servidor quando está em execução.",
+      "summary_en": "Redesigned start screen: five pill buttons — Play, Demos, Editor, Server and Settings — with yellow borders, blue icons and the new SAGUAS logo on top. The local server gets a full-size card that splits into Join/Stop server while running.",
+      "image": "assets/img/shots/shot-01.jpg",
+      "link": "",
+      "commit": "1f72ec921278e74a662d3d17a233be7372f9f39e",
+      "commitUrl": "https://github.com/s4guadin/saguas-client/commit/1f72ec921278e74a662d3d17a233be7372f9f39e",
+      "source": "manual",
+      "verified": true,
+      "needsReview": false,
+      "checks": [
+        {
+          "key": "code",
+          "label": "Código do cliente alterado",
+          "ok": true,
+          "level": "required"
+        },
+        {
+          "key": "build",
+          "label": "Componente registrado na build",
+          "ok": true,
+          "level": "required"
+        },
+        {
+          "key": "wiring",
+          "label": "Componente ligado ao game client",
+          "ok": true,
+          "level": "warn"
+        },
+        {
+          "key": "wip",
+          "label": "Sem trabalho em andamento",
+          "ok": true,
+          "level": "warn"
+        }
+      ],
+      "createdAt": "2026-12-16T16:27:42.957Z",
+      "publishedAt": "2026-12-16T16:27:42.957Z"
+    },
+    {
+      "id": "integrated-teedata-shop-0cdd23f",
+      "status": "approved",
+      "category": "feature",
+      "date": "2026-12-14",
+      "title": "Loja Teedata integrada",
+      "title_en": "Integrated Teedata shop",
+      "summary": "Loja dentro das configurações e ligada à Teedata: abas de skins, gameskins, emoticons, partículas e entidades, com busca, prévia, download e aplicação do recurso sem sair do cliente. Itens já baixados ficam marcados e prontos para usar.",
+      "summary_en": "Teedata-backed shop built into the client settings: tabs for skins, gameskins, emoticons, particles and entities, with search, preview, download and apply without leaving the client. Downloaded items are marked and ready to use.",
+      "image": "",
+      "link": "",
+      "commit": "0cdd23ff3cd6e6b50a96849af3980e653ac35d05",
+      "commitUrl": "https://github.com/s4guadin/saguas-client/commit/0cdd23ff3cd6e6b50a96849af3980e653ac35d05",
+      "source": "manual",
+      "verified": true,
+      "needsReview": false,
+      "checks": [
+        {
+          "key": "code",
+          "label": "Código do cliente alterado",
+          "ok": true,
+          "level": "required"
+        },
+        {
+          "key": "build",
+          "label": "Componente registrado na build",
+          "ok": true,
+          "level": "required"
+        },
+        {
+          "key": "wiring",
+          "label": "Componente ligado ao game client",
+          "ok": true,
+          "level": "warn"
+        },
+        {
+          "key": "wip",
+          "label": "Sem trabalho em andamento",
+          "ok": true,
+          "level": "warn"
+        }
+      ],
+      "createdAt": "2026-12-16T16:27:42.957Z",
+      "publishedAt": "2026-12-16T16:27:42.957Z"
     }
   ]
 }
