@@ -578,6 +578,7 @@ async function scanClient() {
   const fresh = commits.filter((commit) => !data.items.some((item) => item.commit === commit.sha));
 
   if (!fresh.length) {
+    if (commits.length) data.scan.lastSha = commits[commits.length - 1].sha;
     data.scan.at = now();
     await persist('Novidades: verificação sem mudanças', false);
     renderAll();
