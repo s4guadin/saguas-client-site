@@ -708,16 +708,16 @@
     "SAGUAS Client interface screenshots"
   ],
   [
-    "Menu principal da nova versão do SAGUAS Client com logo dourado, PLAY, DEMOS, EDITOR e CONFIGURAÇÕES.",
-    "Main menu of the new SAGUAS Client version with a gold logo, PLAY, DEMOS, EDITOR and SETTINGS."
+    "Menu principal da nova versão do SAGUAS Client com logo dourado, botões verdes PLAY, DEMOS, EDITOR, SERVIDOR e CONFIGURAÇÕES.",
+    "Main menu of the new SAGUAS Client version with a gold logo and green PLAY, DEMOS, EDITOR, SERVER and SETTINGS buttons."
   ],
   [
     "Tela Saguas com opções de previsão de entrada",
     "Saguas screen with input prediction options"
   ],
   [
-    "Menu principal da nova versão do SAGUAS Client com botões PLAY, DEMOS, EDITOR e CONFIGURAÇÕES",
-    "Main menu of the new SAGUAS Client version with PLAY, DEMOS, EDITOR and SETTINGS buttons"
+    "Menu principal da nova versão do SAGUAS Client com logo dourado e botões verdes PLAY, DEMOS, EDITOR, SERVIDOR e CONFIGURAÇÕES",
+    "Main menu of the new SAGUAS Client version showing the gold logo and green PLAY, DEMOS, EDITOR, SERVER and SETTINGS buttons"
   ],
   [
     "Tee em partida no mapa Sunny Side Up",
@@ -736,8 +736,8 @@
     "Filter screenshots"
   ],
   [
-    "Novo visual do SAGUAS Client: logo dourado, letreiro verde e fundo de montanhas azuis.",
-    "New SAGUAS Client look: gold logo, green wordmark and blue mountain background."
+    "Novo visual do SAGUAS Client: logo e letreiro dourados, botões verdes e céu estrelado sobre as montanhas.",
+    "New SAGUAS Client look: gold logo and wordmark, green buttons and a starry sky over the mountains."
   ],
   [
     "Ampliar: Menu principal",
