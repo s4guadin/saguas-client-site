@@ -21,6 +21,7 @@
   <script>document.documentElement.classList.add('js');</script>
   <script src="assets/js/config.js" defer></script>
   <script src="assets/js/i18n.js" defer></script>
+  <script src="assets/js/news.js" defer></script>
   <script src="assets/js/main.js" defer></script>
 </head>
 <body>
@@ -75,6 +76,7 @@
       <nav class="primary-nav" aria-label="Navegação principal">
         <a class="nav-link is-active" href="#home">Início</a>
         <a class="nav-link" href="#features">Recursos</a>
+        <a class="nav-link" href="#news">Novidades</a>
         <a class="nav-link" href="#showcase">Galeria</a>
         <a class="nav-link" href="#download">Download</a>
         <a class="nav-link" href="#faq">Dúvidas</a>
@@ -111,6 +113,7 @@
     <nav class="mobile-menu__nav" aria-label="Navegação em dispositivos móveis">
       <a class="nav-link" href="#home" data-menu-link>Início</a>
       <a class="nav-link" href="#features" data-menu-link>Recursos</a>
+      <a class="nav-link" href="#news" data-menu-link>Novidades</a>
       <a class="nav-link" href="#showcase" data-menu-link>Galeria</a>
       <a class="nav-link" href="#download" data-menu-link>Download</a>
       <a class="nav-link" href="#faq" data-menu-link>Dúvidas</a>
@@ -351,6 +354,40 @@
             <p>Atalhos para marcar a linha do tempo, cortar início e fim, pausar, ajustar a velocidade e salvar reproduções das demos do DDNet.</p>
           </article>
         </div>
+      </div>
+    </section>
+
+    <!-- NEWS -->
+    <section class="section news" id="news" aria-labelledby="news-title">
+      <div class="container">
+        <header class="section-head section-head--center reveal">
+          <p class="eyebrow"><span class="eyebrow__dot"></span>Novidades</p>
+          <h2 id="news-title">O que chega ao <span class="grad">SAGUAS Client.</span></h2>
+          <p>Atualizações confirmadas e publicadas. Cada novidade passa por revisão antes de aparecer aqui.</p>
+        </header>
+
+        <div class="news-toolbar reveal">
+          <div class="filter-bar filter-bar--news" role="group" aria-label="Filtrar novidades">
+            <button class="chip is-active" type="button" data-news-filter="all" aria-pressed="true">Todas <span data-news-count="all">0</span></button>
+            <button class="chip" type="button" data-news-filter="feature" aria-pressed="false">Funcionalidades <span data-news-count="feature">0</span></button>
+            <button class="chip" type="button" data-news-filter="improvement" aria-pressed="false">Melhorias <span data-news-count="improvement">0</span></button>
+            <button class="chip" type="button" data-news-filter="fix" aria-pressed="false">Correções <span data-news-count="fix">0</span></button>
+          </div>
+          <p class="news-updated" id="news-updated" hidden></p>
+        </div>
+
+        <div class="news-loading" id="news-loading"><span class="status-dot"></span><span>Carregando novidades…</span></div>
+        <div class="news-grid" id="news-grid"></div>
+
+        <div class="news-empty" id="news-empty" hidden>
+          <span class="news-empty__icon" aria-hidden="true"><svg class="icon"><use href="#i-bolt"></use></svg></span>
+          <h3 id="news-empty-title">Nenhuma novidade publicada ainda.</h3>
+          <p id="news-empty-text">Quando uma atualização for aprovada, ela aparece aqui.</p>
+          <button class="btn btn--ghost btn--sm" id="news-retry" type="button" hidden>Tentar novamente</button>
+        </div>
+
+        <p class="sr-only" id="news-status" role="status"></p>
+        <noscript><p class="news-noscript">Ative o JavaScript para ver as novidades.</p></noscript>
       </div>
     </section>
 
@@ -642,6 +679,7 @@
           <h4>Site</h4>
           <a href="#home">Início</a>
           <a href="#features">Recursos</a>
+          <a href="#news">Novidades</a>
           <a href="#showcase">Galeria</a>
           <a href="#download">Download</a>
           <a href="#faq">Dúvidas</a>

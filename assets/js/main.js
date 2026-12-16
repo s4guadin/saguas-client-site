@@ -120,7 +120,7 @@
   const header = $('#site-header');
   const progress = $('#scroll-progress');
   const navLinks = $$('.nav-link');
-  const sectionIds = ['home', 'features', 'showcase', 'download', 'faq', 'community'];
+  const sectionIds = ['home', 'features', 'news', 'showcase', 'download', 'faq', 'community'];
   const sections = sectionIds.map((id) => document.getElementById(id)).filter(Boolean);
 
   const updateActiveNav = () => {

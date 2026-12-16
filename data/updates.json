@@ -1,0 +1,62 @@
+{
+  "schema": 2,
+  "updatedAt": null,
+  "scan": {
+    "lastSha": "426817d7116d35feff956bbfa6f198539e654547",
+    "at": null,
+    "branch": "main"
+  },
+  "items": [
+    {
+      "id": "in-client-music-player-44ded70",
+      "status": "pending",
+      "category": "feature",
+      "date": "2026-12-16",
+      "title": "Player de música dentro do cliente",
+      "title_en": "In-client music player",
+      "summary": "Player de mídia em overlay durante o jogo, com controles de reprodução e escala ajustável. Pode ser ativado ou desativado nas configurações do cliente.",
+      "summary_en": "Media player overlay during gameplay, with playback controls and adjustable scale. Can be enabled or disabled in the client settings.",
+      "image": "",
+      "link": "",
+      "commit": "44ded70f156195981fe1beb08bdc6243199b480b",
+      "commitUrl": "",
+      "source": "manual",
+      "verified": true,
+      "needsReview": false,
+      "checks": [
+        {
+          "key": "code",
+          "label": "Código do cliente alterado",
+          "ok": true,
+          "level": "required"
+        },
+        {
+          "key": "build",
+          "label": "Componente registrado na build",
+          "ok": true,
+          "level": "required"
+        },
+        {
+          "key": "wiring",
+          "label": "Componente ligado ao game client",
+          "ok": true,
+          "level": "warn"
+        },
+        {
+          "key": "cvars",
+          "label": "Configurações declaradas",
+          "ok": true,
+          "level": "required"
+        },
+        {
+          "key": "wip",
+          "label": "Sem trabalho em andamento",
+          "ok": true,
+          "level": "warn"
+        }
+      ],
+      "createdAt": "2026-12-16T12:00:00.000Z",
+      "publishedAt": null
+    }
+  ]
+}

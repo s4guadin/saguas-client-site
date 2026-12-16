@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Admin — Novidades | SAGUAS Client</title>
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#050912">
+  <meta name="color-scheme" content="dark">
+  <link rel="icon" type="image/png" sizes="64x64" href="../assets/img/favicon-64.png">
+  <link rel="stylesheet" href="../assets/fonts/fonts.css">
+  <link rel="stylesheet" href="../assets/css/styles.css">
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+  <a class="skip-link" href="#admin-main">Pular para o conteúdo</a>
+
+  <header class="site-header is-scrolled" id="site-header">
+    <div class="container header__inner">
+      <a class="brand" href="../index.html">
+        <img class="brand__logo" src="../assets/img/logo.png" alt="" width="44" height="44">
+        <span class="brand__text">SAGUAS<span class="brand__sub">CLIENT</span></span>
+      </a>
+      <div class="header__actions">
+        <span class="status-pill status-pill--muted admin-pill"><span class="status-dot"></span>Admin</span>
+        <a class="btn btn--ghost btn--sm" href="../index.html#news">Ver site</a>
+        <button class="btn btn--ghost btn--sm" id="logout" type="button" hidden>Sair</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="admin-main" id="admin-main">
+    <div class="container admin-shell">
+      <header class="admin-head">
+        <p class="eyebrow"><span class="eyebrow__dot"></span>Área administrativa</p>
+        <h1>Novidades do <span class="grad">SAGUAS Client.</span></h1>
+        <p>Revise as propostas criadas automaticamente a partir do GitHub. Só o que você aprovar aparece no site.</p>
+      </header>
+
+      <section class="admin-panel admin-gate" id="gate" aria-labelledby="gate-title">
+        <h2 id="gate-title">Conectar ao GitHub</h2>
+        <p>Use um token fine-grained com permissão <strong>Contents: Read and write</strong> no repositório <code>s4guadin/saguas-client-site</code>. O token fica apenas nesta aba do navegador.</p>
+        <form id="token-form">
+          <label for="token">Token de acesso</label>
+          <div class="admin-token-row">
+            <input id="token" type="password" autocomplete="off" spellcheck="false" required placeholder="github_pat_...">
+            <button class="btn btn--primary" type="submit" id="connect-btn">Conectar</button>
+          </div>
+          <p class="admin-help">
+            <a href="https://github.com/settings/tokens?type=beta" target="_blank" rel="noopener noreferrer">Criar um token no GitHub</a>
+            <span aria-hidden="true">·</span>
+            <a href="https://github.com/s4guadin/saguas-client-site/settings/pages" target="_blank" rel="noopener noreferrer">Configurações do Pages</a>
+          </p>
+        </form>
+        <p class="admin-status" id="gate-status" role="status"></p>
+      </section>
+
+      <div id="dashboard" hidden>
+        <section class="admin-stats" aria-label="Resumo das novidades">
+          <div class="admin-stat">
+            <span class="admin-stat__label">Pendentes</span>
+            <strong id="stat-pending">0</strong>
+          </div>
+          <div class="admin-stat">
+            <span class="admin-stat__label">Precisa de revisão</span>
+            <strong id="stat-review">0</strong>
+          </div>
+          <div class="admin-stat">
+            <span class="admin-stat__label">Publicadas</span>
+            <strong id="stat-published">0</strong>
+          </div>
+          <div class="admin-stat">
+            <span class="admin-stat__label">Última verificação</span>
+            <strong id="stat-checked">—</strong>
+          </div>
+        </section>
+
+        <div class="admin-toolbar">
+          <button class="btn btn--primary btn--sm" id="scan-btn" type="button">Verificar agora</button>
+          <span class="admin-help" id="scan-info">Nenhuma verificação executada ainda.</span>
+        </div>
+
+        <div class="admin-tabs" role="group" aria-label="Filtrar propostas">
+          <button class="chip is-active" type="button" data-admin-tab="pending" aria-pressed="true">Pendentes <span id="count-pending">0</span></button>
+          <button class="chip" type="button" data-admin-tab="review" aria-pressed="false">Precisa de revisão <span id="count-review">0</span></button>
+          <button class="chip" type="button" data-admin-tab="published" aria-pressed="false">Publicadas <span id="count-published">0</span></button>
+          <button class="chip" type="button" data-admin-tab="rejected" aria-pressed="false">Rejeitadas <span id="count-rejected">0</span></button>
+        </div>
+
+        <div class="admin-list" id="admin-list"></div>
+
+        <div class="news-empty admin-empty" id="admin-empty" hidden>
+          <span class="news-empty__icon" aria-hidden="true"><svg class="icon"><use href="#i-bolt"></use></svg></span>
+          <h3 id="admin-empty-title">Nenhuma proposta por aqui.</h3>
+          <p id="admin-empty-text">O sistema verifica o repositório do client periodicamente. Quando encontrar uma novidade, ela aparece nesta fila.</p>
+          <a class="btn btn--ghost btn--sm" href="https://github.com/s4guadin/saguas-client-site/actions/workflows/updates.yml" target="_blank" rel="noopener noreferrer">Ver execuções no GitHub</a>
+        </div>
+
+        <p class="admin-status" id="admin-status" role="status"></p>
+
+        <p class="admin-help admin-footnote">
+          A verificação automática roda a cada 3 horas no GitHub Actions. O botão acima força uma verificação agora.
+          <a href="https://github.com/s4guadin/saguas-client-site/actions/workflows/updates.yml" target="_blank" rel="noopener noreferrer">Acompanhar</a>
+        </p>
+      </div>
+    </div>
+  </main>
+
+  <svg width="0" height="0" aria-hidden="true" focusable="false" style="position:absolute">
+    <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8Z"/></symbol>
+    <symbol id="i-graph" viewBox="0 0 24 24"><circle cx="5" cy="18" r="2"/><circle cx="12" cy="6" r="2"/><circle cx="19" cy="15" r="2"/><path d="m6.7 16.5 3.9-8.5M13.7 7.5l3.8 6M7 18h9"/></symbol>
+    <symbol id="i-tool" viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.2L4 16.8V20h3.2l5.3-5.3a4 4 0 0 0 5.2-5.4l-2.5 2.5-2.3-.5-.5-2.3 2.3-2.7Z"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4.5 4.5L19 7"/></symbol>
+  </svg>
+
+  <script src="admin.js" type="module"></script>
+</body>
+</html>

@@ -950,6 +950,54 @@
   [
     "Não foi possível copiar. Selecione o hash manualmente.",
     "Could not copy. Select the hash manually."
+  ],
+  [
+    "Novidades",
+    "What's New"
+  ],
+  [
+    "O que chega ao",
+    "What's new in"
+  ],
+  [
+    "Atualizações confirmadas e publicadas. Cada novidade passa por revisão antes de aparecer aqui.",
+    "Confirmed, published updates. Every item is reviewed before it appears here."
+  ],
+  [
+    "Funcionalidades",
+    "Features"
+  ],
+  [
+    "Melhorias",
+    "Improvements"
+  ],
+  [
+    "Correções",
+    "Fixes"
+  ],
+  [
+    "Filtrar novidades",
+    "Filter news"
+  ],
+  [
+    "Carregando novidades…",
+    "Loading news…"
+  ],
+  [
+    "Nenhuma novidade publicada ainda.",
+    "No news published yet."
+  ],
+  [
+    "Quando uma atualização for aprovada, ela aparece aqui.",
+    "When an update is approved, it will appear here."
+  ],
+  [
+    "Tentar novamente",
+    "Try again"
+  ],
+  [
+    "Ative o JavaScript para ver as novidades.",
+    "Enable JavaScript to see the news."
   ]
 ];
   const DICT = new Map(STRINGS);
