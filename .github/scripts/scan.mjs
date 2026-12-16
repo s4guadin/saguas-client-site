@@ -108,6 +108,11 @@ function main() {
     const commits = decodeCommits(raw);
     console.log(`${commits.length} commit(s) desde ${String(data.scan.lastSha).slice(0, 7)}`);
 
+    if (!commits.length) {
+      console.log('sem commits novos');
+      return;
+    }
+
     if (commits.length) {
       const headState = {
         cmake: showHead(dir, 'CMakeLists.txt'),

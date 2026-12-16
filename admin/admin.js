@@ -305,6 +305,9 @@ function buildItemCard(item) {
   const fields = el('div', { class: 'admin-fields' });
   const head = el('div', { class: 'admin-item__head' });
   head.append(el('span', { class: `admin-badge admin-badge--${kind}` }, status === 'pending' && item.needsReview ? 'Revisar' : STATUS_LABEL[status]));
+  if (item.source === 'scan') {
+    head.append(el('span', { class: 'admin-badge admin-badge--auto' }, 'Automático'));
+  }
   if (status === 'pending' && item.verified) {
     head.append(el('span', { class: 'admin-badge admin-badge--pending' }, 'Verificado'));
   }
@@ -314,6 +317,10 @@ function buildItemCard(item) {
     head.append(el('span', { class: 'admin-item__date' }, item.commit.slice(0, 7)));
   }
   fields.append(head);
+
+  if (item.source === 'scan') {
+    fields.append(el('p', { class: 'admin-help admin-draft-note' }, 'Rascunho gerado a partir do commit. Revise o texto antes de publicar.'));
+  }
 
   fields.append(fieldWrap('Título (PT)', textInput(`f-${item.id}-title`, 'title', item.title, 140)));
   fields.append(fieldWrap('Descrição (PT)', el('textarea', {
