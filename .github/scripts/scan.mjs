@@ -86,23 +86,28 @@ function main() {
 
     const head = git(dir, ['rev-parse', 'HEAD']).trim();
 
-    if (!data.scan.lastSha) {
+    const resetBaseline = (label) => {
       data.scan.lastSha = head;
       data.scan.at = new Date().toISOString();
       data.scan.branch = CLIENT_BRANCH;
       const text = `${JSON.stringify(data, null, 2)}\n`;
       if (text !== original) fs.writeFileSync(DATA_PATH, text);
-      console.log(`baseline definida em ${head.slice(0, 7)} (${data.items.length} item(ns) na fila)`);
+      console.log(`${label} em ${head.slice(0, 7)} (${data.items.length} item(ns) na fila)`);
+    };
+
+    if (!data.scan.lastSha) {
+      resetBaseline('linha de base definida');
       return;
     }
 
-    let range;
     try {
       git(dir, ['cat-file', '-e', `${data.scan.lastSha}^{commit}`]);
-      range = [`${data.scan.lastSha}..HEAD`];
     } catch {
-      range = ['-n', '30', 'HEAD'];
+      resetBaseline('linha de base anterior ausente; nova linha de base');
+      return;
     }
+
+    const range = [`${data.scan.lastSha}..HEAD`];
 
     const raw = git(dir, ['log', '--no-merges', '--reverse', '--format=%H%x1f%cI%x1f%s%x1f%b%x1e', ...range]);
     const commits = decodeCommits(raw);
