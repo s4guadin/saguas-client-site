@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updatedAt": "2026-12-16T16:27:42.957Z",
+  "updatedAt": "2026-12-17T05:22:53.350Z",
   "scan": {
     "lastSha": "6876904efa63277b2611298d5355b49885f31efd",
     "at": "2026-12-16T16:27:42.957Z",
@@ -16,7 +16,7 @@
       "title_en": "In-client music player",
       "summary": "Overlay de mídia durante o jogo: mostra a faixa e a capa quando o chat está aberto e mantém só o logo SAGUAS na tela nos demais momentos. Play, pausa, troca de faixa e avanço são repassados ao app de mídia do Windows, com escala ajustável e duas opções nas configurações do cliente.",
       "summary_en": "Media overlay during gameplay: shows the current track and cover while the chat is open and keeps only the SAGUAS logo on screen otherwise. Play, pause, track skip and seeking are forwarded to the Windows media app, with adjustable scale and two client settings.",
-      "image": "",
+      "image": "assets/img/news/media-player.jpg",
       "link": "",
       "commit": "44ded70f156195981fe1beb08bdc6243199b480b",
       "commitUrl": "https://github.com/s4guadin/saguas-client/commit/44ded70f156195981fe1beb08bdc6243199b480b",
@@ -112,7 +112,7 @@
       "title_en": "Integrated Teedata shop",
       "summary": "Loja dentro das configurações e ligada à Teedata: abas de skins, gameskins, emoticons, partículas e entidades, com busca, prévia, download e aplicação do recurso sem sair do cliente. Itens já baixados ficam marcados e prontos para usar.",
       "summary_en": "Teedata-backed shop built into the client settings: tabs for skins, gameskins, emoticons, particles and entities, with search, preview, download and apply without leaving the client. Downloaded items are marked and ready to use.",
-      "image": "",
+      "image": "assets/img/news/shop.jpg",
       "link": "",
       "commit": "0cdd23ff3cd6e6b50a96849af3980e653ac35d05",
       "commitUrl": "https://github.com/s4guadin/saguas-client/commit/0cdd23ff3cd6e6b50a96849af3980e653ac35d05",

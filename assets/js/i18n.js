@@ -664,8 +664,8 @@
     "SAGUAS Client — Custom DDNet 20.2.1"
   ],
   [
-    "SAGUAS Client: cliente DDNet 20.2.1 com editor de HUD, temas, perfis, ferramentas de treino e qualidade de vida. Sem alterar o jogo ou as regras.",
-    "SAGUAS Client: a DDNet 20.2.1 client with HUD editor, themes, profiles, training tools and quality-of-life features. Without changing the game or its rules."
+    "SAGUAS Client: cliente DDNet 20.2.1 com editor de HUD, temas, ferramentas de treino, novidades, galeria e download, customizado no Brasil. Sem alterar o jogo.",
+    "SAGUAS Client: a DDNet 20.2.1 client with HUD editor, themes, training tools, news, gallery and download, customized in Brazil. Without changing the game."
   ],
   [
     "SAGUAS Client — Leve sua experiência DDNet mais longe.",
