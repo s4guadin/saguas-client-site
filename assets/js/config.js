@@ -9,8 +9,8 @@ window.SAGUAS_CONFIG = {
     fileName: "SAGUAS-Client-1.0.0-win64.zip",
     version: "1.0.0",
     base: "DDNet 20.2.1",
-    size: "59,3 MB",
-    sha256: "B2D29330292D5C36315839ACC33077E70F29D130E1ED2846BB605AB59E932744",
+    size: "58,6 MB",
+    sha256: "3B031B4DCE096F25BAE1E1C231B3073C20534D599E76B1282B5C1195EA95ABD0",
   },
   // Official SAGUAS channels. Fill when published, e.g. "https://discord.gg/xxxx".
   links: {
