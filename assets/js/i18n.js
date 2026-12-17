@@ -108,8 +108,8 @@
     "Nothing that changes the game."
   ],
   [
-    "Recursos reais da versão 0.1.0, organizados por área. Tudo opcional, pensado para melhorar a experiência sem mudar as regras do DDNet.",
-    "Real features from version 0.1.0, organized by area. All optional, built to improve the experience without changing DDNet's rules."
+    "Recursos reais da versão 1.0.0, organizados por área. Tudo opcional, pensado para melhorar a experiência sem mudar as regras do DDNet.",
+    "Real features from version 1.0.0, organized by area. All optional, built to improve the experience without changing DDNet's rules."
   ],
   [
     "Todos",
@@ -364,8 +364,8 @@
     "into the game?"
   ],
   [
-    "Baixe o pacote portátil do SAGUAS Client 0.1.0, extraia e execute DDNet.exe. Sem instalador — suas configurações e dados ficam guardados na sua pasta de usuário.",
-    "Download the portable SAGUAS Client 0.1.0 package, extract it and run DDNet.exe. No installer — your settings and data stay in your user folder."
+    "Baixe o pacote portátil do SAGUAS Client 1.0.0, extraia e execute DDNet.exe. Sem instalador — suas configurações e dados ficam guardados na sua pasta de usuário.",
+    "Download the portable SAGUAS Client 1.0.0 package, extract it and run DDNet.exe. No installer — your settings and data stay in your user folder."
   ],
   [
     "Ver histórico",
@@ -440,8 +440,8 @@
     "asked questions."
   ],
   [
-    "O básico sobre instalação, atualização, gratuidade e escopo do SAGUAS Client 0.1.0. Se o seu canal de suporte ainda não aparecer, veja a seção",
-    "The basics about installing, updating, pricing and scope of SAGUAS Client 0.1.0. If your support channel isn't listed yet, check the"
+    "O básico sobre instalação, atualização, gratuidade e escopo do SAGUAS Client 1.0.0. Se o seu canal de suporte ainda não aparecer, veja a seção",
+    "The basics about installing, updating, pricing and scope of SAGUAS Client 1.0.0. If your support channel isn't listed yet, check the"
   ],
   [
     ".",
@@ -468,8 +468,8 @@
     "How do I update?"
   ],
   [
-    "Baixe o pacote mais recente e substitua os arquivos do jogo pelos novos. Mantenha seus dados de usuário salvos — é onde ficam suas configurações, HUD, perfis, lista de guerra, atalhos, notas e temas. O SAGUAS Client 0.1.0 não tem atualização automática.",
-    "Download the latest package and replace the game files with the new ones. Keep your user data — it holds your settings, HUD, profiles, war list, binds, notes and themes. SAGUAS Client 0.1.0 has no automatic updates."
+    "Baixe o pacote mais recente e substitua os arquivos do jogo pelos novos. Mantenha seus dados de usuário salvos — é onde ficam suas configurações, HUD, perfis, lista de guerra, atalhos, notas e temas. O SAGUAS Client 1.0.0 não tem atualização automática.",
+    "Download the latest package and replace the game files with the new ones. Keep your user data — it holds your settings, HUD, profiles, war list, binds, notes and themes. SAGUAS Client 1.0.0 has no automatic updates."
   ],
   [
     "O cliente é gratuito?",
@@ -484,8 +484,8 @@
     "Which features are available?"
   ],
   [
-    "Editor de HUD, Estúdio de temas, perfis e sincronização, lista de guerra, notas, roda de atalhos, entrada rápida, modo foco, predefinição de antiping, Laboratório Sg, Mapa e estatísticas Sg, Diagnóstico de atalhos Sg, previsão de chegada e Kit de demos Sg. Ficam fora da versão 0.1.0: chat de voz, mídia no chat, multimapas e minijogos.",
-    "HUD editor, Theme Studio, profiles and sync, war list, notes, bind wheel, fast input, focus mode, antiping preset, Sg Lab, Sg map and stats, Sg bind doctor, finish prediction and Sg demo kit. Not included in 0.1.0: voice chat, chat media, multimapping and minigames."
+    "Editor de HUD, Estúdio de temas, perfis e sincronização, lista de guerra, notas, roda de atalhos, entrada rápida, modo foco, predefinição de antiping, Laboratório Sg, Mapa e estatísticas Sg, Diagnóstico de atalhos Sg, previsão de chegada e Kit de demos Sg. Ficam fora da versão 1.0.0: chat de voz, mídia no chat, multimapas e minijogos.",
+    "HUD editor, Theme Studio, profiles and sync, war list, notes, bind wheel, fast input, focus mode, antiping preset, Sg Lab, Sg map and stats, Sg bind doctor, finish prediction and Sg demo kit. Not included in 1.0.0: voice chat, chat media, multimapping and minigames."
   ],
   [
     "O cliente muda o jogo ou o servidor?",

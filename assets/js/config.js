@@ -5,9 +5,9 @@
  */
 window.SAGUAS_CONFIG = {
   download: {
-    href: "downloads/SAGUAS-Client-0.1.0-win64.zip",
-    fileName: "SAGUAS-Client-0.1.0-win64.zip",
-    version: "0.1.0",
+    href: "downloads/SAGUAS-Client-1.0.0-win64.zip",
+    fileName: "SAGUAS-Client-1.0.0-win64.zip",
+    version: "1.0.0",
     base: "DDNet 20.2.1",
     size: "59,3 MB",
     sha256: "B2D29330292D5C36315839ACC33077E70F29D130E1ED2846BB605AB59E932744",
