@@ -1,7 +1,7 @@
 /* ==========================================================================
    SAGUAS Client — landing page
    Visual language comes from the client itself: night-blue sky, gold crest,
-   green pill buttons with a blue icon disc, settings window with side tabs.
+   green pill buttons with a blue icon disc.
    Tokens -> base -> components -> sections -> dialogs -> responsive
    ========================================================================== */
 
@@ -60,6 +60,35 @@ body {
   font-size: 1rem;
   line-height: 1.6;
   -webkit-font-smoothing: antialiased;
+}
+
+/* Site background: the Copacabana promenade waves, drifting slowly */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0 -360px 0 0;
+  z-index: -3;
+  pointer-events: none;
+  opacity: 0.2;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='360' height='180'%3E%3Cpath fill='%231c46b4' d='M0 45C30 61 60 75 90 75 C120 75 150 61 180 45 C210 29 240 15 270 15 C300 15 330 29 360 45L360 135C330 151 300 165 270 165 C240 165 210 151 180 135 C150 119 120 105 90 105 C60 105 30 119 0 135Z'/%3E%3C/svg%3E");
+  animation: wavesDrift 40s linear infinite;
+}
+
+body::after {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: -3;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse 60vw 60vh at 100% 15%, rgba(0, 132, 47, 0.3), transparent),
+    radial-gradient(ellipse 60vw 70vh at 0% 90%, rgba(40, 96, 226, 0.32), transparent);
+}
+
+@keyframes wavesDrift {
+  to {
+    transform: translateX(-360px);
+  }
 }
 
 img {
@@ -434,9 +463,24 @@ html:not(.js) .lang-toggle {
 
 .hero {
   position: relative;
-  isolation: isolate;
   padding: calc(var(--header-h) + clamp(24px, 4vh, 52px)) 0 clamp(56px, 7vw, 96px);
   overflow: hidden;
+}
+
+/* Section backgrounds sit at -2 so the travelling emblem (-1) passes between
+   them and the content */
+.hero::before,
+.showcase::before,
+.community::before,
+.site-footer::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  background: rgba(5, 13, 43, 0.6);
+}
+
+.hero::before {
   background: radial-gradient(ellipse 64% 60% at 50% 40%, var(--sky), #10297a 50%, var(--bg) 100%);
 }
 
@@ -459,7 +503,7 @@ html:not(.js) .lang-toggle {
   position: absolute;
   left: 0;
   bottom: 0;
-  z-index: -1;
+  z-index: -2;
   width: 100%;
   height: clamp(420px, 56vw, 860px);
 }
@@ -627,87 +671,164 @@ html:not(.js) .lang-toggle {
   color: inherit;
 }
 
-/* ---------- Features: the settings window, tabs on the right ---------- */
+/* ---------- Features: the crest over the Brazilian flag ---------- */
 
-.settings {
+/* The hero ends in solid blue; let the waves surface gradually */
+.features {
+  position: relative;
+}
+
+.features::before {
+  content: '';
+  position: absolute;
+  inset: 0 0 auto;
+  z-index: -2;
+  height: 260px;
+  background: linear-gradient(var(--bg), transparent);
+}
+
+main {
+  position: relative;
+  overflow-x: clip;
+}
+
+.features__inner {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 212px;
-  align-items: start;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+  align-items: center;
+  gap: clamp(32px, 5vw, 72px);
 }
 
-.settings__tabs {
-  position: sticky;
-  top: calc(var(--header-h) + 20px);
-  grid-column: 2;
-  grid-row: 1;
-  display: grid;
-  gap: 6px;
-  padding-top: 24px;
+.features .section-head {
+  margin-bottom: 0;
 }
 
-.settings__tabs .chip {
-  justify-content: space-between;
-  min-height: 46px;
-  border: 0;
-  border-radius: 0 12px 12px 0;
-  background: rgba(20, 42, 114, 0.55);
-  text-align: left;
+.emblem-slot {
+  aspect-ratio: 600 / 420;
 }
 
-.settings__tabs .chip:hover {
-  background: var(--surface-2);
+.emblem {
+  position: relative;
+  perspective: 1100px;
 }
 
-.settings__tabs .chip.is-active {
-  background: var(--gold);
+/* main.js moves the emblem here and steers it along the page, behind the content */
+.emblem-flight {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
 }
 
-.features-grid {
-  grid-column: 1;
-  grid-row: 1;
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  align-content: start;
-  gap: 34px 44px;
-  min-height: 420px;
-  padding: clamp(24px, 3.4vw, 44px);
-  border-radius: 20px;
-  background: var(--surface);
+.emblem-flight .emblem {
+  position: absolute;
+  top: 0;
+  left: 0;
 }
 
-.feature-card {
-  display: grid;
-  grid-template-columns: 26px minmax(0, 1fr);
-  align-content: start;
-  gap: 16px;
+/* Light behind the emblem */
+.emblem::before {
+  content: '';
+  position: absolute;
+  inset: -12% -6%;
+  background: radial-gradient(closest-side, rgba(64, 120, 255, 0.5), rgba(64, 120, 255, 0));
 }
 
-.feature-card.is-hidden {
-  display: none;
+/* Spins around the middle of its thickness */
+.emblem__turn {
+  transform: rotateY(var(--spin, 0deg));
+  transform-origin: 50% 50% -46px;
+  transform-style: preserve-3d;
 }
 
-.feature-card__icon {
-  color: var(--gold);
-  line-height: 1;
+/* Mirror of the front pieces, so the emblem also has a face behind */
+.emblem__back {
+  position: absolute;
+  inset: 0;
+  transform: rotateY(180deg) translateZ(92px);
+  transform-style: preserve-3d;
 }
 
-.feature-card__icon .icon {
-  width: 26px;
-  height: 26px;
+.emblem__body {
+  position: relative;
+  aspect-ratio: 600 / 420;
+  transform-style: preserve-3d;
+  animation: emblemSway 7s ease-in-out infinite;
 }
 
-.feature-card h3 {
-  margin-bottom: 5px;
-  font-family: var(--font-display);
-  font-weight: 700;
-  font-size: 1.17rem;
-  line-height: 1.25;
+.emblem__layer {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
 }
 
-.feature-card p {
-  color: var(--text-2);
-  font-size: 0.96rem;
-  line-height: 1.58;
+/* Stacked copies give each piece its thickness */
+.emblem__edge--green {
+  fill: #00451a;
+  transform: translateZ(calc(-56px + var(--z) * 4px));
+}
+
+.emblem__green {
+  transform: translateZ(-36px);
+}
+
+.emblem__edge--gold {
+  fill: #a86400;
+  transform: translateZ(calc(-37px + var(--z) * 4px));
+}
+
+.emblem__gold {
+  transform: translateZ(-17px);
+}
+
+.emblem__disc {
+  transform: translateZ(-12px);
+}
+
+.emblem__crest {
+  inset: 25.5% 0 auto;
+  width: auto;
+  height: 49%;
+  aspect-ratio: 230 / 355;
+  margin-inline: auto;
+  -webkit-mask: url('../img/crest.png') center / contain no-repeat;
+  mask: url('../img/crest.png') center / contain no-repeat;
+}
+
+.emblem__crest--edge {
+  background: #9a5c00;
+  transform: translateZ(calc(-12px + var(--z) * 3px));
+}
+
+.emblem__crest--front {
+  background:
+    linear-gradient(105deg, transparent 42%, rgba(255, 255, 255, 0.95) 50%, transparent 58%) 130% 0 / 300% 100% no-repeat,
+    linear-gradient(180deg, #fff0a0, #ffc400 48%, #f0a200);
+  transform: translateZ(6px);
+  animation: crestShine 10s ease-in-out infinite;
+}
+
+@keyframes emblemSway {
+  0%,
+  100% {
+    transform: rotateX(3deg) rotateY(-9deg);
+  }
+  50% {
+    transform: rotateX(-3deg) rotateY(9deg);
+  }
+}
+
+@keyframes crestShine {
+  0%,
+  12% {
+    background-position: 130% 0, 0 0;
+  }
+  42%,
+  100% {
+    background-position: -30% 0, 0 0;
+  }
 }
 
 /* ---------- News ---------- */
@@ -877,7 +998,7 @@ html:not(.js) .lang-toggle {
 /* ---------- Gallery ---------- */
 
 .showcase {
-  background: var(--bg-deep);
+  position: relative;
 }
 
 .showcase__head {
@@ -1268,7 +1389,7 @@ html:not(.js) .lang-toggle {
 /* ---------- Community ---------- */
 
 .community {
-  background: var(--bg-deep);
+  position: relative;
 }
 
 .community-card {
@@ -1364,12 +1485,12 @@ html:not(.js) .lang-toggle {
 
 .site-footer {
   padding-bottom: 28px;
-  background: var(--bg-deep);
+  position: relative;
 }
 
 .footer__top {
   display: grid;
-  grid-template-columns: 1.5fr repeat(3, minmax(0, 1fr));
+  grid-template-columns: 2fr repeat(2, minmax(0, 1fr));
   gap: 40px;
   padding: 52px 0 42px;
   border-top: 1px solid var(--border);
@@ -1683,47 +1804,13 @@ dialog::backdrop {
   .download-panel__inner {
     grid-template-columns: minmax(0, 1fr);
   }
-
-  /* Tabs move above the window and scroll sideways */
-  .settings {
-    grid-template-columns: minmax(0, 1fr);
-  }
-
-  .settings__tabs,
-  .features-grid {
-    grid-column: 1;
-    grid-row: auto;
-  }
-
-  .settings__tabs {
-    position: static;
-    display: flex;
-    padding-top: 0;
-    overflow-x: auto;
-    scrollbar-width: none;
-  }
-
-  .settings__tabs::-webkit-scrollbar {
-    display: none;
-  }
-
-  .settings__tabs .chip {
-    flex: none;
-    border-radius: 12px 12px 0 0;
-  }
-
-  .settings__tabs .chip:focus-visible {
-    outline-offset: -4px;
-    outline-color: var(--text);
-  }
-
-  .features-grid {
-    min-height: 0;
-    border-radius: 0 0 20px 20px;
-  }
 }
 
 @media (max-width: 820px) {
+  .features__inner {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
   .faq-layout {
     grid-template-columns: minmax(0, 1fr);
     gap: 24px;
@@ -1758,13 +1845,8 @@ dialog::backdrop {
     width: min(100% - 36px, var(--container));
   }
 
-  .features-grid,
   .news-grid {
     grid-template-columns: minmax(0, 1fr);
-  }
-
-  .features-grid {
-    gap: 28px;
   }
 
   .news-grid {
@@ -1887,6 +1969,12 @@ dialog::backdrop {
 /* ---------- Reduced motion ---------- */
 
 @media (prefers-reduced-motion: reduce) {
+  body::before,
+  .emblem__body,
+  .emblem__crest--front {
+    animation: none;
+  }
+
   html {
     scroll-behavior: auto;
   }

@@ -16,12 +16,12 @@
   <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
   <link rel="preload" href="assets/fonts/space-grotesk-600.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/fonts/fonts.css?v=8ea74c14">
-  <link rel="stylesheet" href="assets/css/styles.css?v=a57471f5">
+  <link rel="stylesheet" href="assets/css/styles.css?v=8111b530">
   <script>document.documentElement.classList.add('js');</script>
   <script src="assets/js/config.js?v=16b2cf2f" defer></script>
-  <script src="assets/js/i18n.js?v=4e9f66f4" defer></script>
+  <script src="assets/js/i18n.js?v=932d00e3" defer></script>
   <script src="assets/js/news.js?v=08d420e9" defer></script>
-  <script src="assets/js/main.js?v=aeec726d" defer></script>
+  <script src="assets/js/main.js?v=c8370d76" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Pular para o conteúdo</a>
@@ -159,150 +159,49 @@
 
     <!-- FEATURES -->
     <section class="section features" id="features" aria-labelledby="features-title">
-      <div class="container">
+      <div class="container features__inner">
         <header class="section-head">
           <h2 id="features-title">Tudo que o cliente adiciona.<br><span class="grad">Nada que muda o jogo.</span></h2>
-          <p>Recursos reais da versão 1.0.0, organizados por área. Tudo opcional, pensado para melhorar a experiência sem mudar as regras do DDNet.</p>
+          <p>Editor de HUD, temas, ferramentas de treino e previsão de chegada, feitos no Brasil para quem joga DDNet. Tudo é opcional.</p>
         </header>
 
-        <div class="settings">
-        <div class="settings__tabs" role="group" aria-label="Filtrar recursos por categoria">
-          <button class="chip is-active" type="button" data-feature-filter="all" aria-pressed="true">Todos <span>18</span></button>
-          <button class="chip" type="button" data-feature-filter="gameplay" aria-pressed="false">Jogabilidade <span>2</span></button>
-          <button class="chip" type="button" data-feature-filter="hud" aria-pressed="false">Interface e HUD <span>5</span></button>
-          <button class="chip" type="button" data-feature-filter="custom" aria-pressed="false">Customização <span>4</span></button>
-          <button class="chip" type="button" data-feature-filter="performance" aria-pressed="false">Desempenho <span>3</span></button>
-          <button class="chip" type="button" data-feature-filter="tools" aria-pressed="false">Ferramentas <span>4</span></button>
-        </div>
-        <p class="sr-only" id="feature-count" aria-live="polite">18 recursos exibidos.</p>
-
-        <div class="features-grid" id="features-grid">
-          <article class="feature-card" data-category="gameplay">
-            <span class="feature-card__icon"><svg class="icon" aria-hidden="true"><use href="#i-focus"></use></svg></span>
-            <div>
-              <h3>Modo foco</h3>
-              <p>Oculte chat, nomes, placar e HUD para focar na corrida, escolhendo o que fica visível. Você continua podendo digitar e receber mensagens normalmente.</p>
-            </div>
-          </article>
-          <article class="feature-card" data-category="gameplay">
-            <span class="feature-card__icon"><svg class="icon" aria-hidden="true"><use href="#i-wave"></use></svg></span>
-            <div>
-              <h3>Predefinição de antiping</h3>
-              <p>Aplique uma predefinição competitiva de antiping com um clique e restaure os valores anteriores quando quiser.</p>
-            </div>
-          </article>
-          <article class="feature-card" data-category="hud">
-            <span class="feature-card__icon"><svg class="icon" aria-hidden="true"><use href="#i-layout"></use></svg></span>
-            <div>
-              <h3>Editor de HUD</h3>
-              <p>Arraste os módulos, redimensione pelo canto, encaixe nas bordas ou no centro e redefina a disposição. Sua organização fica salva automaticamente.</p>
-            </div>
-          </article>
-          <article class="feature-card" data-category="hud">
-            <span class="feature-card__icon"><svg class="icon" aria-hidden="true"><use href="#i-grid"></use></svg></span>
-            <div>
-              <h3>7 elementos de HUD</h3>
-              <p>Marca d'água, relógio, velocidade, aviso de predição, cronômetro de corrida, combo de gancho e previsão de chegada — todos posicionáveis no editor e ativados de forma independente.</p>
-            </div>
-          </article>
-          <article class="feature-card" data-category="hud">
-            <span class="feature-card__icon"><svg class="icon" aria-hidden="true"><use href="#i-compass"></use></svg></span>
-            <div>
-              <h3>Indicador fora da tela</h3>
-              <p>Uma seta aponta para a sua tee quando ela sai da câmera, com escala ajustável, distância opcional em tiles e opção de aparecer só em modos de corrida.</p>
-            </div>
-          </article>
-          <article class="feature-card" data-category="hud">
-            <span class="feature-card__icon"><svg class="icon" aria-hidden="true"><use href="#i-snow"></use></svg></span>
-            <div>
-              <h3>Tee congelada e rastros</h3>
-              <p>Marca tees congeladas com um losango de gelo e desenha um rastro que desvanece atrás da sua própria tee, com duração configurável.</p>
-            </div>
-          </article>
-          <article class="feature-card" data-category="hud">
-            <span class="feature-card__icon"><svg class="icon" aria-hidden="true"><use href="#i-type"></use></svg></span>
-            <div>
-              <h3>Fontes do HUD</h3>
-              <p>Escolha entre as fontes disponíveis no DDNet — DejaVu Sans, Glow Sans J Compressed Book e Source Han Sans — para deixar o HUD com o seu estilo.</p>
-            </div>
-          </article>
-          <article class="feature-card" data-category="custom">
-            <span class="feature-card__icon"><svg class="icon" aria-hidden="true"><use href="#i-palette"></use></svg></span>
-            <div>
-              <h3>Estúdio de temas</h3>
-              <p>Personalize as cores principais da interface ao vivo, ajuste os tons que preferir e salve sua paleta. Volte ao tema padrão quando quiser.</p>
-            </div>
-          </article>
-          <article class="feature-card" data-category="custom">
-            <span class="feature-card__icon"><svg class="icon" aria-hidden="true"><use href="#i-layers"></use></svg></span>
-            <div>
-              <h3>Perfis e sincronização</h3>
-              <p>Salve perfis nomeados com suas configurações, compare diferenças e combine apenas os ajustes que quiser de cada perfil.</p>
-            </div>
-          </article>
-          <article class="feature-card" data-category="custom">
-            <span class="feature-card__icon"><svg class="icon" aria-hidden="true"><use href="#i-flag"></use></svg></span>
-            <div>
-              <h3>Lista de guerra e notas</h3>
-              <p>Cadastre nomes ou clãs com motivo, receba aviso no chat ao entrar e destaque o nome em vermelho. Notas locais por jogador ou servidor avisam quando alguém entra.</p>
-            </div>
-          </article>
-          <article class="feature-card" data-category="custom">
-            <span class="feature-card__icon"><svg class="icon" aria-hidden="true"><use href="#i-wheel"></use></svg></span>
-            <div>
-              <h3>Roda de atalhos</h3>
-              <p>Roda radial com até 12 atalhos: segure a tecla, escolha o segmento com o mouse e solte para executar. Esc cancela sem executar.</p>
-            </div>
-          </article>
-          <article class="feature-card" data-category="performance">
-            <span class="feature-card__icon"><svg class="icon" aria-hidden="true"><use href="#i-bolt"></use></svg></span>
-            <div>
-              <h3>Entrada rápida</h3>
-              <p>Reduz o atraso visual dos seus comandos no cliente, sem alterar o que é enviado ao servidor.</p>
-            </div>
-          </article>
-          <article class="feature-card" data-category="performance">
-            <span class="feature-card__icon"><svg class="icon" aria-hidden="true"><use href="#i-graph"></use></svg></span>
-            <div>
-              <h3>Previsão de chegada</h3>
-              <p>Estima o progresso e o tempo restante até a linha de chegada, exibindo a previsão direto no HUD.</p>
-            </div>
-          </article>
-          <article class="feature-card" data-category="performance">
-            <span class="feature-card__icon"><svg class="icon" aria-hidden="true"><use href="#i-database"></use></svg></span>
-            <div>
-              <h3>Previsão mais rápida</h3>
-              <p>O cálculo da previsão é reaproveitado ao voltar para um mapa já visitado, deixando a estimativa pronta mais rápido.</p>
-            </div>
-          </article>
-          <article class="feature-card" data-category="tools">
-            <span class="feature-card__icon"><svg class="icon" aria-hidden="true"><use href="#i-timer"></use></svg></span>
-            <div>
-              <h3>Laboratório Sg</h3>
-              <p>Cronômetro por mapa com tempos parciais manuais, recorde pessoal salvo e comparação de tempos no HUD durante a corrida.</p>
-            </div>
-          </article>
-          <article class="feature-card" data-category="tools">
-            <span class="feature-card__icon"><svg class="icon" aria-hidden="true"><use href="#i-map"></use></svg></span>
-            <div>
-              <h3>Mapa e estatísticas Sg</h3>
-              <p>Consultas rápidas do mapa carregado e da sessão, com as teclas mais usadas e o desempenho do jogo.</p>
-            </div>
-          </article>
-          <article class="feature-card" data-category="tools">
-            <span class="feature-card__icon"><svg class="icon" aria-hidden="true"><use href="#i-tool"></use></svg></span>
-            <div>
-              <h3>Diagnóstico de atalhos Sg</h3>
-              <p>Verifica seus atalhos e aponta teclas duplicadas ou comandos inválidos, ajudando a limpar predefinições antigas.</p>
-            </div>
-          </article>
-          <article class="feature-card" data-category="tools">
-            <span class="feature-card__icon"><svg class="icon" aria-hidden="true"><use href="#i-film"></use></svg></span>
-            <div>
-              <h3>Kit de demos Sg</h3>
-              <p>Atalhos para marcar a linha do tempo, cortar início e fim, pausar, ajustar a velocidade e salvar reproduções das demos do DDNet.</p>
-            </div>
-          </article>
+        <div class="emblem-slot" id="emblem-slot">
+        <div class="emblem" id="emblem" role="img" aria-label="Emblema do SAGUAS Client sobre o losango e o círculo estrelado da bandeira do Brasil">
+          <div class="emblem__turn">
+          <div class="emblem__body">
+            <svg class="emblem__layer emblem__edge emblem__edge--green" style="--z:1" viewBox="-300 -210 600 420" aria-hidden="true"><path d="M-286 0 0 -194 286 0 0 194Z"/></svg>
+            <svg class="emblem__layer emblem__edge emblem__edge--green" style="--z:2" viewBox="-300 -210 600 420" aria-hidden="true"><path d="M-286 0 0 -194 286 0 0 194Z"/></svg>
+            <svg class="emblem__layer emblem__edge emblem__edge--green" style="--z:3" viewBox="-300 -210 600 420" aria-hidden="true"><path d="M-286 0 0 -194 286 0 0 194Z"/></svg>
+            <svg class="emblem__layer emblem__edge emblem__edge--green" style="--z:4" viewBox="-300 -210 600 420" aria-hidden="true"><path d="M-286 0 0 -194 286 0 0 194Z"/></svg>
+            <svg class="emblem__layer emblem__green" viewBox="-300 -210 600 420" aria-hidden="true">
+              <defs><linearGradient id="em-green" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#00a844"/><stop offset="1" stop-color="#005c24"/></linearGradient></defs>
+              <path fill="#4fe08a" d="M-286 0 0 -194V-180L-266 0Z"/><path fill="#12b455" d="M0 -194 286 0H266L0 -180Z"/><path fill="#003d17" d="M286 0 0 194V180L266 0Z"/><path fill="#007a30" d="M0 194 -286 0H-266L0 180Z"/><path fill="url(#em-green)" d="M-266 0 0 -180 266 0 0 180Z"/>
+            </svg>
+            <svg class="emblem__layer emblem__edge emblem__edge--gold" style="--z:1" viewBox="-300 -210 600 420" aria-hidden="true"><path d="M-236 0 0 -160 236 0 0 160Z"/></svg>
+            <svg class="emblem__layer emblem__edge emblem__edge--gold" style="--z:2" viewBox="-300 -210 600 420" aria-hidden="true"><path d="M-236 0 0 -160 236 0 0 160Z"/></svg>
+            <svg class="emblem__layer emblem__edge emblem__edge--gold" style="--z:3" viewBox="-300 -210 600 420" aria-hidden="true"><path d="M-236 0 0 -160 236 0 0 160Z"/></svg>
+            <svg class="emblem__layer emblem__edge emblem__edge--gold" style="--z:4" viewBox="-300 -210 600 420" aria-hidden="true"><path d="M-236 0 0 -160 236 0 0 160Z"/></svg>
+            <svg class="emblem__layer emblem__gold" viewBox="-300 -210 600 420" aria-hidden="true">
+              <defs><linearGradient id="em-gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffdf52"/><stop offset=".5" stop-color="#ffc400"/><stop offset="1" stop-color="#e89a00"/></linearGradient></defs>
+              <path fill="#fff3b0" d="M-236 0 0 -160V-147L-217 0Z"/><path fill="#ffd83d" d="M0 -160 236 0H217L0 -147Z"/><path fill="#a86400" d="M236 0 0 160V147L217 0Z"/><path fill="#d98c00" d="M0 160 -236 0H-217L0 147Z"/><path fill="url(#em-gold)" d="M-217 0 0 -147 217 0 0 147Z"/>
+            </svg>
+            <svg class="emblem__layer emblem__disc" viewBox="-300 -210 600 420" aria-hidden="true">
+              <defs>
+                <radialGradient id="em-disc" cx=".36" cy=".28" r=".85"><stop stop-color="#2f66e8"/><stop offset=".5" stop-color="#0d2f9c"/><stop offset="1" stop-color="#051450"/></radialGradient>
+                <linearGradient id="em-rim" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff6c2"/><stop offset=".45" stop-color="#ffc400"/><stop offset="1" stop-color="#8f5500"/></linearGradient>
+              </defs>
+              <circle r="138" fill="url(#em-rim)"/><circle r="130" fill="url(#em-disc)"/>
+              <path d="M-126 -18Q10 -62 121 42" fill="none" stroke="#fff" stroke-opacity=".2" stroke-width="22"/>
+              <g fill="#fff"><circle cx="-62" cy="-18" r="3"/><circle cx="-20" cy="-58" r="3.4"/><circle cx="38" cy="-66" r="2.6"/><circle cx="70" cy="-30" r="3"/><circle cx="-92" cy="22" r="4"/><circle cx="-70" cy="46" r="2.6"/><circle cx="-48" cy="30" r="2.4"/><circle cx="-84" cy="56" r="2.4"/><circle cx="-30" cy="74" r="3"/><circle cx="0" cy="52" r="3.8"/><circle cx="-12" cy="84" r="2.6"/><circle cx="14" cy="80" r="2.4"/><circle cx="4" cy="104" r="3"/><circle cx="44" cy="44" r="2.8"/><circle cx="60" cy="62" r="3.6"/><circle cx="52" cy="84" r="2.6"/><circle cx="76" cy="78" r="2.4"/><circle cx="88" cy="44" r="3"/><circle cx="98" cy="8" r="2.6"/><circle cx="-100" cy="-30" r="2.4"/><circle cx="-52" cy="-84" r="2.6"/><circle cx="10" cy="-98" r="3"/><circle cx="66" cy="-78" r="2.4"/><circle cx="36" cy="100" r="2.2"/><circle cx="-60" cy="92" r="2.2"/><circle cx="104" cy="-22" r="2.2"/><circle cx="-34" cy="-28" r="2"/></g>
+            </svg>
+            <span class="emblem__layer emblem__crest emblem__crest--edge" style="--z:1"></span>
+            <span class="emblem__layer emblem__crest emblem__crest--edge" style="--z:2"></span>
+            <span class="emblem__layer emblem__crest emblem__crest--edge" style="--z:3"></span>
+            <span class="emblem__layer emblem__crest emblem__crest--edge" style="--z:4"></span>
+            <span class="emblem__layer emblem__crest emblem__crest--edge" style="--z:5"></span>
+            <span class="emblem__layer emblem__crest emblem__crest--front"></span>
+          </div>
+          </div>
         </div>
         </div>
       </div>
@@ -630,14 +529,6 @@
           <a href="#download">Download</a>
           <a href="#faq">Dúvidas</a>
           <a href="#community">Comunidade</a>
-        </nav>
-
-        <nav class="footer__col" aria-label="Recursos em destaque">
-          <h4>Recursos</h4>
-          <a href="#features" data-filter-link="hud">Editor de HUD</a>
-          <a href="#features" data-filter-link="custom">Estúdio de temas</a>
-          <a href="#features" data-filter-link="tools">Laboratório Sg</a>
-          <a href="#features" data-filter-link="gameplay">Modo foco</a>
           <a href="#download" data-open-changelog>Histórico</a>
         </nav>
 

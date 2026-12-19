@@ -189,31 +189,6 @@
     });
   }
 
-  /* ---------- Feature filters ---------- */
-  const featureButtons = $$('[data-feature-filter]');
-  const featureCards = $$('#features-grid .feature-card');
-  const featureCount = $('#feature-count');
-
-  const setFeatureFilter = (filter) => {
-    let count = 0;
-    featureButtons.forEach((btn) => {
-      const active = btn.dataset.featureFilter === filter;
-      btn.classList.toggle('is-active', active);
-      btn.setAttribute('aria-pressed', active ? 'true' : 'false');
-    });
-    featureCards.forEach((card) => {
-      const show = filter === 'all' || card.dataset.category === filter;
-      card.classList.toggle('is-hidden', !show);
-      if (show) count += 1;
-    });
-    if (featureCount) {
-      featureCount.textContent = `${count} ${count === 1 ? 'recurso exibido' : 'recursos exibidos'}.`;
-    }
-  };
-  featureButtons.forEach((btn) => {
-    btn.addEventListener('click', () => setFeatureFilter(btn.dataset.featureFilter));
-  });
-
   /* ---------- Gallery filters + lightbox ---------- */
   const galleryButtons = $$('[data-gallery-filter]');
   const shots = $$('#gallery .shot');
@@ -332,15 +307,6 @@
   }
 
   /* ---------- Footer shortcuts to filters ---------- */
-  $$('[data-filter-link]').forEach((link) => {
-    link.addEventListener('click', (event) => {
-      const filter = link.dataset.filterLink;
-      event.preventDefault();
-      setFeatureFilter(filter);
-      const target = document.getElementById('features');
-      if (target) target.scrollIntoView({ behavior: motionOK() ? 'smooth' : 'auto', block: 'start' });
-    });
-  });
   $$('[data-filter-link-gallery]').forEach((link) => {
     link.addEventListener('click', (event) => {
       const filter = link.dataset.filterLinkGallery;
@@ -400,5 +366,126 @@
         if (copyStatus) copyStatus.textContent = 'Não foi possível copiar. Selecione o hash manualmente.';
       }
     });
+  }
+
+  /* ---------- Emblem: travels from the hero logo to the footer logo ---------- */
+  const emblem = $('#emblem');
+  const slot = $('#emblem-slot');
+  const heroLogo = $('.hero__logo');
+  const footerBrand = $('.footer__brand .brand');
+  if (emblem && slot && heroLogo && footerBrand && motionOK()) {
+    const body = $('.emblem__body', emblem);
+    const back = document.createElement('div');
+    back.className = 'emblem__back';
+    [...body.children].forEach((layer) => {
+      if (!layer.classList.contains('emblem__edge--green')) back.appendChild(layer.cloneNode(true));
+    });
+    body.appendChild(back);
+
+    const flight = document.createElement('div');
+    flight.className = 'emblem-flight';
+    flight.appendChild(emblem);
+    document.body.appendChild(flight);
+
+    const clamp01 = (n) => Math.max(0, Math.min(1, n));
+    const smooth = (n) => { const t = clamp01(n); return t * t * (3 - 2 * t); };
+    const mix = (a, b, t) => a + (b - a) * t;
+
+    let route = null;
+    let scrolled = null; // eased scroll position
+    let emblemFrame = 0;
+
+    const measure = () => {
+      const top = window.scrollY;
+      const wide = document.documentElement.clientWidth;
+      const tall = window.innerHeight;
+      const box = slot.getBoundingClientRect();
+      // Small resting place to the right of a logo, as tall as the logo if it fits
+      const dock = (element) => {
+        const logo = element.getBoundingClientRect();
+        const gap = Math.max(6, logo.height * 0.16);
+        const width = Math.min(logo.height * 1.5, wide - logo.right - gap - 6);
+        return { x: logo.right + gap + width / 2, y: logo.top + top + logo.height / 2, scale: width / box.width };
+      };
+      const start = dock(heroLogo);
+      const end = dock(footerBrand);
+      const featureAt = box.top + top + box.height / 2 - tall / 2;
+      const last = document.documentElement.scrollHeight - tall;
+      route = {
+        start,
+        end,
+        wide,
+        middle: tall / 2,
+        slotX: box.left + box.width / 2,
+        arrive: Math.max(1, featureAt - 70),
+        leave: featureAt + 70,
+        // On short screens the footer logo scrolls on: land while it is still in view
+        finish: Math.max(featureAt + 400, Math.min(last, end.y - 150)),
+        width: box.width,
+        height: box.height
+      };
+      emblem.style.width = `${box.width}px`;
+    };
+
+    const place = (at) => {
+      const r = route;
+      let x;
+      let y;
+      let scale;
+      let opacity;
+      let spin;
+      if (at <= r.leave) {
+        // Hero logo to the feature section: one S, one full turn
+        const t = clamp01(at / r.arrive);
+        const e = smooth(t);
+        // Right curve, then a wider left one that clears the hero screenshot
+        const right = r.wide * (r.wide > 820 ? 0.94 : 0.84) - mix(r.start.x, r.slotX, 0.25);
+        const left = mix(r.start.x, r.slotX, 0.75) - r.wide * (r.wide > 820 ? 0.08 : 0.25);
+        x = mix(r.start.x, r.slotX, e) + Math.sin(e * Math.PI * 2) * (e < 0.5 ? Math.max(0, right) : left);
+        y = mix(r.start.y, r.middle, e);
+        scale = mix(r.start.scale, 1, e);
+        opacity = 1 - Math.sin(t * Math.PI) * 0.45;
+        spin = smooth(Math.pow(t, 0.75)) * 360; // slightly ahead, so the curves show a face
+      } else {
+        // Down the page as a backdrop, then small again beside the footer logo
+        const length = r.finish - r.leave;
+        const gone = at - r.leave;
+        const u = clamp01(gone / length);
+        const curves = Math.max(1, Math.round(length / 2600));
+        const landing = Math.min(900, length * 0.4);
+        const land = smooth((gone - (length - landing)) / landing);
+        const roam = smooth(gone / Math.min(500, length * 0.3));
+        const roamX = mix(r.slotX, r.wide / 2, roam) + Math.sin(u * Math.PI * 2 * curves) * r.wide * 0.2 * roam;
+        x = mix(roamX, r.end.x, land);
+        y = mix(r.middle, r.end.y - Math.max(r.finish, window.scrollY), land);
+        scale = mix(mix(1, r.wide > 820 ? 1.3 : 1.05, roam), r.end.scale, land);
+        opacity = mix(mix(1, 0.23, roam), 1, smooth((land - 0.86) / 0.14));
+        spin = smooth(u) * 360 * Math.max(1, Math.round(length / 1500));
+      }
+      // Rush past the edge-on angles and linger on the faces
+      spin -= Math.sin(spin * Math.PI / 90) * 23;
+      emblem.style.transform = `translate(${(x - r.width / 2).toFixed(2)}px, ${(y - r.height / 2).toFixed(2)}px) scale(${scale.toFixed(4)})`;
+      emblem.style.opacity = opacity.toFixed(3);
+      emblem.style.setProperty('--spin', `${spin.toFixed(2)}deg`);
+    };
+
+    const step = () => {
+      const goal = window.scrollY;
+      // Ease toward the goal so wheel steps are not jerky
+      scrolled = scrolled === null ? goal : mix(scrolled, goal, 0.14);
+      const settled = Math.abs(goal - scrolled) < 0.5;
+      if (settled) scrolled = goal;
+      place(scrolled);
+      emblemFrame = settled ? 0 : requestAnimationFrame(step);
+    };
+    const requestStep = () => {
+      if (!emblemFrame) emblemFrame = requestAnimationFrame(step);
+    };
+    const refresh = () => { measure(); requestStep(); };
+    window.addEventListener('scroll', requestStep, { passive: true });
+    window.addEventListener('resize', refresh, { passive: true });
+    document.addEventListener('saguas:langchange', refresh);
+    if ('ResizeObserver' in window) new ResizeObserver(refresh).observe(document.body);
+    refresh();
   }
 })();
