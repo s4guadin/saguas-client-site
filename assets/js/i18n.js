@@ -4,12 +4,44 @@
 
   const STRINGS = [
   [
-    "Editor de HUD, temas, ferramentas de treino e previsão de chegada, feitos no Brasil para quem joga DDNet. Tudo é opcional.",
-    "HUD editor, themes, training tools and finish prediction, made in Brazil for people who play DDNet. Everything is optional."
+    "Deixe com a sua cor.",
+    "Make it your color."
   ],
   [
-    "Emblema do SAGUAS Client sobre o losango e o círculo estrelado da bandeira do Brasil",
-    "SAGUAS Client emblem over the rhombus and starry disc of the Brazilian flag"
+    "O cliente tem um estúdio de temas para você montar o seu visual. Comece pintando o S:",
+    "The client has a theme studio for building your own look. Start by painting the S:"
+  ],
+  [
+    "Cor do S",
+    "Color of the S"
+  ],
+  [
+    "Ouro",
+    "Gold"
+  ],
+  [
+    "Verde",
+    "Green"
+  ],
+  [
+    "Azul",
+    "Blue"
+  ],
+  [
+    "Rosa",
+    "Pink"
+  ],
+  [
+    "Vermelho",
+    "Red"
+  ],
+  [
+    "Prata",
+    "Silver"
+  ],
+  [
+    "Símbolo do SAGUAS Client: um S com coroa",
+    "SAGUAS Client symbol: an S with a crown"
   ],
   [
     "Pular para o conteúdo",

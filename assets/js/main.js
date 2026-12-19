@@ -372,20 +372,23 @@
   const emblem = $('#emblem');
   const slot = $('#emblem-slot');
   const heroLogo = $('.hero__logo');
-  const footerBrand = $('.footer__brand .brand');
-  if (emblem && slot && heroLogo && footerBrand && motionOK()) {
-    const body = $('.emblem__body', emblem);
-    const back = document.createElement('div');
-    back.className = 'emblem__back';
-    [...body.children].forEach((layer) => {
-      if (!layer.classList.contains('emblem__edge--green')) back.appendChild(layer.cloneNode(true));
-    });
-    body.appendChild(back);
-
+  const colors = $('#emblem-colors');
+  if (emblem && colors) {
+    const paint = () => {
+      const picked = $('input:checked', colors);
+      if (picked) emblem.dataset.color = picked.value;
+    };
+    colors.addEventListener('change', paint);
+    paint(); // browsers may restore the last choice on reload
+  }
+  const footerLogo = $('.footer__brand .brand__logo');
+  if (emblem && slot && heroLogo && footerLogo && motionOK()) {
     const flight = document.createElement('div');
     flight.className = 'emblem-flight';
     flight.appendChild(emblem);
     document.body.appendChild(flight);
+    // The emblem stands in for the S of both logos, so hide the printed ones
+    document.documentElement.classList.add('has-flying-s');
 
     const clamp01 = (n) => Math.max(0, Math.min(1, n));
     const smooth = (n) => { const t = clamp01(n); return t * t * (3 - 2 * t); };
@@ -394,21 +397,26 @@
     let route = null;
     let scrolled = null; // eased scroll position
     let emblemFrame = 0;
+    let pointer = null; // last mouse position, or null when there is none to follow
+    const look = { x: 0, y: 0 }; // eased direction toward the mouse, -1 to 1
+    const centre = { x: 0, y: 0 };
 
     const measure = () => {
       const top = window.scrollY;
       const wide = document.documentElement.clientWidth;
       const tall = window.innerHeight;
       const box = slot.getBoundingClientRect();
-      // Small resting place to the right of a logo, as tall as the logo if it fits
-      const dock = (element) => {
-        const logo = element.getBoundingClientRect();
-        const gap = Math.max(6, logo.height * 0.16);
-        const width = Math.min(logo.height * 1.5, wide - logo.right - gap - 6);
-        return { x: logo.right + gap + width / 2, y: logo.top + top + logo.height / 2, scale: width / box.width };
+      // Where the S sits inside a logo image, given its bounds as fractions of the image
+      const dock = (image, [x0, y0, x1, y1]) => {
+        const logo = image.getBoundingClientRect();
+        return {
+          x: logo.left + logo.width * (x0 + x1) / 2,
+          y: logo.top + top + logo.height * (y0 + y1) / 2,
+          scale: logo.height * (y1 - y0) / (box.height * 0.9715) // the mask has a small margin
+        };
       };
-      const start = dock(heroLogo);
-      const end = dock(footerBrand);
+      const start = dock(heroLogo, [1 / 755, 1 / 244, 157 / 755, 243 / 244]);
+      const end = dock(footerLogo, [153 / 512, 65 / 512, 381 / 512, 418 / 512]);
       const featureAt = box.top + top + box.height / 2 - tall / 2;
       const last = document.documentElement.scrollHeight - tall;
       route = {
@@ -417,7 +425,9 @@
         wide,
         middle: tall / 2,
         slotX: box.left + box.width / 2,
-        arrive: Math.max(1, featureAt - 70),
+        // Stacked layout: settle in the slot as soon as it shows, clear of the colour buttons
+        arrive: Math.max(1, featureAt - (wide > 820 ? 70 : tall * 0.3)),
+        slotY: wide > 820 ? 0 : box.top + top + box.height / 2,
         leave: featureAt + 70,
         // On short screens the footer logo scrolls on: land while it is still in view
         finish: Math.max(featureAt + 400, Math.min(last, end.y - 150)),
@@ -433,19 +443,17 @@
       let y;
       let scale;
       let opacity;
-      let spin;
       if (at <= r.leave) {
-        // Hero logo to the feature section: one S, one full turn
+        // Hero logo to the feature section: one S-shaped path
         const t = clamp01(at / r.arrive);
         const e = smooth(t);
         // Right curve, then a wider left one that clears the hero screenshot
         const right = r.wide * (r.wide > 820 ? 0.94 : 0.84) - mix(r.start.x, r.slotX, 0.25);
         const left = mix(r.start.x, r.slotX, 0.75) - r.wide * (r.wide > 820 ? 0.08 : 0.25);
         x = mix(r.start.x, r.slotX, e) + Math.sin(e * Math.PI * 2) * (e < 0.5 ? Math.max(0, right) : left);
-        y = mix(r.start.y, r.middle, e);
+        y = mix(r.start.y, Math.max(r.middle, Math.min(r.slotY - window.scrollY, r.middle * 1.7)), e);
         scale = mix(r.start.scale, 1, e);
         opacity = 1 - Math.sin(t * Math.PI) * 0.45;
-        spin = smooth(Math.pow(t, 0.75)) * 360; // slightly ahead, so the curves show a face
       } else {
         // Down the page as a backdrop, then small again beside the footer logo
         const length = r.finish - r.leave;
@@ -460,22 +468,30 @@
         y = mix(r.middle, r.end.y - Math.max(r.finish, window.scrollY), land);
         scale = mix(mix(1, r.wide > 820 ? 1.3 : 1.05, roam), r.end.scale, land);
         opacity = mix(mix(1, 0.23, roam), 1, smooth((land - 0.86) / 0.14));
-        spin = smooth(u) * 360 * Math.max(1, Math.round(length / 1500));
       }
-      // Rush past the edge-on angles and linger on the faces
-      spin -= Math.sin(spin * Math.PI / 90) * 23;
+      centre.x = x;
+      centre.y = y;
+      // Lean toward the mouse as well as facing it
+      x += look.x * 46 * scale * Math.min(1, scale);
+      y += look.y * 34 * scale * Math.min(1, scale);
       emblem.style.transform = `translate(${(x - r.width / 2).toFixed(2)}px, ${(y - r.height / 2).toFixed(2)}px) scale(${scale.toFixed(4)})`;
       emblem.style.opacity = opacity.toFixed(3);
-      emblem.style.setProperty('--spin', `${spin.toFixed(2)}deg`);
+      emblem.style.setProperty('--tilt-x', `${(look.y * -30).toFixed(2)}deg`);
+      emblem.style.setProperty('--tilt-y', `${(look.x * 42).toFixed(2)}deg`);
     };
 
     const step = () => {
       const goal = window.scrollY;
       // Ease toward the goal so wheel steps are not jerky
       scrolled = scrolled === null ? goal : mix(scrolled, goal, 0.14);
-      const settled = Math.abs(goal - scrolled) < 0.5;
-      if (settled) scrolled = goal;
+      if (Math.abs(goal - scrolled) < 0.5) scrolled = goal;
+      const aim = (from, to, reach) => Math.max(-1, Math.min(1, (to - from) / reach));
+      const lookX = pointer ? aim(centre.x, pointer.x, route.wide * 0.45) : 0;
+      const lookY = pointer ? aim(centre.y, pointer.y, route.middle) : 0;
+      look.x = mix(look.x, lookX, 0.1);
+      look.y = mix(look.y, lookY, 0.1);
       place(scrolled);
+      const settled = scrolled === goal && Math.abs(lookX - look.x) + Math.abs(lookY - look.y) < 0.002;
       emblemFrame = settled ? 0 : requestAnimationFrame(step);
     };
     const requestStep = () => {
@@ -485,6 +501,15 @@
     window.addEventListener('scroll', requestStep, { passive: true });
     window.addEventListener('resize', refresh, { passive: true });
     document.addEventListener('saguas:langchange', refresh);
+    window.addEventListener('pointermove', (event) => {
+      if (event.pointerType === 'touch') return;
+      pointer = { x: event.clientX, y: event.clientY };
+      requestStep();
+    }, { passive: true });
+    document.documentElement.addEventListener('pointerleave', () => {
+      pointer = null;
+      requestStep();
+    });
     if ('ResizeObserver' in window) new ResizeObserver(refresh).observe(document.body);
     refresh();
   }

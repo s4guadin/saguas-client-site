@@ -707,9 +707,131 @@ main {
   aspect-ratio: 600 / 420;
 }
 
+/* Registered so a colour change fades instead of jumping */
+@property --s-light {
+  syntax: '<color>';
+  inherits: true;
+  initial-value: #fff0a0;
+}
+
+@property --s-mid {
+  syntax: '<color>';
+  inherits: true;
+  initial-value: #ffc400;
+}
+
+@property --s-low {
+  syntax: '<color>';
+  inherits: true;
+  initial-value: #f0a200;
+}
+
+@property --s-edge-top {
+  syntax: '<color>';
+  inherits: true;
+  initial-value: #b87400;
+}
+
+@property --s-edge-low {
+  syntax: '<color>';
+  inherits: true;
+  initial-value: #7a4300;
+}
+
 .emblem {
+  --s-light: #fff0a0;
+  --s-mid: #ffc400;
+  --s-low: #f0a200;
+  --s-edge-top: #b87400;
+  --s-edge-low: #7a4300;
   position: relative;
   perspective: 1100px;
+  transition: --s-light 0.45s, --s-mid 0.45s, --s-low 0.45s, --s-edge-top 0.45s, --s-edge-low 0.45s;
+}
+
+.emblem[data-color='green'] {
+  --s-light: #b6ffd0;
+  --s-mid: #22cf6b;
+  --s-low: #00a247;
+  --s-edge-top: #007a34;
+  --s-edge-low: #00421c;
+}
+
+.emblem[data-color='blue'] {
+  --s-light: #c8e6ff;
+  --s-mid: #4aa3ff;
+  --s-low: #2271ea;
+  --s-edge-top: #1a4fae;
+  --s-edge-low: #0c2a6b;
+}
+
+.emblem[data-color='pink'] {
+  --s-light: #ffd3ea;
+  --s-mid: #ff6bb5;
+  --s-low: #ea3d92;
+  --s-edge-top: #a82468;
+  --s-edge-low: #5e0f38;
+}
+
+.emblem[data-color='red'] {
+  --s-light: #ffc9bd;
+  --s-mid: #ff5a43;
+  --s-low: #e0301c;
+  --s-edge-top: #9c1d0e;
+  --s-edge-low: #540c04;
+}
+
+.emblem[data-color='silver'] {
+  --s-light: #ffffff;
+  --s-mid: #d3dcf0;
+  --s-low: #a5b3d1;
+  --s-edge-top: #6d7b9b;
+  --s-edge-low: #3c4663;
+}
+
+.swatches {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 0;
+  margin: 26px 0 0;
+  border: 0;
+}
+
+.swatch {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 44px;
+  padding: 6px 18px 6px 8px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: rgba(10, 37, 128, 0.55);
+  color: var(--text);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.swatch:hover {
+  border-color: var(--swatch);
+}
+
+.swatch:has(input:checked) {
+  border-color: var(--swatch);
+  box-shadow: inset 0 0 0 1px var(--swatch);
+}
+
+.swatch:has(input:focus-visible) {
+  outline: 3px solid var(--gold);
+  outline-offset: 3px;
+}
+
+.swatch__dot {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: var(--swatch);
 }
 
 /* main.js moves the emblem here and steers it along the page, behind the content */
@@ -727,6 +849,15 @@ main {
   left: 0;
 }
 
+/* The S of these two logos is drawn by the emblem itself */
+.has-flying-s .hero__logo {
+  clip-path: inset(0 0 0 23.5%);
+}
+
+.has-flying-s .footer__brand .brand__logo {
+  opacity: 0;
+}
+
 /* Light behind the emblem */
 .emblem::before {
   content: '';
@@ -735,18 +866,9 @@ main {
   background: radial-gradient(closest-side, rgba(64, 120, 255, 0.5), rgba(64, 120, 255, 0));
 }
 
-/* Spins around the middle of its thickness */
+/* main.js turns the emblem toward the mouse */
 .emblem__turn {
-  transform: rotateY(var(--spin, 0deg));
-  transform-origin: 50% 50% -46px;
-  transform-style: preserve-3d;
-}
-
-/* Mirror of the front pieces, so the emblem also has a face behind */
-.emblem__back {
-  position: absolute;
-  inset: 0;
-  transform: rotateY(180deg) translateZ(92px);
+  transform: rotateX(var(--tilt-x, 0deg)) rotateY(var(--tilt-y, 0deg));
   transform-style: preserve-3d;
 }
 
@@ -754,69 +876,45 @@ main {
   position: relative;
   aspect-ratio: 600 / 420;
   transform-style: preserve-3d;
-  animation: emblemSway 7s ease-in-out infinite;
-}
-
-.emblem__layer {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-}
-
-/* Stacked copies give each piece its thickness */
-.emblem__edge--green {
-  fill: #00451a;
-  transform: translateZ(calc(-56px + var(--z) * 4px));
-}
-
-.emblem__green {
-  transform: translateZ(-36px);
-}
-
-.emblem__edge--gold {
-  fill: #a86400;
-  transform: translateZ(calc(-37px + var(--z) * 4px));
-}
-
-.emblem__gold {
-  transform: translateZ(-17px);
-}
-
-.emblem__disc {
-  transform: translateZ(-12px);
 }
 
 .emblem__crest {
-  inset: 25.5% 0 auto;
-  width: auto;
-  height: 49%;
-  aspect-ratio: 230 / 355;
+  position: absolute;
+  inset: 0;
+  height: 100%;
+  aspect-ratio: 714 / 1089;
   margin-inline: auto;
-  -webkit-mask: url('../img/crest.png') center / contain no-repeat;
-  mask: url('../img/crest.png') center / contain no-repeat;
+  -webkit-mask: url('../img/crest-mask.png') center / contain no-repeat;
+  mask: url('../img/crest-mask.png') center / contain no-repeat;
 }
 
+/* Stacked darker copies give it thickness */
 .emblem__crest--edge {
-  background: #9a5c00;
-  transform: translateZ(calc(-12px + var(--z) * 3px));
+  background: linear-gradient(180deg, var(--s-edge-top), var(--s-edge-low));
+  transform: translateZ(calc(-40px + var(--z) * 4px));
 }
 
 .emblem__crest--front {
   background:
     linear-gradient(105deg, transparent 42%, rgba(255, 255, 255, 0.95) 50%, transparent 58%) 130% 0 / 300% 100% no-repeat,
-    linear-gradient(180deg, #fff0a0, #ffc400 48%, #f0a200);
-  transform: translateZ(6px);
+    linear-gradient(180deg, var(--s-light), var(--s-mid) 48%, var(--s-low));
   animation: crestShine 10s ease-in-out infinite;
+}
+
+/* No mouse to follow on touch screens: sway gently instead */
+@media (hover: none) {
+  .emblem__body {
+    animation: emblemSway 7s ease-in-out infinite;
+  }
 }
 
 @keyframes emblemSway {
   0%,
   100% {
-    transform: rotateX(3deg) rotateY(-9deg);
+    transform: rotateX(4deg) rotateY(-18deg);
   }
   50% {
-    transform: rotateX(-3deg) rotateY(9deg);
+    transform: rotateX(-4deg) rotateY(18deg);
   }
 }
 
