@@ -467,27 +467,10 @@ html:not(.js) .lang-toggle {
   overflow: hidden;
 }
 
-/* Section backgrounds sit at -2 so the travelling emblem (-1) passes between
-   them and the content */
-.hero::before,
-.showcase::before,
-.community::before,
-.site-footer::before {
-  content: '';
-  position: absolute;
-  inset: 0;
-  z-index: -2;
-  background: rgba(5, 13, 43, 0.6);
-}
-
-.hero::before {
-  background: radial-gradient(ellipse 64% 60% at 50% 40%, var(--sky), #10297a 50%, var(--bg) 100%);
-}
-
 .hero__stars {
   position: absolute;
-  inset: 0;
-  z-index: -2;
+  inset: 0 0 auto;
+  height: 900px;
   background-image:
     radial-gradient(circle, #fff 1px, transparent 1.6px),
     radial-gradient(circle, rgba(255, 255, 255, 0.7) 1px, transparent 1.6px),
@@ -497,27 +480,6 @@ html:not(.js) .lang-toggle {
   background-position: 40px 60px, 130px 20px, 220px 190px, 75px 110px;
   -webkit-mask-image: radial-gradient(ellipse 620px 560px at 50% 340px, transparent 70%, #000 100%);
   mask-image: radial-gradient(ellipse 620px 560px at 50% 340px, transparent 70%, #000 100%);
-}
-
-.hero__ridges {
-  position: absolute;
-  left: 0;
-  bottom: 0;
-  z-index: -2;
-  width: 100%;
-  height: clamp(420px, 56vw, 860px);
-}
-
-.ridge--far {
-  fill: #0c2068;
-  stroke: #3564d8;
-  stroke-width: 2;
-}
-
-.ridge--near {
-  fill: var(--bg);
-  stroke: #21459f;
-  stroke-width: 2;
 }
 
 .hero__inner {
@@ -678,15 +640,6 @@ html:not(.js) .lang-toggle {
   position: relative;
 }
 
-.features::before {
-  content: '';
-  position: absolute;
-  inset: 0 0 auto;
-  z-index: -2;
-  height: 260px;
-  background: linear-gradient(var(--bg), transparent);
-}
-
 main {
   position: relative;
   overflow-x: clip;
@@ -701,6 +654,185 @@ main {
 
 .features .section-head {
   margin-bottom: 0;
+}
+
+/* ---------- Sky, land and sea ----------
+   The page descends through three realms. Their scenery sits at -2, the flying S
+   at -1, and the content above both. */
+
+.has-realms::before,
+.has-realms::after {
+  content: none;
+}
+
+.realm {
+  position: relative;
+}
+
+.realm__scene {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  overflow: hidden;
+}
+
+.realm--sky {
+  --text-2: #d6e2ff;
+}
+
+.realm--sky .realm__scene {
+  background: linear-gradient(180deg, #07123a 0, #123083 420px, #1a45a8 55%, #2c6bd0 82%, #4a93e6 100%);
+}
+
+.realm__clouds {
+  position: absolute;
+  inset: 0 0 auto;
+  width: 100%;
+  height: 1700px;
+  animation: cloudsDrift 48s ease-in-out infinite alternate;
+}
+
+@keyframes cloudsDrift {
+  from {
+    transform: translateX(-2.5%) scale(1.08);
+  }
+  to {
+    transform: translateX(2.5%) scale(1.08);
+  }
+}
+
+.realm__hills {
+  position: absolute;
+  left: 0;
+  bottom: -1px;
+  width: 100%;
+  height: clamp(230px, 24vw, 420px);
+}
+
+.realm--sky .features {
+  padding-bottom: clamp(250px, 25vw, 430px);
+}
+
+.realm--land {
+  --surface: #3a2013;
+  --border: rgba(255, 214, 160, 0.2);
+  --border-strong: rgba(255, 214, 160, 0.36);
+  --text-2: #ecd8c2;
+  --text-3: #cdb195;
+  --disc: #4a2a18;
+}
+
+.realm--land .realm__scene {
+  background:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='720' height='520'%3E%3Cg fill='none' stroke='%23d99a5b' stroke-opacity='.09' stroke-width='10'%3E%3Cpath d='M0 120C120 90 240 90 360 120S600 150 720 120'/%3E%3Cpath d='M0 300C120 330 240 330 360 300S600 270 720 300'/%3E%3Cpath d='M0 450C120 430 240 430 360 450S600 470 720 450'/%3E%3C/g%3E%3Cg fill='%23e0aa70' fill-opacity='.1'%3E%3Cpolygon points='380,107 372,117 358,120 348,113 348,102 357,93 370,98'/%3E%3Cpolygon points='680,328 677,332 670,333 666,330 666,325 671,323 677,324'/%3E%3Cpolygon points='599,394 595,399 588,400 581,397 583,392 588,389 595,389'/%3E%3Cpolygon points='399,403 391,414 376,415 364,408 362,396 377,387 392,391'/%3E%3Cpolygon points='654,284 649,296 634,299 622,290 619,278 633,268 649,271'/%3E%3Cpolygon points='402,116 398,122 391,124 385,119 385,113 391,109 399,110'/%3E%3Cpolygon points='418,379 407,388 393,392 381,384 384,374 393,366 410,368'/%3E%3Cpolygon points='564,346 562,351 555,351 551,348 551,344 555,341 561,342'/%3E%3Cpolygon points='144,30 141,35 132,37 124,34 124,27 132,23 141,24'/%3E%3Cpolygon points='358,73 355,79 347,79 338,76 341,70 347,66 356,66'/%3E%3Cpolygon points='316,295 306,305 293,308 281,301 281,290 294,283 309,286'/%3E%3Cpolygon points='542,212 538,215 533,216 527,214 528,210 533,208 538,208'/%3E%3Cpolygon points='530,349 528,352 522,354 518,351 518,347 522,345 528,345'/%3E%3Cpolygon points='454,267 445,279 432,280 419,273 418,261 431,253 445,257'/%3E%3Cpolygon points='60,37 57,43 49,43 43,40 43,34 49,31 56,31'/%3E%3Cpolygon points='413,489 404,501 387,501 377,495 372,482 387,474 403,479'/%3E%3C/g%3E%3C/svg%3E"),
+    linear-gradient(180deg, #1f8f4d 0, #15683a 26px, #2f3a1c 90px, #3b2114 220px, #2c170d 60%, #3a2113 100%);
+}
+
+.realm--land .news {
+  padding-top: clamp(120px, 12vw, 180px);
+}
+
+.realm--land .showcase {
+  padding-bottom: clamp(130px, 14vw, 210px);
+}
+
+.realm--sea,
+.has-realms .site-footer {
+  --surface: #063a5c;
+  --border: rgba(150, 222, 255, 0.2);
+  --border-strong: rgba(150, 222, 255, 0.38);
+  --text-2: #c8e6f5;
+  --text-3: #9cc6dc;
+  --disc: #07507a;
+}
+
+.realm--sea .realm__scene {
+  background: linear-gradient(180deg, #0b6a9c 0, #075080 500px, #053a63 50%, #04294b 100%);
+}
+
+/* On a layer of its own so the flying S can land on top of it */
+.has-realms .site-footer::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  background: linear-gradient(180deg, #04294b, #021629);
+}
+
+.realm__shore {
+  position: absolute;
+  inset: auto 0 100%;
+  z-index: -2;
+  height: 90px;
+  overflow: hidden;
+}
+
+.shore__sand {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.shore__wave {
+  position: absolute;
+  bottom: -1px;
+  left: 0;
+  width: 2400px;
+  min-width: 200%;
+  height: 62px;
+}
+
+.shore__wave--foam {
+  animation: waveDrift 16s linear infinite;
+}
+
+.shore__wave--light {
+  height: 58px;
+  animation: waveDrift 16s linear infinite;
+}
+
+.shore__wave--deep {
+  height: 52px;
+  animation: waveDrift 23s linear infinite reverse;
+}
+
+@keyframes waveDrift {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.realm__rays {
+  position: absolute;
+  inset: 0 0 auto;
+  height: 1100px;
+  background: repeating-linear-gradient(104deg, transparent 0 130px, rgba(170, 232, 255, 0.07) 170px 230px, transparent 290px 380px);
+  -webkit-mask-image: linear-gradient(transparent, #000 160px, transparent);
+  mask-image: linear-gradient(transparent, #000 160px, transparent);
+}
+
+.realm__bubbles i {
+  position: absolute;
+  left: var(--x);
+  top: var(--y);
+  width: var(--s);
+  height: var(--s);
+  border: 1.5px solid rgba(200, 240, 255, 0.5);
+  border-radius: 50%;
+  opacity: 0;
+  animation: bubbleRise var(--t) linear var(--d) infinite;
+}
+
+@keyframes bubbleRise {
+  15%,
+  75% {
+    opacity: 0.7;
+  }
+  100% {
+    opacity: 0;
+    transform: translate(14px, -320px);
+  }
 }
 
 .emblem-slot {
@@ -1796,7 +1928,7 @@ dialog::backdrop {
 
 .changelog li {
   display: grid;
-  grid-template-columns: 78px minmax(0, 1fr);
+  grid-template-columns: 96px minmax(0, 1fr);
   gap: 16px;
   padding: 18px 0;
   border-top: 1px solid var(--border);
@@ -2026,10 +2158,6 @@ dialog::backdrop {
     display: none;
   }
 
-  .hero__ridges {
-    height: 250px;
-  }
-
   .lead {
     font-size: 1.02rem;
   }
@@ -2068,6 +2196,9 @@ dialog::backdrop {
 
 @media (prefers-reduced-motion: reduce) {
   body::before,
+  .realm__clouds,
+  .shore__wave,
+  .realm__bubbles i,
   .emblem__body,
   .emblem__crest--front {
     animation: none;

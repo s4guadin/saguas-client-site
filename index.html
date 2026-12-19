@@ -4,26 +4,26 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>SAGUAS Client — DDNet 20.2.1 customizado</title>
-  <meta name="description" content="SAGUAS Client: cliente DDNet 20.2.1 com editor de HUD, temas, ferramentas de treino, novidades, galeria e download, customizado no Brasil. Sem alterar o jogo.">
+  <meta name="description" content="SAGUAS Client: cliente DDNet 20.2.1 com chat de voz, modo foco, estatísticas de mapa e loja de skins, feito no Brasil. Sem alterar o jogo.">
   <meta name="theme-color" content="#0a1a4a">
   <meta name="color-scheme" content="dark">
   <meta property="og:type" content="website">
   <meta property="og:title" content="SAGUAS Client — Leve sua experiência DDNet mais longe.">
-  <meta property="og:description" content="Cliente DDNet 20.2.1 customizado: editor de HUD, estúdio de temas, Laboratório Sg, previsão de chegada e mais. Grátis para Windows x64.">
+  <meta property="og:description" content="Cliente DDNet 20.2.1 customizado: chat de voz, modo foco, estatísticas de mapa e mais. Grátis para Windows x64.">
   <meta property="og:image" content="assets/img/shots/shot-01.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/png" sizes="64x64" href="assets/img/favicon-64.png">
   <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
   <link rel="preload" href="assets/fonts/space-grotesk-600.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/fonts/fonts.css?v=8ea74c14">
-  <link rel="stylesheet" href="assets/css/styles.css?v=c7360d3c">
+  <link rel="stylesheet" href="assets/css/styles.css?v=249e2b67">
   <script>document.documentElement.classList.add('js');</script>
-  <script src="assets/js/config.js?v=16b2cf2f" defer></script>
-  <script src="assets/js/i18n.js?v=ec3eb3db" defer></script>
+  <script src="assets/js/config.js?v=03540d13" defer></script>
+  <script src="assets/js/i18n.js?v=97fea364" defer></script>
   <script src="assets/js/news.js?v=08d420e9" defer></script>
-  <script src="assets/js/main.js?v=2665020a" defer></script>
+  <script src="assets/js/main.js?v=a88c6232" defer></script>
 </head>
-<body>
+<body class="has-realms">
   <a class="skip-link" href="#main">Pular para o conteúdo</a>
 
   <!-- Icon sprite -->
@@ -123,32 +123,47 @@
         <svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg>
         Baixar
       </a>
-      <p>v1.0.0 · DDNet 20.2.1 · Windows x64</p>
+      <p>v1.1.0 · DDNet 20.2.1 · Windows x64</p>
     </div>
   </dialog>
 
   <main id="main">
+    <div class="realm realm--sky">
+      <div class="realm__scene" aria-hidden="true">
+        <div class="hero__stars"></div>
+        <svg class="realm__clouds" viewBox="0 0 1920 1700" preserveAspectRatio="xMidYMid slice" focusable="false" fill="#fff">
+          <path fill-opacity="0.12" transform="translate(60 170) scale(1.5)" d="M30 72H190A26 26 0 0 0 192 20 42 42 0 0 0 114 8 32 32 0 0 0 58 24 29 29 0 0 0 30 72Z"/>
+          <path fill-opacity="0.1" transform="translate(1480 90) scale(1.8)" d="M30 72H190A26 26 0 0 0 192 20 42 42 0 0 0 114 8 32 32 0 0 0 58 24 29 29 0 0 0 30 72Z"/>
+          <path fill-opacity="0.14" transform="translate(1600 560) scale(1.3)" d="M30 72H190A26 26 0 0 0 192 20 42 42 0 0 0 114 8 32 32 0 0 0 58 24 29 29 0 0 0 30 72Z"/>
+          <path fill-opacity="0.12" transform="translate(-60 680) scale(1.7)" d="M30 72H190A26 26 0 0 0 192 20 42 42 0 0 0 114 8 32 32 0 0 0 58 24 29 29 0 0 0 30 72Z"/>
+          <path fill-opacity="0.12" transform="translate(1050 1120) scale(1.5)" d="M30 72H190A26 26 0 0 0 192 20 42 42 0 0 0 114 8 32 32 0 0 0 58 24 29 29 0 0 0 30 72Z"/>
+          <path fill-opacity="0.15" transform="translate(250 1240) scale(1.2)" d="M30 72H190A26 26 0 0 0 192 20 42 42 0 0 0 114 8 32 32 0 0 0 58 24 29 29 0 0 0 30 72Z"/>
+          <path fill-opacity="0.16" transform="translate(1560 1330) scale(1.6)" d="M30 72H190A26 26 0 0 0 192 20 42 42 0 0 0 114 8 32 32 0 0 0 58 24 29 29 0 0 0 30 72Z"/>
+          <path fill-opacity="0.16" transform="translate(700 1600) scale(1.1)" d="M30 72H190A26 26 0 0 0 192 20 42 42 0 0 0 114 8 32 32 0 0 0 58 24 29 29 0 0 0 30 72Z"/>
+        </svg>
+        <svg class="realm__hills" viewBox="0 0 1920 420" preserveAspectRatio="xMidYMax slice" focusable="false">
+          <path fill="#2257b8" d="M0 250C90 235 150 210 230 214S330 236 380 226C420 218 436 96 486 78S560 104 580 168 640 236 720 232 860 200 950 206 1100 236 1180 222 1270 130 1330 112 1400 150 1440 128 1500 92 1540 118 1600 210 1680 222 1840 208 1920 216V420H0Z"/>
+          <path fill="#12497f" d="M0 300C120 262 220 262 330 284S540 318 660 292 880 250 1010 270 1220 312 1350 288 1580 244 1700 262 1850 288 1920 280V420H0Z"/>
+          <g fill="#0c5f3c"><path d="M0 338C140 300 280 300 420 326S700 356 860 330 1130 296 1280 318 1560 356 1690 332 1860 306 1920 312V420H0Z"/><g transform="translate(250 312) scale(0.95 0.95)"><path d="M-5 6Q4-50-3-94h7Q12-50 7 6Z"/><path d="M0-96Q-31 -108 -62 -78Q-28 -86 0-90Z"/><path d="M0-96Q-24 -142 -48 -112Q-22 -120 0-90Z"/><path d="M0-96Q-20 -80 -40 -50Q-18 -58 0-90Z"/><path d="M0-96Q30 -112 60 -82Q27 -90 0-90Z"/><path d="M0-96Q23 -144 46 -114Q21 -122 0-90Z"/><path d="M0-96Q21 -82 42 -52Q19 -60 0-90Z"/></g><g transform="translate(318 316) scale(-0.7 0.7)"><path d="M-5 6Q4-50-3-94h7Q12-50 7 6Z"/><path d="M0-96Q-31 -108 -62 -78Q-28 -86 0-90Z"/><path d="M0-96Q-24 -142 -48 -112Q-22 -120 0-90Z"/><path d="M0-96Q-20 -80 -40 -50Q-18 -58 0-90Z"/><path d="M0-96Q30 -112 60 -82Q27 -90 0-90Z"/><path d="M0-96Q23 -144 46 -114Q21 -122 0-90Z"/><path d="M0-96Q21 -82 42 -52Q19 -60 0-90Z"/></g><g transform="translate(1500 342) scale(0.8 0.8)"><path d="M-5 6Q4-50-3-94h7Q12-50 7 6Z"/><path d="M0-96Q-31 -108 -62 -78Q-28 -86 0-90Z"/><path d="M0-96Q-24 -142 -48 -112Q-22 -120 0-90Z"/><path d="M0-96Q-20 -80 -40 -50Q-18 -58 0-90Z"/><path d="M0-96Q30 -112 60 -82Q27 -90 0-90Z"/><path d="M0-96Q23 -144 46 -114Q21 -122 0-90Z"/><path d="M0-96Q21 -82 42 -52Q19 -60 0-90Z"/></g><g transform="translate(1790 324) scale(-1.05 1.05)"><path d="M-5 6Q4-50-3-94h7Q12-50 7 6Z"/><path d="M0-96Q-31 -108 -62 -78Q-28 -86 0-90Z"/><path d="M0-96Q-24 -142 -48 -112Q-22 -120 0-90Z"/><path d="M0-96Q-20 -80 -40 -50Q-18 -58 0-90Z"/><path d="M0-96Q30 -112 60 -82Q27 -90 0-90Z"/><path d="M0-96Q23 -144 46 -114Q21 -122 0-90Z"/><path d="M0-96Q21 -82 42 -52Q19 -60 0-90Z"/></g></g>
+          <path fill="#1f8f4d" d="M0 380C180 350 360 356 540 372S900 396 1080 374 1440 352 1620 368 1840 384 1920 376V420H0Z"/>
+        </svg>
+      </div>
     <!-- HERO -->
     <section class="hero" id="home" aria-labelledby="hero-title">
-      <div class="hero__stars" aria-hidden="true"></div>
-      <svg class="hero__ridges" viewBox="0 0 1920 520" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false">
-        <path class="ridge ridge--far" d="M-4 190c40 0 60 50 110 52s60 14 100 0 70 10 120 8 60-40 110-70 60-6 100-12 50 20 90 8 70-30 110-14 70 24 110 12 60-60 120-66 60 12 100 6 50-22 90-16 50 60 110 72 60 26 110 22 80 24 130 20 60-30 110-22 60 46 120 44 60 10 190 14v276H-4Z"/>
-        <path class="ridge ridge--near" d="M-4 300c50 46 90 44 140 50s80 10 130 26 60 22 120 0 80-50 140-40 60 34 130 26 70-10 130 6 100 40 160 6 90-70 150-84 80-10 130-34 70-46 120-22 80 52 140 60 60-20 120-12 70 26 130 24 80 10 190 16v202H-4Z"/>
-      </svg>
       <div class="container hero__inner">
         <div class="hero__copy">
           <img class="hero__logo" src="assets/img/logo-full.png" alt="SAGUAS Client" width="755" height="244" fetchpriority="high">
           <h1 id="hero-title">Leve sua <span class="grad">experiência DDNet</span> mais longe.</h1>
-          <p class="lead">Editor de HUD, temas, perfis, ferramentas de treino e ajustes de jogabilidade em um cliente DDNet 20.2.1 — sem alterar o jogo, as regras ou o servidor.</p>
+          <p class="lead">Chat de voz, modo foco, estatísticas de mapa e ajustes de entrada em um cliente DDNet 20.2.1 — sem alterar o jogo, as regras ou o servidor.</p>
           <div class="hero__actions">
-            <a class="btn btn--primary btn--lg" href="downloads/SAGUAS-Client-1.0.0-win64.zip" download="SAGUAS-Client-1.0.0-win64.zip" data-download-link>
+            <a class="btn btn--primary btn--lg" href="downloads/SAGUAS-Client-1.1.0-win64.zip" download="SAGUAS-Client-1.1.0-win64.zip" data-download-link>
               <svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg>
               Baixar agora
             </a>
             <a class="btn btn--ghost btn--lg" href="#features">Ver recursos</a>
           </div>
           <ul class="hero__meta" aria-label="Informações rápidas">
-            <li>Versão <strong>1.0.0</strong></li>
+            <li>Versão <strong>1.1.0</strong></li>
             <li>Windows 10/11 x64</li>
             <li>Gratuito</li>
           </ul>
@@ -162,7 +177,7 @@
       <div class="container features__inner">
         <header class="section-head">
           <h2 id="features-title">Deixe com a sua cor.</h2>
-          <p>O cliente tem um estúdio de temas para você montar o seu visual. Comece pintando o S:</p>
+          <p>Escolha uma cor e o S muda na hora. Depois ele acompanha o seu mouse pela página.</p>
           <fieldset class="swatches" id="emblem-colors">
             <legend class="sr-only">Cor do S</legend>
               <label class="swatch" style="--swatch: #ffc400">
@@ -219,6 +234,10 @@
       </div>
     </section>
 
+    </div>
+
+    <div class="realm realm--land">
+      <div class="realm__scene" aria-hidden="true"></div>
     <!-- NEWS -->
     <section class="section news" id="news" aria-labelledby="news-title">
       <div class="container">
@@ -341,6 +360,19 @@
       </div>
     </section>
 
+    </div>
+
+    <div class="realm realm--sea">
+      <div class="realm__scene" aria-hidden="true">
+        <div class="realm__rays"></div>
+        <div class="realm__bubbles"><i style="--x:81%;--y:23%;--s:14px;--t:9s;--d:-10s"></i><i style="--x:89%;--y:74%;--s:14px;--t:17s;--d:-15s"></i><i style="--x:15%;--y:79%;--s:6px;--t:12s;--d:-6s"></i><i style="--x:37%;--y:13%;--s:18px;--t:10s;--d:-16s"></i><i style="--x:59%;--y:79%;--s:6px;--t:10s;--d:-14s"></i><i style="--x:43%;--y:86%;--s:14px;--t:17s;--d:-6s"></i><i style="--x:90%;--y:43%;--s:13px;--t:17s;--d:-15s"></i><i style="--x:66%;--y:39%;--s:17px;--t:17s;--d:-8s"></i><i style="--x:73%;--y:33%;--s:19px;--t:16s;--d:-4s"></i><i style="--x:55%;--y:23%;--s:12px;--t:16s;--d:-10s"></i><i style="--x:11%;--y:93%;--s:9px;--t:15s;--d:-2s"></i><i style="--x:29%;--y:93%;--s:10px;--t:10s;--d:-4s"></i><i style="--x:93%;--y:90%;--s:16px;--t:14s;--d:-4s"></i><i style="--x:34%;--y:25%;--s:13px;--t:12s;--d:-3s"></i><i style="--x:52%;--y:70%;--s:8px;--t:12s;--d:-5s"></i><i style="--x:92%;--y:63%;--s:14px;--t:15s;--d:-10s"></i></div>
+      </div>
+      <div class="realm__shore" aria-hidden="true">
+        <svg class="shore__sand" viewBox="0 0 1920 120" preserveAspectRatio="none" focusable="false"><path fill="#a9763a" d="M0 46C200 10 420 8 640 34S1100 70 1320 40 1740 12 1920 36V120H0Z"/><path fill="#e0b163" d="M0 70C220 36 430 34 650 58S1110 92 1330 64 1740 38 1920 60V120H0Z"/></svg>
+        <svg class="shore__wave shore__wave--foam" viewBox="0 0 2400 200" preserveAspectRatio="none" focusable="false"><path fill="#e9f8ff" d="M0 40C54 24 96 24 150 40S246 56 300 40C354 24 396 24 450 40S546 56 600 40C654 24 696 24 750 40S846 56 900 40C954 24 996 24 1050 40S1146 56 1200 40C1254 24 1296 24 1350 40S1446 56 1500 40C1554 24 1596 24 1650 40S1746 56 1800 40C1854 24 1896 24 1950 40S2046 56 2100 40C2154 24 2196 24 2250 40S2346 56 2400 40V200H0Z"/></svg>
+        <svg class="shore__wave shore__wave--light" viewBox="0 0 2400 200" preserveAspectRatio="none" focusable="false"><path fill="#2fa3cf" d="M0 54C54 38 96 38 150 54S246 70 300 54C354 38 396 38 450 54S546 70 600 54C654 38 696 38 750 54S846 70 900 54C954 38 996 38 1050 54S1146 70 1200 54C1254 38 1296 38 1350 54S1446 70 1500 54C1554 38 1596 38 1650 54S1746 70 1800 54C1854 38 1896 38 1950 54S2046 70 2100 54C2154 38 2196 38 2250 54S2346 70 2400 54V200H0Z"/></svg>
+        <svg class="shore__wave shore__wave--deep" viewBox="0 0 2400 200" preserveAspectRatio="none" focusable="false"><path fill="#0b6a9c" d="M0 84C72 66 128 66 200 84S328 102 400 84C472 66 528 66 600 84S728 102 800 84C872 66 928 66 1000 84S1128 102 1200 84C1272 66 1328 66 1400 84S1528 102 1600 84C1672 66 1728 66 1800 84S1928 102 2000 84C2072 66 2128 66 2200 84S2328 102 2400 84V200H0Z"/></svg>
+      </div>
     <!-- DOWNLOAD -->
     <section class="section download" id="download" aria-labelledby="download-title">
       <div class="container">
@@ -348,9 +380,9 @@
           <div class="download-panel__inner">
             <div class="download__copy">
               <h2 id="download-title">Pronto para entrar <span class="grad">no jogo?</span></h2>
-              <p>Baixe o pacote portátil do SAGUAS Client 1.0.0, extraia e execute DDNet.exe. Sem instalador — suas configurações e dados ficam guardados na sua pasta de usuário.</p>
+              <p>Baixe o pacote portátil do SAGUAS Client 1.1.0, extraia e execute DDNet.exe. Sem instalador — suas configurações e dados ficam guardados na sua pasta de usuário.</p>
               <div class="download__actions">
-                <a class="btn btn--primary btn--lg" href="downloads/SAGUAS-Client-1.0.0-win64.zip" download="SAGUAS-Client-1.0.0-win64.zip" data-download-link>
+                <a class="btn btn--primary btn--lg" href="downloads/SAGUAS-Client-1.1.0-win64.zip" download="SAGUAS-Client-1.1.0-win64.zip" data-download-link>
                   <svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg>
                   Baixar agora
                 </a>
@@ -358,7 +390,7 @@
                   Ver histórico
                 </button>
               </div>
-              <p class="download__meta">v1.0.0 · Windows x64 · <span data-download-size>58,6 MB</span> · Pacote ZIP portátil</p>
+              <p class="download__meta">v1.1.0 · Windows x64 · <span data-download-size>58,6 MB</span> · Pacote ZIP portátil</p>
 
               <ol class="steps" aria-label="Como instalar">
                 <li><span>1</span><div><strong>Extraia</strong><p>Descompacte o ZIP em uma pasta.</p></div></li>
@@ -373,7 +405,7 @@
                 <span class="status-pill"><span class="status-dot"></span>Disponível</span>
               </div>
               <dl class="spec-list">
-                <div><dt>Versão</dt><dd>1.0.0</dd></div>
+                <div><dt>Versão</dt><dd>1.1.0</dd></div>
                 <div><dt>Base</dt><dd>DDNet 20.2.1</dd></div>
                 <div><dt>Plataforma</dt><dd>Windows 10/11 x64</dd></div>
                 <div><dt>Pacote</dt><dd>ZIP portátil · <span data-download-size>58,6 MB</span></dd></div>
@@ -383,7 +415,7 @@
               <div class="checksum">
                 <span class="checksum__label">SHA-256</span>
                 <div class="checksum__row">
-                  <code class="checksum__value" data-sha256>3B031B4DCE096F25BAE1E1C231B3073C20534D599E76B1282B5C1195EA95ABD0</code>
+                  <code class="checksum__value" data-sha256>CFF458CE9A4B5866D4CACAC897ABA14F2D595D6BEBB654D1D70D0510FAB5D7D9</code>
                   <button class="icon-btn copy-btn" id="copy-sha" type="button" aria-label="Copiar SHA-256" title="Copiar SHA-256">
                     <svg class="icon copy-btn__copy" aria-hidden="true"><use href="#i-copy"></use></svg>
                     <svg class="icon copy-btn__check" aria-hidden="true"><use href="#i-check"></use></svg>
@@ -403,7 +435,7 @@
       <div class="container faq-layout">
         <div class="faq-intro">
           <h2 id="faq-title">Perguntas <span class="grad">frequentes.</span></h2>
-          <p>O básico sobre instalação, atualização, gratuidade e escopo do SAGUAS Client 1.0.0. Se o seu canal de suporte ainda não aparecer, veja a seção <a href="#community">Comunidade</a>.</p>
+          <p>O básico sobre instalação, atualização, gratuidade e escopo do SAGUAS Client 1.1.0. Se o seu canal de suporte ainda não aparecer, veja a seção <a href="#community">Comunidade</a>.</p>
         </div>
 
         <div class="faq-list">
@@ -423,7 +455,7 @@
               <span class="faq-item__icon" aria-hidden="true"><svg class="icon"><use href="#i-chevron-down"></use></svg></span>
             </summary>
             <div class="faq-item__body">
-              <p>Baixe o pacote mais recente e substitua os arquivos do jogo pelos novos. Mantenha seus dados de usuário salvos — é onde ficam suas configurações, HUD, perfis, lista de guerra, atalhos, notas e temas. O SAGUAS Client 1.0.0 não tem atualização automática.</p>
+              <p>Baixe o pacote mais recente e substitua os arquivos do jogo pelos novos. Suas configurações e estatísticas ficam na pasta de usuário do DDNet, fora da pasta do jogo, e não são apagadas. O SAGUAS Client 1.1.0 não tem atualização automática.</p>
             </div>
           </details>
 
@@ -443,7 +475,7 @@
               <span class="faq-item__icon" aria-hidden="true"><svg class="icon"><use href="#i-chevron-down"></use></svg></span>
             </summary>
             <div class="faq-item__body">
-              <p>Editor de HUD, Estúdio de temas, perfis e sincronização, lista de guerra, notas, roda de atalhos, entrada rápida, modo foco, predefinição de antiping, Laboratório Sg, Mapa e estatísticas Sg, Diagnóstico de atalhos Sg, previsão de chegada e Kit de demos Sg. Ficam fora da versão 1.0.0: chat de voz, mídia no chat, multimapas e minijogos.</p>
+              <p>Chat de voz, modo foco, estatísticas de mapa, alertas e resposta automática AFK, previsão de entrada com nove modos, player de música, loja Teedata, perfil KoG, avisos do chat da Twitch, proporção de tela personalizada, selo do cliente e contagem de jogadores SAGUAS por servidor.</p>
             </div>
           </details>
 
@@ -453,7 +485,17 @@
               <span class="faq-item__icon" aria-hidden="true"><svg class="icon"><use href="#i-chevron-down"></use></svg></span>
             </summary>
             <div class="faq-item__body">
-              <p>Não. O SAGUAS Client não altera as regras, a física nem a comunicação com os servidores do DDNet. Recursos de câmera de demo só atuam durante a reprodução de demos, e lista de guerra, notas e perfis são dados locais. Todos os módulos são opcionais.</p>
+              <p>Não. O SAGUAS Client não altera as regras, a física nem a comunicação com os servidores do DDNet. As estatísticas de mapa ficam guardadas no seu computador.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>O que o cliente envia pela internet?</span>
+              <span class="faq-item__icon" aria-hidden="true"><svg class="icon"><use href="#i-chevron-down"></use></svg></span>
+            </summary>
+            <div class="faq-item__body">
+              <p>A contagem de jogadores SAGUAS envia seu nick e o servidor em que você está a um serviço público. Ela vem ligada e pode ser desativada nas configurações do SAGUAS. O chat de voz vem desligado; quando você liga, o áudio passa por servidores públicos sem criptografia, e quem souber o nome da sala pode ouvir. Não use para assuntos privados.</p>
             </div>
           </details>
 
@@ -519,6 +561,7 @@
         </div>
       </div>
     </section>
+    </div>
   </main>
 
   <footer class="site-footer">
@@ -529,7 +572,7 @@
             <img class="brand__logo" src="assets/img/logo.png" alt="" width="44" height="44">
             <span class="brand__text">SAGUAS<span class="brand__sub">CLIENT</span></span>
           </a>
-          <p>Um cliente DDNet 20.2.1 customizado, focado em HUD, ferramentas de treino e qualidade de vida — sem alterar o jogo.</p>
+          <p>Um cliente DDNet 20.2.1 feito no Brasil, com chat de voz, modo foco e estatísticas de mapa — sem alterar o jogo.</p>
         </div>
 
         <nav class="footer__col" aria-label="Navegação do rodapé">
@@ -597,8 +640,8 @@
     <div class="modal__shell">
       <header class="modal__head">
         <div>
-          <h2 id="changelog-title">SAGUAS Client 1.0.0</h2>
-          <p class="modal__sub">Base DDNet 20.2.1 · Etapas 0 a 7 concluídas</p>
+          <h2 id="changelog-title">SAGUAS Client 1.1.0</h2>
+          <p class="modal__sub">Base DDNet 20.2.1 · 19 de dezembro de 2026</p>
         </div>
         <button class="icon-btn" id="changelog-close" type="button" aria-label="Fechar histórico">
           <svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg>
@@ -607,63 +650,41 @@
       <div class="modal__body">
         <ol class="changelog">
           <li>
-            <span class="changelog__tag">Etapa 7</span>
+            <span class="changelog__tag">Novo</span>
             <div>
-              <h3>Estúdio de temas, notas, sincronização e kit de demos</h3>
-              <p>Edição de paleta ao vivo, notas locais por jogador com aviso na entrada, comparação e combinação de perfis e atalhos para marcar, cortar e salvar reproduções de demo.</p>
+              <h3>Chat de voz</h3>
+              <p>Salas por nome, com tecla para falar ou microfone aberto, mudo, volume e aviso de quem está falando.</p>
             </div>
           </li>
           <li>
-            <span class="changelog__tag">Etapa 6</span>
+            <span class="changelog__tag">Novo</span>
             <div>
-              <h3>Previsão de chegada</h3>
-              <p>Previsão de conclusão com progresso e tempo estimado no HUD, cálculo aos poucos para não pesar e reaproveitamento de mapas já visitados.</p>
+              <h3>Modo foco</h3>
+              <p>Uma tecla esconde o que você escolher: HUD, chat, avisos, nomes, efeitos ou placar.</p>
             </div>
           </li>
           <li>
-            <span class="changelog__tag">Etapa 5</span>
+            <span class="changelog__tag">Novo</span>
             <div>
-              <h3>Ferramentas SAGUAS 1</h3>
-              <p>Laboratório Sg com cronômetro, recorde e tempos parciais; consultas do mapa e da sessão; verificação de atalhos; câmera de demo com desvio e campo de visão; cronômetro de corrida e combo de gancho no HUD.</p>
+              <h3>Jogadores SAGUAS por servidor</h3>
+              <p>A lista de servidores mostra quantas pessoas estão usando o cliente em cada um.</p>
             </div>
           </li>
           <li>
-            <span class="changelog__tag">Etapa 4</span>
+            <span class="changelog__tag">Melhorado</span>
             <div>
-              <h3>Social</h3>
-              <p>Perfis de configuração nomeados, lista de guerra com aviso e destaque no nome, e roda de atalhos radial de até 12 atalhos.</p>
+              <h3>Configurações do SAGUAS</h3>
+              <p>Menu lateral por assunto, páginas no mesmo estilo e uma página de créditos.</p>
             </div>
           </li>
           <li>
-            <span class="changelog__tag">Etapa 3</span>
+            <span class="changelog__tag">Melhorado</span>
             <div>
-              <h3>Melhorias de jogabilidade</h3>
-              <p>Entrada rápida, modo foco com opções independentes, predefinição de antiping com restauração, aviso de predição no HUD e melhorias no indicador de jogador.</p>
-            </div>
-          </li>
-          <li>
-            <span class="changelog__tag">Etapa 2</span>
-            <div>
-              <h3>HUD e visuais base</h3>
-              <p>Layout de HUD salvo automaticamente, editor com arrastar, redimensionar, encaixar e redefinir, além de marca d'água, relógio, velocidade, tee congelada, rastros e escolha de fonte.</p>
-            </div>
-          </li>
-          <li>
-            <span class="changelog__tag">Etapa 1</span>
-            <div>
-              <h3>Casca SAGUAS</h3>
-              <p>Estrutura inicial do SAGUAS, temas personalizáveis, página de configurações com 7 categorias e busca rápida pelos recursos.</p>
-            </div>
-          </li>
-          <li>
-            <span class="changelog__tag">Etapa 0</span>
-            <div>
-              <h3>Fundação</h3>
-              <p>Base DDNet 20.2.1 preparada para receber as modificações do SAGUAS Client.</p>
+              <h3>Selo e perfil KoG</h3>
+              <p>Selo com tamanho e posição ajustáveis, também no nome do jogador. Perfil KoG reorganizado.</p>
             </div>
           </li>
         </ol>
-        <p class="changelog__note">Fora desta versão: chat de voz, mídia no chat, multimapas e minijogos.</p>
       </div>
     </div>
   </dialog>

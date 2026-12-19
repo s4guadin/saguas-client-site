@@ -126,10 +126,10 @@
   const sections = sectionIds.map((id) => document.getElementById(id)).filter(Boolean);
 
   const updateActiveNav = () => {
-    const probe = window.scrollY + window.innerHeight * 0.32;
+    const probe = window.innerHeight * 0.32;
     let current = sections[0];
     sections.forEach((section) => {
-      if (section.offsetTop <= probe) current = section;
+      if (section.getBoundingClientRect().top <= probe) current = section;
     });
     if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4) {
       current = sections[sections.length - 1];
@@ -400,6 +400,7 @@
     let pointer = null; // last mouse position, or null when there is none to follow
     const look = { x: 0, y: 0 }; // eased direction toward the mouse, -1 to 1
     const centre = { x: 0, y: 0 };
+    const chase = { x: 0, y: 0, pull: 0 }; // eased mouse position and how strongly it attracts
 
     const measure = () => {
       const top = window.scrollY;
@@ -443,32 +444,31 @@
       let y;
       let scale;
       let opacity;
+      let follow; // 0 stays on its route, 1 goes all the way to the mouse
       if (at <= r.leave) {
-        // Hero logo to the feature section: one S-shaped path
+        // Hero logo straight to the feature section
         const t = clamp01(at / r.arrive);
         const e = smooth(t);
-        // Right curve, then a wider left one that clears the hero screenshot
-        const right = r.wide * (r.wide > 820 ? 0.94 : 0.84) - mix(r.start.x, r.slotX, 0.25);
-        const left = mix(r.start.x, r.slotX, 0.75) - r.wide * (r.wide > 820 ? 0.08 : 0.25);
-        x = mix(r.start.x, r.slotX, e) + Math.sin(e * Math.PI * 2) * (e < 0.5 ? Math.max(0, right) : left);
+        x = mix(r.start.x, r.slotX, e);
         y = mix(r.start.y, Math.max(r.middle, Math.min(r.slotY - window.scrollY, r.middle * 1.7)), e);
+        follow = Math.sin(t * Math.PI) * 0.5;
         scale = mix(r.start.scale, 1, e);
         opacity = 1 - Math.sin(t * Math.PI) * 0.45;
       } else {
         // Down the page as a backdrop, then small again beside the footer logo
         const length = r.finish - r.leave;
         const gone = at - r.leave;
-        const u = clamp01(gone / length);
-        const curves = Math.max(1, Math.round(length / 2600));
         const landing = Math.min(900, length * 0.4);
         const land = smooth((gone - (length - landing)) / landing);
         const roam = smooth(gone / Math.min(500, length * 0.3));
-        const roamX = mix(r.slotX, r.wide / 2, roam) + Math.sin(u * Math.PI * 2 * curves) * r.wide * 0.2 * roam;
-        x = mix(roamX, r.end.x, land);
+        x = mix(mix(r.slotX, r.wide / 2, roam), r.end.x, land);
         y = mix(r.middle, r.end.y - Math.max(r.finish, window.scrollY), land);
-        scale = mix(mix(1, r.wide > 820 ? 1.3 : 1.05, roam), r.end.scale, land);
-        opacity = mix(mix(1, 0.23, roam), 1, smooth((land - 0.86) / 0.14));
+        scale = mix(mix(1, 0.8, roam), r.end.scale, land);
+        opacity = mix(mix(1, 0.3, roam), 1, smooth((land - 0.86) / 0.14));
+        follow = roam * (1 - land) * 0.9;
       }
+      x = mix(x, chase.x, follow * chase.pull);
+      y = mix(y, chase.y, follow * chase.pull);
       centre.x = x;
       centre.y = y;
       // Lean toward the mouse as well as facing it
@@ -480,19 +480,34 @@
       emblem.style.setProperty('--tilt-y', `${(look.x * 42).toFixed(2)}deg`);
     };
 
-    const step = () => {
+    let lastFrame = 0;
+    const step = (now) => {
       const goal = window.scrollY;
+      // Same speed at any frame rate; the factors below are per 60 Hz frame
+      const frames = lastFrame ? Math.min(60, (now - lastFrame) / 16.7) : 1;
+      lastFrame = now;
+      const ease = (factor) => 1 - Math.pow(1 - factor, frames);
       // Ease toward the goal so wheel steps are not jerky
-      scrolled = scrolled === null ? goal : mix(scrolled, goal, 0.14);
+      scrolled = scrolled === null ? goal : mix(scrolled, goal, ease(0.14));
       if (Math.abs(goal - scrolled) < 0.5) scrolled = goal;
       const aim = (from, to, reach) => Math.max(-1, Math.min(1, (to - from) / reach));
       const lookX = pointer ? aim(centre.x, pointer.x, route.wide * 0.45) : 0;
       const lookY = pointer ? aim(centre.y, pointer.y, route.middle) : 0;
-      look.x = mix(look.x, lookX, 0.1);
-      look.y = mix(look.y, lookY, 0.1);
+      look.x = mix(look.x, lookX, ease(0.1));
+      look.y = mix(look.y, lookY, ease(0.1));
+      if (pointer) {
+        if (chase.pull < 0.01) { chase.x = centre.x; chase.y = centre.y; }
+        chase.x = mix(chase.x, pointer.x, ease(0.07));
+        chase.y = mix(chase.y, pointer.y, ease(0.07));
+      }
+      chase.pull = mix(chase.pull, pointer ? 1 : 0, ease(0.06));
       place(scrolled);
-      const settled = scrolled === goal && Math.abs(lookX - look.x) + Math.abs(lookY - look.y) < 0.002;
+      const chasing = pointer
+        ? Math.abs(pointer.x - chase.x) + Math.abs(pointer.y - chase.y) > 0.5 || chase.pull < 0.995
+        : chase.pull > 0.005;
+      const settled = !chasing && scrolled === goal && Math.abs(lookX - look.x) + Math.abs(lookY - look.y) < 0.002;
       emblemFrame = settled ? 0 : requestAnimationFrame(step);
+      if (settled) lastFrame = 0;
     };
     const requestStep = () => {
       if (!emblemFrame) emblemFrame = requestAnimationFrame(step);

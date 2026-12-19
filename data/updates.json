@@ -1,12 +1,243 @@
 {
   "schema": 2,
-  "updatedAt": "2026-12-17T05:22:53.350Z",
+  "updatedAt": "2026-12-19T22:00:00.000Z",
   "scan": {
-    "lastSha": "426817d7116d35feff956bbfa6f198539e654547",
-    "at": "2026-12-16T16:27:42.957Z",
+    "lastSha": "a5ad0750aa8bdfcabeaad93daf55431d8e89b1ba",
+    "at": "2026-12-19T22:00:00.000Z",
     "branch": "main"
   },
   "items": [
+    {
+      "id": "voice-chat-6807984",
+      "status": "approved",
+      "category": "feature",
+      "date": "2026-12-19",
+      "title": "Chat de voz no cliente",
+      "title_en": "In-client voice chat",
+      "summary": "Converse com outros usuários do SAGUAS: ative, digite o nome da sala e fale segurando uma tecla ou com o microfone aberto. Tem ajuste de volume e de ganho do microfone, botão de mudo e aviso na tela de quem está falando. Vem desligado. O áudio passa por servidores públicos, sem criptografia: não use para assuntos privados.",
+      "summary_en": "Talk with other SAGUAS users: turn it on, type a room name and speak by holding a key or with an open microphone. Includes volume and microphone gain, a mute button and an on-screen list of who is talking. Off by default. Audio goes through public servers without encryption, so do not use it for private matters.",
+      "image": "",
+      "link": "",
+      "commit": "68079845272e7069a7f0b1771793a296c9b68191",
+      "commitUrl": "https://github.com/s4guadin/saguas-client/commit/68079845272e7069a7f0b1771793a296c9b68191",
+      "source": "manual",
+      "verified": true,
+      "needsReview": false,
+      "checks": [
+        {
+          "key": "code",
+          "label": "Texto conferido com o código do cliente",
+          "ok": true,
+          "level": "required"
+        },
+        {
+          "key": "package",
+          "label": "Disponível no pacote 1.1.0",
+          "ok": true,
+          "level": "required"
+        }
+      ],
+      "createdAt": "2026-12-19T22:00:00.000Z",
+      "publishedAt": "2026-12-19T22:00:00.000Z"
+    },
+    {
+      "id": "focus-mode-aa6916c",
+      "status": "approved",
+      "category": "feature",
+      "date": "2026-12-19",
+      "title": "Modo foco",
+      "title_en": "Focus mode",
+      "summary": "Uma tecla limpa a tela para você só jogar. Escolha o que some: HUD, chat, player de música, avisos, nomes dos jogadores, efeitos visuais e placar. Se alguém chamar você com o chat escondido, o cliente pode responder sozinho.",
+      "summary_en": "One key clears the screen so you can just play. Choose what disappears: HUD, chat, music player, notices, player names, visual effects and scoreboard. If someone mentions you while the chat is hidden, the client can reply for you.",
+      "image": "",
+      "link": "",
+      "commit": "aa6916c8c8710dc294e9e21d8d1cbcec73375c90",
+      "commitUrl": "https://github.com/s4guadin/saguas-client/commit/aa6916c8c8710dc294e9e21d8d1cbcec73375c90",
+      "source": "manual",
+      "verified": true,
+      "needsReview": false,
+      "checks": [
+        {
+          "key": "code",
+          "label": "Texto conferido com o código do cliente",
+          "ok": true,
+          "level": "required"
+        },
+        {
+          "key": "package",
+          "label": "Disponível no pacote 1.1.0",
+          "ok": true,
+          "level": "required"
+        }
+      ],
+      "createdAt": "2026-12-19T22:00:00.000Z",
+      "publishedAt": "2026-12-19T22:00:00.000Z"
+    },
+    {
+      "id": "settings-redesign-a5ad075",
+      "status": "approved",
+      "category": "improvement",
+      "date": "2026-12-19",
+      "title": "Configurações do SAGUAS redesenhadas",
+      "title_en": "Redesigned SAGUAS settings",
+      "summary": "As abas do topo viraram um menu lateral organizado por assunto. Todas as páginas usam os mesmos cartões, botões e controles, e rolam quando não cabem na tela. Há também uma página de créditos com a prévia da sua skin.",
+      "summary_en": "The top tabs are now a sidebar grouped by subject. Every page shares the same cards, toggles and sliders, and scrolls when it does not fit the screen. There is also a credits page with a preview of your skin.",
+      "image": "",
+      "link": "",
+      "commit": "a5ad0750aa8bdfcabeaad93daf55431d8e89b1ba",
+      "commitUrl": "https://github.com/s4guadin/saguas-client/commit/a5ad0750aa8bdfcabeaad93daf55431d8e89b1ba",
+      "source": "manual",
+      "verified": true,
+      "needsReview": false,
+      "checks": [
+        {
+          "key": "code",
+          "label": "Texto conferido com o código do cliente",
+          "ok": true,
+          "level": "required"
+        },
+        {
+          "key": "package",
+          "label": "Disponível no pacote 1.1.0",
+          "ok": true,
+          "level": "required"
+        }
+      ],
+      "createdAt": "2026-12-19T22:00:00.000Z",
+      "publishedAt": "2026-12-19T22:00:00.000Z"
+    },
+    {
+      "id": "server-presence-fc6cce9",
+      "status": "approved",
+      "category": "feature",
+      "date": "2026-12-19",
+      "title": "Veja onde há jogadores SAGUAS",
+      "title_en": "See where SAGUAS players are",
+      "summary": "A lista de servidores mostra quantas pessoas estão usando o SAGUAS em cada um. Para isso, o cliente envia seu nick e o servidor em que você está a um serviço público. Vem ligado e pode ser desativado nas configurações do SAGUAS.",
+      "summary_en": "The server browser shows how many people are using SAGUAS on each server. To do this, the client sends your nickname and current server to a public service. It is on by default and can be turned off in the SAGUAS settings.",
+      "image": "",
+      "link": "",
+      "commit": "fc6cce97bfa159e59a7f0c95757c8593ffa2d84c",
+      "commitUrl": "https://github.com/s4guadin/saguas-client/commit/fc6cce97bfa159e59a7f0c95757c8593ffa2d84c",
+      "source": "manual",
+      "verified": true,
+      "needsReview": false,
+      "checks": [
+        {
+          "key": "code",
+          "label": "Texto conferido com o código do cliente",
+          "ok": true,
+          "level": "required"
+        },
+        {
+          "key": "package",
+          "label": "Disponível no pacote 1.1.0",
+          "ok": true,
+          "level": "required"
+        }
+      ],
+      "createdAt": "2026-12-19T22:00:00.000Z",
+      "publishedAt": "2026-12-19T22:00:00.000Z"
+    },
+    {
+      "id": "map-stats-b9cb5e5",
+      "status": "approved",
+      "category": "feature",
+      "date": "2026-12-19",
+      "title": "Estatísticas de mapa",
+      "title_en": "Map statistics",
+      "summary": "O cliente guarda seus tempos, recordes e tentativas em cada mapa, junto com quantas vezes você congelou, morreu ou salvou. Ao terminar, uma tela compara o resultado com o seu melhor tempo. Também dá para consultar seus dados oficiais do DDNet.",
+      "summary_en": "The client keeps your times, records and attempts on each map, along with how often you froze, died or saved. When you finish, a screen compares the result with your best time. You can also look up your official DDNet data.",
+      "image": "",
+      "link": "",
+      "commit": "b9cb5e5402725325b30828e21b430f1b28a22490",
+      "commitUrl": "https://github.com/s4guadin/saguas-client/commit/b9cb5e5402725325b30828e21b430f1b28a22490",
+      "source": "manual",
+      "verified": true,
+      "needsReview": false,
+      "checks": [
+        {
+          "key": "code",
+          "label": "Texto conferido com o código do cliente",
+          "ok": true,
+          "level": "required"
+        },
+        {
+          "key": "package",
+          "label": "Disponível no pacote 1.1.0",
+          "ok": true,
+          "level": "required"
+        }
+      ],
+      "createdAt": "2026-12-19T22:00:00.000Z",
+      "publishedAt": "2026-12-19T22:00:00.000Z"
+    },
+    {
+      "id": "background-alerts-c17893e",
+      "status": "approved",
+      "category": "feature",
+      "date": "2026-12-19",
+      "title": "Alertas e resposta automática AFK",
+      "title_en": "Alerts and AFK auto-reply",
+      "summary": "Saiu do jogo por um instante? O cliente avisa quando você descongela ou é movido, com som, notificação do Windows ou ícone piscando na barra de tarefas. Se alguém marcar você no chat, ele pode responder com a sua mensagem de AFK.",
+      "summary_en": "Tabbed out for a moment? The client tells you when you unfreeze or get moved, with a sound, a Windows notification or a flashing taskbar icon. If someone tags you in chat, it can reply with your AFK message.",
+      "image": "",
+      "link": "",
+      "commit": "c17893ef932f476503806cbaed5fa7b8923433b7",
+      "commitUrl": "https://github.com/s4guadin/saguas-client/commit/c17893ef932f476503806cbaed5fa7b8923433b7",
+      "source": "manual",
+      "verified": true,
+      "needsReview": false,
+      "checks": [
+        {
+          "key": "code",
+          "label": "Texto conferido com o código do cliente",
+          "ok": true,
+          "level": "required"
+        },
+        {
+          "key": "package",
+          "label": "Disponível no pacote 1.1.0",
+          "ok": true,
+          "level": "required"
+        }
+      ],
+      "createdAt": "2026-12-19T22:00:00.000Z",
+      "publishedAt": "2026-12-19T22:00:00.000Z"
+    },
+    {
+      "id": "kog-profile-4c49883",
+      "status": "approved",
+      "category": "improvement",
+      "date": "2026-12-19",
+      "title": "Perfil KoG no cliente",
+      "title_en": "KoG profile in the client",
+      "summary": "Pesquise um jogador ou abra o seu perfil para ver pontos, posição, mapas concluídos, últimas chegadas e parceiros de equipe, com dados do kog.tw.",
+      "summary_en": "Search for a player or open your own profile to see points, rank, finished maps, latest finishes and teammates, with data from kog.tw.",
+      "image": "",
+      "link": "",
+      "commit": "4c49883b2552d73c4c77822d3c701b487fd1533d",
+      "commitUrl": "https://github.com/s4guadin/saguas-client/commit/4c49883b2552d73c4c77822d3c701b487fd1533d",
+      "source": "manual",
+      "verified": true,
+      "needsReview": false,
+      "checks": [
+        {
+          "key": "code",
+          "label": "Texto conferido com o código do cliente",
+          "ok": true,
+          "level": "required"
+        },
+        {
+          "key": "package",
+          "label": "Disponível no pacote 1.1.0",
+          "ok": true,
+          "level": "required"
+        }
+      ],
+      "createdAt": "2026-12-19T22:00:00.000Z",
+      "publishedAt": "2026-12-19T22:00:00.000Z"
+    },
     {
       "id": "in-client-music-player-44ded70",
       "status": "approved",

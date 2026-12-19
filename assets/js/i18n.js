@@ -4,12 +4,72 @@
 
   const STRINGS = [
   [
+    "O que o cliente envia pela internet?",
+    "What does the client send over the internet?"
+  ],
+  [
+    "A contagem de jogadores SAGUAS envia seu nick e o servidor em que você está a um serviço público. Ela vem ligada e pode ser desativada nas configurações do SAGUAS. O chat de voz vem desligado; quando você liga, o áudio passa por servidores públicos sem criptografia, e quem souber o nome da sala pode ouvir. Não use para assuntos privados.",
+    "The SAGUAS player count sends your nickname and current server to a public service. It is on by default and can be turned off in the SAGUAS settings. Voice chat is off by default; when you turn it on, audio goes through public servers without encryption, and anyone who knows the room name can listen. Do not use it for private matters."
+  ],
+  [
+    "Base DDNet 20.2.1 · 19 de dezembro de 2026",
+    "Based on DDNet 20.2.1 · December 19, 2026"
+  ],
+  [
+    "Novo",
+    "New"
+  ],
+  [
+    "Melhorado",
+    "Improved"
+  ],
+  [
+    "58,6 MB",
+    "58.6 MB"
+  ],
+  [
+    "Chat de voz",
+    "Voice chat"
+  ],
+  [
+    "Salas por nome, com tecla para falar ou microfone aberto, mudo, volume e aviso de quem está falando.",
+    "Named rooms, with push-to-talk or open microphone, mute, volume and a list of who is talking."
+  ],
+  [
+    "Uma tecla esconde o que você escolher: HUD, chat, avisos, nomes, efeitos ou placar.",
+    "One key hides whatever you choose: HUD, chat, notices, names, effects or scoreboard."
+  ],
+  [
+    "Jogadores SAGUAS por servidor",
+    "SAGUAS players per server"
+  ],
+  [
+    "A lista de servidores mostra quantas pessoas estão usando o cliente em cada um.",
+    "The server browser shows how many people are using the client on each server."
+  ],
+  [
+    "Configurações do SAGUAS",
+    "SAGUAS settings"
+  ],
+  [
+    "Menu lateral por assunto, páginas no mesmo estilo e uma página de créditos.",
+    "A sidebar grouped by subject, pages in one style and a credits page."
+  ],
+  [
+    "Selo e perfil KoG",
+    "Badge and KoG profile"
+  ],
+  [
+    "Selo com tamanho e posição ajustáveis, também no nome do jogador. Perfil KoG reorganizado.",
+    "Badge with adjustable size and position, also on name plates. Reorganized KoG profile."
+  ],
+  [
     "Deixe com a sua cor.",
     "Make it your color."
   ],
   [
-    "O cliente tem um estúdio de temas para você montar o seu visual. Comece pintando o S:",
-    "The client has a theme studio for building your own look. Start by painting the S:"
+    "Escolha uma cor e o S muda na hora. Depois ele acompanha o seu mouse pela página.",
+    "Pick a color and the S changes right away. Then it follows your mouse down the page."
   ],
   [
     "Cor do S",
@@ -96,8 +156,8 @@
     "further."
   ],
   [
-    "Editor de HUD, temas, perfis, ferramentas de treino e ajustes de jogabilidade em um cliente DDNet 20.2.1 — sem alterar o jogo, as regras ou o servidor.",
-    "HUD editor, themes, profiles, training tools and gameplay tweaks in a DDNet 20.2.1 client — without changing the game, the rules or the server."
+    "Chat de voz, modo foco, estatísticas de mapa e ajustes de entrada em um cliente DDNet 20.2.1 — sem alterar o jogo, as regras ou o servidor.",
+    "Voice chat, focus mode, map statistics and input tuning in a DDNet 20.2.1 client — without changing the game, the rules or the server."
   ],
   [
     "Versão",
@@ -148,8 +208,8 @@
     "Nothing that changes the game."
   ],
   [
-    "Recursos reais da versão 1.0.0, organizados por área. Tudo opcional, pensado para melhorar a experiência sem mudar as regras do DDNet.",
-    "Real features from version 1.0.0, organized by area. All optional, built to improve the experience without changing DDNet's rules."
+    "Recursos reais da versão 1.1.0, organizados por área. Tudo opcional, pensado para melhorar a experiência sem mudar as regras do DDNet.",
+    "Real features from version 1.1.0, organized by area. All optional, built to improve the experience without changing DDNet's rules."
   ],
   [
     "Todos",
@@ -404,8 +464,8 @@
     "into the game?"
   ],
   [
-    "Baixe o pacote portátil do SAGUAS Client 1.0.0, extraia e execute DDNet.exe. Sem instalador — suas configurações e dados ficam guardados na sua pasta de usuário.",
-    "Download the portable SAGUAS Client 1.0.0 package, extract it and run DDNet.exe. No installer — your settings and data stay in your user folder."
+    "Baixe o pacote portátil do SAGUAS Client 1.1.0, extraia e execute DDNet.exe. Sem instalador — suas configurações e dados ficam guardados na sua pasta de usuário.",
+    "Download the portable SAGUAS Client 1.1.0 package, extract it and run DDNet.exe. No installer — your settings and data stay in your user folder."
   ],
   [
     "Ver histórico",
@@ -480,8 +540,8 @@
     "asked questions."
   ],
   [
-    "O básico sobre instalação, atualização, gratuidade e escopo do SAGUAS Client 1.0.0. Se o seu canal de suporte ainda não aparecer, veja a seção",
-    "The basics about installing, updating, pricing and scope of SAGUAS Client 1.0.0. If your support channel isn't listed yet, check the"
+    "O básico sobre instalação, atualização, gratuidade e escopo do SAGUAS Client 1.1.0. Se o seu canal de suporte ainda não aparecer, veja a seção",
+    "The basics about installing, updating, pricing and scope of SAGUAS Client 1.1.0. If your support channel isn't listed yet, check the"
   ],
   [
     ".",
@@ -508,8 +568,8 @@
     "How do I update?"
   ],
   [
-    "Baixe o pacote mais recente e substitua os arquivos do jogo pelos novos. Mantenha seus dados de usuário salvos — é onde ficam suas configurações, HUD, perfis, lista de guerra, atalhos, notas e temas. O SAGUAS Client 1.0.0 não tem atualização automática.",
-    "Download the latest package and replace the game files with the new ones. Keep your user data — it holds your settings, HUD, profiles, war list, binds, notes and themes. SAGUAS Client 1.0.0 has no automatic updates."
+    "Baixe o pacote mais recente e substitua os arquivos do jogo pelos novos. Suas configurações e estatísticas ficam na pasta de usuário do DDNet, fora da pasta do jogo, e não são apagadas. O SAGUAS Client 1.1.0 não tem atualização automática.",
+    "Download the latest package and replace the game files with the new ones. Your settings and statistics stay in the DDNet user folder, outside the game folder, and are not deleted. SAGUAS Client 1.1.0 has no automatic updates."
   ],
   [
     "O cliente é gratuito?",
@@ -524,16 +584,16 @@
     "Which features are available?"
   ],
   [
-    "Editor de HUD, Estúdio de temas, perfis e sincronização, lista de guerra, notas, roda de atalhos, entrada rápida, modo foco, predefinição de antiping, Laboratório Sg, Mapa e estatísticas Sg, Diagnóstico de atalhos Sg, previsão de chegada e Kit de demos Sg. Ficam fora da versão 1.0.0: chat de voz, mídia no chat, multimapas e minijogos.",
-    "HUD editor, Theme Studio, profiles and sync, war list, notes, bind wheel, fast input, focus mode, antiping preset, Sg Lab, Sg map and stats, Sg bind doctor, finish prediction and Sg demo kit. Not included in 1.0.0: voice chat, chat media, multimapping and minigames."
+    "Chat de voz, modo foco, estatísticas de mapa, alertas e resposta automática AFK, previsão de entrada com nove modos, player de música, loja Teedata, perfil KoG, avisos do chat da Twitch, proporção de tela personalizada, selo do cliente e contagem de jogadores SAGUAS por servidor.",
+    "Voice chat, focus mode, map statistics, alerts and AFK auto-reply, input prediction with nine modes, music player, Teedata shop, KoG profile, Twitch chat notifications, custom screen ratio, client badge and SAGUAS player count per server."
   ],
   [
     "O cliente muda o jogo ou o servidor?",
     "Does the client change the game or the server?"
   ],
   [
-    "Não. O SAGUAS Client não altera as regras, a física nem a comunicação com os servidores do DDNet. Recursos de câmera de demo só atuam durante a reprodução de demos, e lista de guerra, notas e perfis são dados locais. Todos os módulos são opcionais.",
-    "No. SAGUAS Client does not change DDNet's rules, physics or communication with servers. Demo camera features only act during demo playback, and war list, notes and profiles are local data. All modules are optional."
+    "Não. O SAGUAS Client não altera as regras, a física nem a comunicação com os servidores do DDNet. As estatísticas de mapa ficam guardadas no seu computador.",
+    "No. SAGUAS Client does not change the rules, the physics or the communication with DDNet servers. Map statistics are stored on your computer."
   ],
   [
     "Como reportar problemas?",
@@ -608,8 +668,8 @@
     "Official SAGUAS channels have not been published yet. When Discord, support and social media are defined, they will appear here."
   ],
   [
-    "Um cliente DDNet 20.2.1 customizado, focado em HUD, ferramentas de treino e qualidade de vida — sem alterar o jogo.",
-    "A customized DDNet 20.2.1 client focused on HUD, training tools and quality of life — without changing the game."
+    "Um cliente DDNet 20.2.1 feito no Brasil, com chat de voz, modo foco e estatísticas de mapa — sem alterar o jogo.",
+    "A DDNet 20.2.1 client made in Brazil, with voice chat, focus mode and map statistics — without changing the game."
   ],
   [
     "Histórico",
