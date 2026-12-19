@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>SAGUAS Client — DDNet 20.2.1 customizado</title>
   <meta name="description" content="SAGUAS Client: cliente DDNet 20.2.1 com editor de HUD, temas, ferramentas de treino, novidades, galeria e download, customizado no Brasil. Sem alterar o jogo.">
-  <meta name="theme-color" content="#050912">
+  <meta name="theme-color" content="#0a1a4a">
   <meta name="color-scheme" content="dark">
   <meta property="og:type" content="website">
   <meta property="og:title" content="SAGUAS Client — Leve sua experiência DDNet mais longe.">
@@ -14,7 +14,6 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/png" sizes="64x64" href="assets/img/favicon-64.png">
   <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
-  <link rel="preload" href="assets/img/menu-bg.jpg" as="image">
   <link rel="preload" href="assets/fonts/space-grotesk-600.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/fonts/fonts.css">
   <link rel="stylesheet" href="assets/css/styles.css">
@@ -131,11 +130,14 @@
   <main id="main">
     <!-- HERO -->
     <section class="hero" id="home" aria-labelledby="hero-title">
-      <div class="hero__bg" aria-hidden="true"></div>
-      <div class="hero__glow" aria-hidden="true"></div>
+      <div class="hero__stars" aria-hidden="true"></div>
+      <svg class="hero__ridges" viewBox="0 0 1920 520" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false">
+        <path class="ridge ridge--far" d="M-4 190c40 0 60 50 110 52s60 14 100 0 70 10 120 8 60-40 110-70 60-6 100-12 50 20 90 8 70-30 110-14 70 24 110 12 60-60 120-66 60 12 100 6 50-22 90-16 50 60 110 72 60 26 110 22 80 24 130 20 60-30 110-22 60 46 120 44 60 10 190 14v276H-4Z"/>
+        <path class="ridge ridge--near" d="M-4 300c50 46 90 44 140 50s80 10 130 26 60 22 120 0 80-50 140-40 60 34 130 26 70-10 130 6 100 40 160 6 90-70 150-84 80-10 130-34 70-46 120-22 80 52 140 60 60-20 120-12 70 26 130 24 80 10 190 16v202H-4Z"/>
+      </svg>
       <div class="container hero__inner">
         <div class="hero__copy">
-          <p class="eyebrow"><span class="eyebrow__dot"></span>DDNet 20.2.1 · Cliente customizado</p>
+          <img class="hero__logo" src="assets/img/logo-full.png" alt="SAGUAS Client" width="755" height="244" fetchpriority="high">
           <h1 id="hero-title">Leve sua <span class="grad">experiência DDNet</span> mais longe.</h1>
           <p class="lead">Editor de HUD, temas, perfis, ferramentas de treino e ajustes de jogabilidade em um cliente DDNet 20.2.1 — sem alterar o jogo, as regras ou o servidor.</p>
           <div class="hero__actions">
@@ -143,62 +145,28 @@
               <svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg>
               Baixar agora
             </a>
-            <a class="btn btn--ghost btn--lg" href="#features">
-              Ver recursos
-              <svg class="icon" aria-hidden="true"><use href="#i-arrow-down"></use></svg>
-            </a>
+            <a class="btn btn--ghost btn--lg" href="#features">Ver recursos</a>
           </div>
           <ul class="hero__meta" aria-label="Informações rápidas">
-            <li><span class="status-dot"></span>Versão <strong>1.0.0</strong></li>
-            <li>Windows x64</li>
+            <li>Versão <strong>1.0.0</strong></li>
+            <li>Windows 10/11 x64</li>
             <li>Gratuito</li>
           </ul>
         </div>
-
-        <div class="hero__visual" aria-label="Capturas da interface do SAGUAS Client">
-          <div class="app-frame">
-            <div class="app-frame__bar">
-              <img src="assets/img/logo.png" alt="" width="20" height="20">
-              <span class="app-frame__title">SAGUAS Client <span>— Menu principal</span></span>
-              <span class="app-frame__badge">DDNet 20.2.1</span>
-            </div>
-            <img class="app-frame__shot" src="assets/img/shots/shot-01.jpg" alt="Menu principal da nova versão do SAGUAS Client com logo dourado, botões verdes PLAY, DEMOS, EDITOR, SERVIDOR e CONFIGURAÇÕES." width="1600" height="900" fetchpriority="high">
-          </div>
-
-          <figure class="float-card float-card--top">
-            <img src="assets/img/shots/thumb-08.jpg" alt="Tela Saguas com opções de previsão de entrada" width="800" height="450" loading="lazy">
-            <figcaption><span>Saguas · Entrada</span><small>10 modos</small></figcaption>
-          </figure>
-          <figure class="float-card float-card--bottom">
-            <img src="assets/img/shots/thumb-02.jpg" alt="Tee em partida no mapa Sunny Side Up" width="800" height="450" loading="lazy">
-            <figcaption><span>Sunny Side Up</span><small>em jogo</small></figcaption>
-          </figure>
-        </div>
-      </div>
-    </section>
-
-    <!-- QUICK FACTS -->
-    <section class="facts-bar" aria-label="Resumo do cliente">
-      <div class="container">
-        <dl class="facts">
-          <div class="fact"><dt>Base</dt><dd>DDNet 20.2.1</dd></div>
-          <div class="fact"><dt>Plataforma</dt><dd>Windows 10/11 x64</dd></div>
-          <div class="fact"><dt>Escopo</dt><dd>Somente cliente</dd></div>
-          <div class="fact"><dt>Licença base</dt><dd>zlib</dd></div>
-        </dl>
+        <img class="hero__shot" src="assets/img/shots/shot-02.jpg" alt="Tee jogando o mapa Sunny Side Up com HUD de tempo e placar" width="1600" height="900">
       </div>
     </section>
 
     <!-- FEATURES -->
     <section class="section features" id="features" aria-labelledby="features-title">
       <div class="container">
-        <header class="section-head section-head--center reveal">
-          <p class="eyebrow"><span class="eyebrow__dot"></span>Recursos</p>
+        <header class="section-head">
           <h2 id="features-title">Tudo que o cliente adiciona.<br><span class="grad">Nada que muda o jogo.</span></h2>
           <p>Recursos reais da versão 1.0.0, organizados por área. Tudo opcional, pensado para melhorar a experiência sem mudar as regras do DDNet.</p>
         </header>
 
-        <div class="filter-bar reveal" role="group" aria-label="Filtrar recursos por categoria">
+        <div class="settings">
+        <div class="settings__tabs" role="group" aria-label="Filtrar recursos por categoria">
           <button class="chip is-active" type="button" data-feature-filter="all" aria-pressed="true">Todos <span>18</span></button>
           <button class="chip" type="button" data-feature-filter="gameplay" aria-pressed="false">Jogabilidade <span>2</span></button>
           <button class="chip" type="button" data-feature-filter="hud" aria-pressed="false">Interface e HUD <span>5</span></button>
@@ -209,150 +177,133 @@
         <p class="sr-only" id="feature-count" aria-live="polite">18 recursos exibidos.</p>
 
         <div class="features-grid" id="features-grid">
-          <article class="feature-card reveal" data-category="gameplay">
-            <div class="feature-card__top">
-              <span class="feature-card__icon"><svg class="icon" aria-hidden="true"><use href="#i-focus"></use></svg></span>
-              <span class="feature-card__cat">Jogabilidade</span>
+          <article class="feature-card" data-category="gameplay">
+            <span class="feature-card__icon"><svg class="icon" aria-hidden="true"><use href="#i-focus"></use></svg></span>
+            <div>
+              <h3>Modo foco</h3>
+              <p>Oculte chat, nomes, placar e HUD para focar na corrida, escolhendo o que fica visível. Você continua podendo digitar e receber mensagens normalmente.</p>
             </div>
-            <h3>Modo foco</h3>
-            <p>Oculte chat, nomes, placar e HUD para focar na corrida, escolhendo o que fica visível. Você continua podendo digitar e receber mensagens normalmente.</p>
           </article>
-          <article class="feature-card reveal" data-category="gameplay">
-            <div class="feature-card__top">
-              <span class="feature-card__icon"><svg class="icon" aria-hidden="true"><use href="#i-wave"></use></svg></span>
-              <span class="feature-card__cat">Jogabilidade</span>
+          <article class="feature-card" data-category="gameplay">
+            <span class="feature-card__icon"><svg class="icon" aria-hidden="true"><use href="#i-wave"></use></svg></span>
+            <div>
+              <h3>Predefinição de antiping</h3>
+              <p>Aplique uma predefinição competitiva de antiping com um clique e restaure os valores anteriores quando quiser.</p>
             </div>
-            <h3>Predefinição de antiping</h3>
-            <p>Aplique uma predefinição competitiva de antiping com um clique e restaure os valores anteriores quando quiser.</p>
           </article>
-          <article class="feature-card reveal" data-category="hud">
-            <div class="feature-card__top">
-              <span class="feature-card__icon"><svg class="icon" aria-hidden="true"><use href="#i-layout"></use></svg></span>
-              <span class="feature-card__cat">Interface e HUD</span>
+          <article class="feature-card" data-category="hud">
+            <span class="feature-card__icon"><svg class="icon" aria-hidden="true"><use href="#i-layout"></use></svg></span>
+            <div>
+              <h3>Editor de HUD</h3>
+              <p>Arraste os módulos, redimensione pelo canto, encaixe nas bordas ou no centro e redefina a disposição. Sua organização fica salva automaticamente.</p>
             </div>
-            <h3>Editor de HUD</h3>
-            <p>Arraste os módulos, redimensione pelo canto, encaixe nas bordas ou no centro e redefina a disposição. Sua organização fica salva automaticamente.</p>
           </article>
-          <article class="feature-card reveal" data-category="hud">
-            <div class="feature-card__top">
-              <span class="feature-card__icon"><svg class="icon" aria-hidden="true"><use href="#i-grid"></use></svg></span>
-              <span class="feature-card__cat">Interface e HUD</span>
+          <article class="feature-card" data-category="hud">
+            <span class="feature-card__icon"><svg class="icon" aria-hidden="true"><use href="#i-grid"></use></svg></span>
+            <div>
+              <h3>7 elementos de HUD</h3>
+              <p>Marca d'água, relógio, velocidade, aviso de predição, cronômetro de corrida, combo de gancho e previsão de chegada — todos posicionáveis no editor e ativados de forma independente.</p>
             </div>
-            <h3>7 elementos de HUD</h3>
-            <p>Marca d'água, relógio, velocidade, aviso de predição, cronômetro de corrida, combo de gancho e previsão de chegada — todos posicionáveis no editor e ativados de forma independente.</p>
           </article>
-          <article class="feature-card reveal" data-category="hud">
-            <div class="feature-card__top">
-              <span class="feature-card__icon"><svg class="icon" aria-hidden="true"><use href="#i-compass"></use></svg></span>
-              <span class="feature-card__cat">Interface e HUD</span>
+          <article class="feature-card" data-category="hud">
+            <span class="feature-card__icon"><svg class="icon" aria-hidden="true"><use href="#i-compass"></use></svg></span>
+            <div>
+              <h3>Indicador fora da tela</h3>
+              <p>Uma seta aponta para a sua tee quando ela sai da câmera, com escala ajustável, distância opcional em tiles e opção de aparecer só em modos de corrida.</p>
             </div>
-            <h3>Indicador fora da tela</h3>
-            <p>Uma seta aponta para a sua tee quando ela sai da câmera, com escala ajustável, distância opcional em tiles e opção de aparecer só em modos de corrida.</p>
           </article>
-          <article class="feature-card reveal" data-category="hud">
-            <div class="feature-card__top">
-              <span class="feature-card__icon"><svg class="icon" aria-hidden="true"><use href="#i-snow"></use></svg></span>
-              <span class="feature-card__cat">Interface e HUD</span>
+          <article class="feature-card" data-category="hud">
+            <span class="feature-card__icon"><svg class="icon" aria-hidden="true"><use href="#i-snow"></use></svg></span>
+            <div>
+              <h3>Tee congelada e rastros</h3>
+              <p>Marca tees congeladas com um losango de gelo e desenha um rastro que desvanece atrás da sua própria tee, com duração configurável.</p>
             </div>
-            <h3>Tee congelada e rastros</h3>
-            <p>Marca tees congeladas com um losango de gelo e desenha um rastro que desvanece atrás da sua própria tee, com duração configurável.</p>
           </article>
-          <article class="feature-card reveal" data-category="hud">
-            <div class="feature-card__top">
-              <span class="feature-card__icon"><svg class="icon" aria-hidden="true"><use href="#i-type"></use></svg></span>
-              <span class="feature-card__cat">Interface e HUD</span>
+          <article class="feature-card" data-category="hud">
+            <span class="feature-card__icon"><svg class="icon" aria-hidden="true"><use href="#i-type"></use></svg></span>
+            <div>
+              <h3>Fontes do HUD</h3>
+              <p>Escolha entre as fontes disponíveis no DDNet — DejaVu Sans, Glow Sans J Compressed Book e Source Han Sans — para deixar o HUD com o seu estilo.</p>
             </div>
-            <h3>Fontes do HUD</h3>
-            <p>Escolha entre as fontes disponíveis no DDNet — DejaVu Sans, Glow Sans J Compressed Book e Source Han Sans — para deixar o HUD com o seu estilo.</p>
           </article>
-          <article class="feature-card reveal" data-category="custom">
-            <div class="feature-card__top">
-              <span class="feature-card__icon"><svg class="icon" aria-hidden="true"><use href="#i-palette"></use></svg></span>
-              <span class="feature-card__cat">Customização</span>
+          <article class="feature-card" data-category="custom">
+            <span class="feature-card__icon"><svg class="icon" aria-hidden="true"><use href="#i-palette"></use></svg></span>
+            <div>
+              <h3>Estúdio de temas</h3>
+              <p>Personalize as cores principais da interface ao vivo, ajuste os tons que preferir e salve sua paleta. Volte ao tema padrão quando quiser.</p>
             </div>
-            <h3>Estúdio de temas</h3>
-            <p>Personalize as cores principais da interface ao vivo, ajuste os tons que preferir e salve sua paleta. Volte ao tema padrão quando quiser.</p>
           </article>
-          <article class="feature-card reveal" data-category="custom">
-            <div class="feature-card__top">
-              <span class="feature-card__icon"><svg class="icon" aria-hidden="true"><use href="#i-layers"></use></svg></span>
-              <span class="feature-card__cat">Customização</span>
+          <article class="feature-card" data-category="custom">
+            <span class="feature-card__icon"><svg class="icon" aria-hidden="true"><use href="#i-layers"></use></svg></span>
+            <div>
+              <h3>Perfis e sincronização</h3>
+              <p>Salve perfis nomeados com suas configurações, compare diferenças e combine apenas os ajustes que quiser de cada perfil.</p>
             </div>
-            <h3>Perfis e sincronização</h3>
-            <p>Salve perfis nomeados com suas configurações, compare diferenças e combine apenas os ajustes que quiser de cada perfil.</p>
           </article>
-          <article class="feature-card reveal" data-category="custom">
-            <div class="feature-card__top">
-              <span class="feature-card__icon"><svg class="icon" aria-hidden="true"><use href="#i-flag"></use></svg></span>
-              <span class="feature-card__cat">Customização</span>
+          <article class="feature-card" data-category="custom">
+            <span class="feature-card__icon"><svg class="icon" aria-hidden="true"><use href="#i-flag"></use></svg></span>
+            <div>
+              <h3>Lista de guerra e notas</h3>
+              <p>Cadastre nomes ou clãs com motivo, receba aviso no chat ao entrar e destaque o nome em vermelho. Notas locais por jogador ou servidor avisam quando alguém entra.</p>
             </div>
-            <h3>Lista de guerra e notas</h3>
-            <p>Cadastre nomes ou clãs com motivo, receba aviso no chat ao entrar e destaque o nome em vermelho. Notas locais por jogador ou servidor avisam quando alguém entra.</p>
           </article>
-          <article class="feature-card reveal" data-category="custom">
-            <div class="feature-card__top">
-              <span class="feature-card__icon"><svg class="icon" aria-hidden="true"><use href="#i-wheel"></use></svg></span>
-              <span class="feature-card__cat">Customização</span>
+          <article class="feature-card" data-category="custom">
+            <span class="feature-card__icon"><svg class="icon" aria-hidden="true"><use href="#i-wheel"></use></svg></span>
+            <div>
+              <h3>Roda de atalhos</h3>
+              <p>Roda radial com até 12 atalhos: segure a tecla, escolha o segmento com o mouse e solte para executar. Esc cancela sem executar.</p>
             </div>
-            <h3>Roda de atalhos</h3>
-            <p>Roda radial com até 12 atalhos: segure a tecla, escolha o segmento com o mouse e solte para executar. Esc cancela sem executar.</p>
           </article>
-          <article class="feature-card reveal" data-category="performance">
-            <div class="feature-card__top">
-              <span class="feature-card__icon"><svg class="icon" aria-hidden="true"><use href="#i-bolt"></use></svg></span>
-              <span class="feature-card__cat">Desempenho</span>
+          <article class="feature-card" data-category="performance">
+            <span class="feature-card__icon"><svg class="icon" aria-hidden="true"><use href="#i-bolt"></use></svg></span>
+            <div>
+              <h3>Entrada rápida</h3>
+              <p>Reduz o atraso visual dos seus comandos no cliente, sem alterar o que é enviado ao servidor.</p>
             </div>
-            <h3>Entrada rápida</h3>
-            <p>Reduz o atraso visual dos seus comandos no cliente, sem alterar o que é enviado ao servidor.</p>
           </article>
-          <article class="feature-card reveal" data-category="performance">
-            <div class="feature-card__top">
-              <span class="feature-card__icon"><svg class="icon" aria-hidden="true"><use href="#i-graph"></use></svg></span>
-              <span class="feature-card__cat">Desempenho</span>
+          <article class="feature-card" data-category="performance">
+            <span class="feature-card__icon"><svg class="icon" aria-hidden="true"><use href="#i-graph"></use></svg></span>
+            <div>
+              <h3>Previsão de chegada</h3>
+              <p>Estima o progresso e o tempo restante até a linha de chegada, exibindo a previsão direto no HUD.</p>
             </div>
-            <h3>Previsão de chegada</h3>
-            <p>Estima o progresso e o tempo restante até a linha de chegada, exibindo a previsão direto no HUD.</p>
           </article>
-          <article class="feature-card reveal" data-category="performance">
-            <div class="feature-card__top">
-              <span class="feature-card__icon"><svg class="icon" aria-hidden="true"><use href="#i-database"></use></svg></span>
-              <span class="feature-card__cat">Desempenho</span>
+          <article class="feature-card" data-category="performance">
+            <span class="feature-card__icon"><svg class="icon" aria-hidden="true"><use href="#i-database"></use></svg></span>
+            <div>
+              <h3>Previsão mais rápida</h3>
+              <p>O cálculo da previsão é reaproveitado ao voltar para um mapa já visitado, deixando a estimativa pronta mais rápido.</p>
             </div>
-            <h3>Previsão mais rápida</h3>
-            <p>O cálculo da previsão é reaproveitado ao voltar para um mapa já visitado, deixando a estimativa pronta mais rápido.</p>
           </article>
-          <article class="feature-card reveal" data-category="tools">
-            <div class="feature-card__top">
-              <span class="feature-card__icon"><svg class="icon" aria-hidden="true"><use href="#i-timer"></use></svg></span>
-              <span class="feature-card__cat">Ferramentas</span>
+          <article class="feature-card" data-category="tools">
+            <span class="feature-card__icon"><svg class="icon" aria-hidden="true"><use href="#i-timer"></use></svg></span>
+            <div>
+              <h3>Laboratório Sg</h3>
+              <p>Cronômetro por mapa com tempos parciais manuais, recorde pessoal salvo e comparação de tempos no HUD durante a corrida.</p>
             </div>
-            <h3>Laboratório Sg</h3>
-            <p>Cronômetro por mapa com tempos parciais manuais, recorde pessoal salvo e comparação de tempos no HUD durante a corrida.</p>
           </article>
-          <article class="feature-card reveal" data-category="tools">
-            <div class="feature-card__top">
-              <span class="feature-card__icon"><svg class="icon" aria-hidden="true"><use href="#i-map"></use></svg></span>
-              <span class="feature-card__cat">Ferramentas</span>
+          <article class="feature-card" data-category="tools">
+            <span class="feature-card__icon"><svg class="icon" aria-hidden="true"><use href="#i-map"></use></svg></span>
+            <div>
+              <h3>Mapa e estatísticas Sg</h3>
+              <p>Consultas rápidas do mapa carregado e da sessão, com as teclas mais usadas e o desempenho do jogo.</p>
             </div>
-            <h3>Mapa e estatísticas Sg</h3>
-            <p>Consultas rápidas do mapa carregado e da sessão, com as teclas mais usadas e o desempenho do jogo.</p>
           </article>
-          <article class="feature-card reveal" data-category="tools">
-            <div class="feature-card__top">
-              <span class="feature-card__icon"><svg class="icon" aria-hidden="true"><use href="#i-tool"></use></svg></span>
-              <span class="feature-card__cat">Ferramentas</span>
+          <article class="feature-card" data-category="tools">
+            <span class="feature-card__icon"><svg class="icon" aria-hidden="true"><use href="#i-tool"></use></svg></span>
+            <div>
+              <h3>Diagnóstico de atalhos Sg</h3>
+              <p>Verifica seus atalhos e aponta teclas duplicadas ou comandos inválidos, ajudando a limpar predefinições antigas.</p>
             </div>
-            <h3>Diagnóstico de atalhos Sg</h3>
-            <p>Verifica seus atalhos e aponta teclas duplicadas ou comandos inválidos, ajudando a limpar predefinições antigas.</p>
           </article>
-          <article class="feature-card reveal" data-category="tools">
-            <div class="feature-card__top">
-              <span class="feature-card__icon"><svg class="icon" aria-hidden="true"><use href="#i-film"></use></svg></span>
-              <span class="feature-card__cat">Ferramentas</span>
+          <article class="feature-card" data-category="tools">
+            <span class="feature-card__icon"><svg class="icon" aria-hidden="true"><use href="#i-film"></use></svg></span>
+            <div>
+              <h3>Kit de demos Sg</h3>
+              <p>Atalhos para marcar a linha do tempo, cortar início e fim, pausar, ajustar a velocidade e salvar reproduções das demos do DDNet.</p>
             </div>
-            <h3>Kit de demos Sg</h3>
-            <p>Atalhos para marcar a linha do tempo, cortar início e fim, pausar, ajustar a velocidade e salvar reproduções das demos do DDNet.</p>
           </article>
+        </div>
         </div>
       </div>
     </section>
@@ -360,13 +311,12 @@
     <!-- NEWS -->
     <section class="section news" id="news" aria-labelledby="news-title">
       <div class="container">
-        <header class="section-head section-head--center reveal">
-          <p class="eyebrow"><span class="eyebrow__dot"></span>Novidades</p>
+        <header class="section-head">
           <h2 id="news-title">O que chega ao <span class="grad">SAGUAS Client.</span></h2>
           <p>Atualizações confirmadas e publicadas. Cada novidade passa por revisão antes de aparecer aqui.</p>
         </header>
 
-        <div class="news-toolbar reveal">
+        <div class="news-toolbar">
           <div class="filter-bar filter-bar--news" role="group" aria-label="Filtrar novidades">
             <button class="chip is-active" type="button" data-news-filter="all" aria-pressed="true">Todas <span data-news-count="all">0</span></button>
             <button class="chip" type="button" data-news-filter="feature" aria-pressed="false">Funcionalidades <span data-news-count="feature">0</span></button>
@@ -394,9 +344,8 @@
     <!-- SHOWCASE -->
     <section class="section showcase" id="showcase" aria-labelledby="showcase-title">
       <div class="container">
-        <div class="showcase__head reveal">
+        <div class="showcase__head">
           <header class="section-head">
-            <p class="eyebrow"><span class="eyebrow__dot"></span>Galeria</p>
             <h2 id="showcase-title">Veja o cliente <span class="grad">em ação.</span></h2>
             <p>Capturas reais da nova versão do SAGUAS Client, com o visual em verde, azul e amarelo. Clique em qualquer imagem para ampliar e navegar pela galeria.</p>
           </header>
@@ -411,60 +360,59 @@
         <p class="sr-only" id="gallery-count" aria-live="polite">12 capturas exibidas.</p>
 
         <div class="gallery" id="gallery">
+          <button class="shot shot--lead" type="button" data-shot="03" data-category="gameplay" data-title="CTF5" data-desc="Jogabilidade no mapa CTF5 com o HUD e o placar da nova versão." aria-label="Ampliar: Jogabilidade em CTF5">
+            <img src="assets/img/shots/shot-03.jpg" alt="Partida no mapa CTF5 com HUD de tempo e placar" width="1600" height="900" loading="lazy">
+            <span class="shot__overlay"><span class="shot__name">CTF5</span></span>
+          </button>
           <button class="shot" type="button" data-shot="01" data-category="menu" data-title="Menu principal" data-desc="Novo visual do SAGUAS Client: logo e letreiro dourados, botões verdes e céu estrelado sobre as montanhas." aria-label="Ampliar: Menu principal">
             <img src="assets/img/shots/thumb-01.jpg" alt="Menu principal da nova versão do SAGUAS Client com logo dourado e botões verdes PLAY, DEMOS, EDITOR, SERVIDOR e CONFIGURAÇÕES" width="800" height="450" loading="lazy">
-            <span class="shot__overlay"><span class="shot__tag">Novo visual</span><span class="shot__name">Menu principal</span></span>
+            <span class="shot__overlay"><span class="shot__name">Menu principal</span></span>
           </button>
           <button class="shot" type="button" data-shot="02" data-category="gameplay" data-title="Sunny Side Up" data-desc="Partida no mapa Sunny Side Up com o HUD de tempo e o placar do cliente." aria-label="Ampliar: Jogabilidade em Sunny Side Up">
             <img src="assets/img/shots/thumb-02.jpg" alt="Tee jogando o mapa Sunny Side Up com HUD de tempo e placar" width="800" height="450" loading="lazy">
-            <span class="shot__overlay"><span class="shot__tag">Jogabilidade</span><span class="shot__name">Sunny Side Up</span></span>
-          </button>
-          <button class="shot" type="button" data-shot="03" data-category="gameplay" data-title="CTF5" data-desc="Jogabilidade no mapa CTF5 com o HUD e o placar da nova versão." aria-label="Ampliar: Jogabilidade em CTF5">
-            <img src="assets/img/shots/thumb-03.jpg" alt="Partida no mapa CTF5 com HUD de tempo e placar" width="800" height="450" loading="lazy">
-            <span class="shot__overlay"><span class="shot__tag">Jogabilidade</span><span class="shot__name">CTF5</span></span>
+            <span class="shot__overlay"><span class="shot__name">Sunny Side Up</span></span>
           </button>
           <button class="shot" type="button" data-shot="04" data-category="settings" data-title="Configurações · Aparência" data-desc="Opções de HUD, chat, placa de nome, colisões de gancho, mensagens de informação e laser." aria-label="Ampliar: Configurações, Aparência">
             <img src="assets/img/shots/thumb-04.jpg" alt="Tela de configurações Aparência com opções de HUD, chat, placa de nome, colisões de gancho, mensagens e laser" width="800" height="450" loading="lazy">
-            <span class="shot__overlay"><span class="shot__tag">Configurações</span><span class="shot__name">Aparência</span></span>
+            <span class="shot__overlay"><span class="shot__name">Aparência</span></span>
           </button>
           <button class="shot" type="button" data-shot="05" data-category="settings" data-title="Configurações · Gráficos" data-desc="Resolução, taxa de atualização, renderizador e filtros de imagem." aria-label="Ampliar: Configurações, Gráficos">
             <img src="assets/img/shots/thumb-05.jpg" alt="Tela de configurações Gráficos com lista de resoluções e renderizador" width="800" height="450" loading="lazy">
-            <span class="shot__overlay"><span class="shot__tag">Configurações</span><span class="shot__name">Gráficos</span></span>
+            <span class="shot__overlay"><span class="shot__name">Gráficos</span></span>
           </button>
           <button class="shot" type="button" data-shot="06" data-category="settings" data-title="Configurações · Tee" data-desc="Escolha de skin, cores personalizadas e banco de skins do cliente." aria-label="Ampliar: Configurações, Tee">
             <img src="assets/img/shots/thumb-06.jpg" alt="Tela de configurações Tee com seleção de skins e cores personalizadas" width="800" height="450" loading="lazy">
-            <span class="shot__overlay"><span class="shot__tag">Configurações</span><span class="shot__name">Tee</span></span>
+            <span class="shot__overlay"><span class="shot__name">Tee</span></span>
           </button>
           <button class="shot" type="button" data-shot="07" data-category="settings" data-title="Configurações · Recursos do jogo" data-desc="Gerenciador de assets: entidades, jogo, emoticons, partículas, HUD, extras e loja." aria-label="Ampliar: Configurações, Recursos do jogo">
             <img src="assets/img/shots/thumb-07.jpg" alt="Tela de configurações Recursos do jogo com pré-visualização de recursos do cliente" width="800" height="450" loading="lazy">
-            <span class="shot__overlay"><span class="shot__tag">Configurações</span><span class="shot__name">Recursos do jogo</span></span>
+            <span class="shot__overlay"><span class="shot__name">Recursos do jogo</span></span>
           </button>
           <button class="shot" type="button" data-shot="08" data-category="saguas" data-title="Saguas · Entrada" data-desc="Previsão de entrada com os modos Off, Fast, Best, Saiko, Delta, F, Cloud, Meow, Snow e Next." aria-label="Ampliar: Saguas, Entrada">
             <img src="assets/img/shots/thumb-08.jpg" alt="Aba Entrada do Saguas com modos de previsão de entrada" width="800" height="450" loading="lazy">
-            <span class="shot__overlay"><span class="shot__tag">Saguas</span><span class="shot__name">Entrada</span></span>
+            <span class="shot__overlay"><span class="shot__name">Entrada</span></span>
           </button>
           <button class="shot" type="button" data-shot="09" data-category="saguas" data-title="Saguas · Selo" data-desc="Selo exibido para jogadores que usam o client, visível no placar." aria-label="Ampliar: Saguas, Selo">
             <img src="assets/img/shots/thumb-09.jpg" alt="Aba Selo do Saguas com a opção Selo do cliente sempre ativo" width="800" height="450" loading="lazy">
-            <span class="shot__overlay"><span class="shot__tag">Saguas</span><span class="shot__name">Selo</span></span>
+            <span class="shot__overlay"><span class="shot__name">Selo</span></span>
           </button>
           <button class="shot" type="button" data-shot="10" data-category="saguas" data-title="Saguas · Twitch" data-desc="Conexão com canal da Twitch, notificações e volume." aria-label="Ampliar: Saguas, Twitch">
             <img src="assets/img/shots/thumb-10.jpg" alt="Aba Twitch do Saguas com conexão ao canal e opções de notificação" width="800" height="450" loading="lazy">
-            <span class="shot__overlay"><span class="shot__tag">Saguas</span><span class="shot__name">Twitch</span></span>
+            <span class="shot__overlay"><span class="shot__name">Twitch</span></span>
           </button>
           <button class="shot" type="button" data-shot="11" data-category="saguas" data-title="Saguas · KoG" data-desc="Consulta de estatísticas do jogador em kog.tw." aria-label="Ampliar: Saguas, KoG">
             <img src="assets/img/shots/thumb-11.jpg" alt="Aba KoG do Saguas com campo de jogador e botão Pesquisar" width="800" height="450" loading="lazy">
-            <span class="shot__overlay"><span class="shot__tag">Saguas</span><span class="shot__name">KoG</span></span>
+            <span class="shot__overlay"><span class="shot__name">KoG</span></span>
           </button>
           <button class="shot" type="button" data-shot="12" data-category="saguas" data-title="Saguas · Tela" data-desc="Proporção de tela personalizada com escala horizontal e proporções 4:3, 16:10, 16:9 e 21:9." aria-label="Ampliar: Saguas, Tela">
             <img src="assets/img/shots/thumb-12.jpg" alt="Aba Tela do Saguas com proporção de tela e escala horizontal" width="800" height="450" loading="lazy">
-            <span class="shot__overlay"><span class="shot__tag">Saguas</span><span class="shot__name">Tela</span></span>
+            <span class="shot__overlay"><span class="shot__name">Tela</span></span>
           </button>
         </div>
 
-        <div class="videos reveal" id="videos" aria-labelledby="videos-title">
+        <div class="videos" id="videos" aria-labelledby="videos-title" hidden>
           <div class="videos__head">
             <div>
-              <span class="card-kicker">Vídeos</span>
               <h3 id="videos-title">Espaço para clipes de jogabilidade</h3>
               <p>Área pronta para receber vídeos oficiais do SAGUAS Client diretamente na página. A galeria acima reúne capturas reais da nova versão do SAGUAS Client.</p>
             </div>
@@ -485,10 +433,9 @@
     <!-- DOWNLOAD -->
     <section class="section download" id="download" aria-labelledby="download-title">
       <div class="container">
-        <div class="download-panel reveal">
+        <div class="download-panel">
           <div class="download-panel__inner">
             <div class="download__copy">
-              <p class="eyebrow"><span class="eyebrow__dot"></span>Download</p>
               <h2 id="download-title">Pronto para entrar <span class="grad">no jogo?</span></h2>
               <p>Baixe o pacote portátil do SAGUAS Client 1.0.0, extraia e execute DDNet.exe. Sem instalador — suas configurações e dados ficam guardados na sua pasta de usuário.</p>
               <div class="download__actions">
@@ -498,15 +445,14 @@
                 </a>
                 <button class="btn btn--ghost btn--lg" id="open-changelog" type="button">
                   Ver histórico
-                  <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
                 </button>
               </div>
               <p class="download__meta">v1.0.0 · Windows x64 · <span data-download-size>58,6 MB</span> · Pacote ZIP portátil</p>
 
               <ol class="steps" aria-label="Como instalar">
-                <li><span>01</span><div><strong>Extraia</strong><p>Descompacte o ZIP em uma pasta.</p></div></li>
-                <li><span>02</span><div><strong>Execute</strong><p>Abra DDNet.exe para iniciar o jogo.</p></div></li>
-                <li><span>03</span><div><strong>Configure</strong><p>Entre no jogo e abra Configurações → SAGUAS.</p></div></li>
+                <li><span>1</span><div><strong>Extraia</strong><p>Descompacte o ZIP em uma pasta.</p></div></li>
+                <li><span>2</span><div><strong>Execute</strong><p>Abra DDNet.exe para iniciar o jogo.</p></div></li>
+                <li><span>3</span><div><strong>Configure</strong><p>Entre no jogo e abra Configurações → SAGUAS.</p></div></li>
               </ol>
             </div>
 
@@ -544,13 +490,12 @@
     <!-- FAQ -->
     <section class="section faq" id="faq" aria-labelledby="faq-title">
       <div class="container faq-layout">
-        <div class="faq-intro reveal">
-          <p class="eyebrow"><span class="eyebrow__dot"></span>Dúvidas</p>
+        <div class="faq-intro">
           <h2 id="faq-title">Perguntas <span class="grad">frequentes.</span></h2>
           <p>O básico sobre instalação, atualização, gratuidade e escopo do SAGUAS Client 1.0.0. Se o seu canal de suporte ainda não aparecer, veja a seção <a href="#community">Comunidade</a>.</p>
         </div>
 
-        <div class="faq-list reveal">
+        <div class="faq-list">
           <details class="faq-item" open>
             <summary>
               <span>Como instalar o cliente?</span>
@@ -618,41 +563,42 @@
     <!-- COMMUNITY -->
     <section class="section community" id="community" aria-labelledby="community-title">
       <div class="container">
-        <header class="section-head section-head--center reveal">
-          <p class="eyebrow"><span class="eyebrow__dot"></span>Comunidade</p>
+        <header class="section-head">
           <h2 id="community-title">Fora do jogo, <span class="grad">na comunidade.</span></h2>
           <p>O SAGUAS Client nasce da comunidade DDNet. Estes são os canais oficiais do DDNet; os canais próprios do SAGUAS aparecem aqui assim que forem publicados.</p>
         </header>
 
         <div class="community-grid">
-          <a class="community-card reveal" href="https://ddnet.org" target="_blank" rel="noopener noreferrer">
+          <a class="community-card" href="https://ddnet.org" target="_blank" rel="noopener noreferrer">
             <span class="community-card__icon"><svg class="icon" aria-hidden="true"><use href="#i-globe"></use></svg></span>
-            <span class="community-card__kicker">Comunidade DDNet</span>
-            <h3>ddnet.org</h3>
-            <p>Site oficial, downloads, notícias e documentação do DDNet.</p>
+            <div>
+              <h3>ddnet.org</h3>
+              <p>Site oficial, downloads, notícias e documentação do DDNet.</p>
+            </div>
             <span class="community-card__link">Visitar site <svg class="icon" aria-hidden="true"><use href="#i-external"></use></svg></span>
           </a>
 
-          <a class="community-card reveal" href="https://discord.gg/xsEd9xu" target="_blank" rel="noopener noreferrer">
+          <a class="community-card" href="https://discord.gg/xsEd9xu" target="_blank" rel="noopener noreferrer">
             <span class="community-card__icon"><svg class="icon" aria-hidden="true"><use href="#i-chat"></use></svg></span>
-            <span class="community-card__kicker">Discord</span>
-            <h3>DDNet Discord</h3>
-            <p>Discussões de desenvolvimento e comunidade no servidor oficial do DDNet.</p>
+            <div>
+              <h3>DDNet Discord</h3>
+              <p>Discussões de desenvolvimento e comunidade no servidor oficial do DDNet.</p>
+            </div>
             <span class="community-card__link">Entrar no Discord <svg class="icon" aria-hidden="true"><use href="#i-external"></use></svg></span>
           </a>
 
-          <a class="community-card reveal" href="https://github.com/ddnet/ddnet" target="_blank" rel="noopener noreferrer">
+          <a class="community-card" href="https://github.com/ddnet/ddnet" target="_blank" rel="noopener noreferrer">
             <span class="community-card__icon"><svg class="icon" aria-hidden="true"><use href="#i-code"></use></svg></span>
-            <span class="community-card__kicker">Código</span>
-            <h3>DDNet GitHub</h3>
-            <p>Repositório oficial da base DDNet no GitHub.</p>
+            <div>
+              <h3>DDNet GitHub</h3>
+              <p>Repositório oficial da base DDNet no GitHub.</p>
+            </div>
             <span class="community-card__link">Ver repositório <svg class="icon" aria-hidden="true"><use href="#i-external"></use></svg></span>
           </a>
         </div>
 
-        <div class="saguas-channels reveal">
+        <div class="saguas-channels">
           <div class="saguas-channels__copy">
-            <span class="card-kicker">Canais SAGUAS</span>
             <h3>Discord, suporte e redes sociais</h3>
             <p id="channels-status">Os canais oficiais do SAGUAS ainda não foram publicados. Quando o Discord, o suporte e as redes sociais forem definidos, eles aparecerão aqui.</p>
           </div>
@@ -748,7 +694,6 @@
     <div class="modal__shell">
       <header class="modal__head">
         <div>
-          <p class="eyebrow"><span class="eyebrow__dot"></span>Histórico</p>
           <h2 id="changelog-title">SAGUAS Client 1.0.0</h2>
           <p class="modal__sub">Base DDNet 20.2.1 · Etapas 0 a 7 concluídas</p>
         </div>

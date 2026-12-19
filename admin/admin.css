@@ -52,7 +52,7 @@ body {
 .admin-panel {
   border: 1px solid var(--border);
   border-radius: var(--radius);
-  background: linear-gradient(180deg, rgba(16, 27, 46, 0.72), rgba(8, 14, 26, 0.78));
+  background: var(--surface);
 }
 
 .admin-gate {
@@ -209,7 +209,7 @@ body {
   padding: 22px;
   border: 1px solid var(--border);
   border-radius: var(--radius);
-  background: linear-gradient(180deg, rgba(16, 27, 46, 0.72), rgba(8, 14, 26, 0.78));
+  background: var(--surface);
 }
 
 .admin-item--published,

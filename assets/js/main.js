@@ -109,6 +109,8 @@
       videoGrid.appendChild(card);
     });
     videoGrid.hidden = false;
+    const videosBlock = $('#videos');
+    if (videosBlock) videosBlock.hidden = false;
     if (videoEmpty) videoEmpty.hidden = true;
     if (videosStatus) {
       videosStatus.classList.remove('status-pill--muted');
@@ -187,22 +189,6 @@
     });
   }
 
-  /* ---------- Scroll reveal ---------- */
-  const revealEls = $$('.reveal');
-  if (!('IntersectionObserver' in window) || !motionOK()) {
-    revealEls.forEach((el) => el.classList.add('is-visible'));
-  } else {
-    const revealObserver = new IntersectionObserver((entries) => {
-      entries.forEach((entry) => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('is-visible');
-          revealObserver.unobserve(entry.target);
-        }
-      });
-    }, { threshold: 0.12, rootMargin: '0px 0px -7% 0px' });
-    revealEls.forEach((el) => revealObserver.observe(el));
-  }
-
   /* ---------- Feature filters ---------- */
   const featureButtons = $$('[data-feature-filter]');
   const featureCards = $$('#features-grid .feature-card');
@@ -218,10 +204,7 @@
     featureCards.forEach((card) => {
       const show = filter === 'all' || card.dataset.category === filter;
       card.classList.toggle('is-hidden', !show);
-      if (show) {
-        count += 1;
-        card.classList.add('is-visible');
-      }
+      if (show) count += 1;
     });
     if (featureCount) {
       featureCount.textContent = `${count} ${count === 1 ? 'recurso exibido' : 'recursos exibidos'}.`;
@@ -417,21 +400,5 @@
         if (copyStatus) copyStatus.textContent = 'Não foi possível copiar. Selecione o hash manualmente.';
       }
     });
-  }
-
-  /* ---------- Hero spotlight ---------- */
-  const hero = $('#home');
-  if (hero && motionOK() && window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
-    let spotTicking = false;
-    hero.addEventListener('pointermove', (event) => {
-      if (spotTicking) return;
-      spotTicking = true;
-      requestAnimationFrame(() => {
-        spotTicking = false;
-        const rect = hero.getBoundingClientRect();
-        const x = Math.min(1, Math.max(0, (event.clientX - rect.left) / rect.width));
-        hero.style.setProperty('--mx', x.toFixed(3));
-      });
-    }, { passive: true });
   }
 })();

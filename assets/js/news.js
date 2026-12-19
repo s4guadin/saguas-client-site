@@ -14,9 +14,9 @@
   if (!grid || !loading || !empty || !emptyTitle || !emptyText) return;
 
   const CATEGORIES = {
-    feature: { pt: 'Nova funcionalidade', en: 'New feature', icon: '#i-bolt' },
-    improvement: { pt: 'Melhoria', en: 'Improvement', icon: '#i-graph' },
-    fix: { pt: 'Correção', en: 'Fix', icon: '#i-tool' }
+    feature: { pt: 'Nova funcionalidade', en: 'New feature' },
+    improvement: { pt: 'Melhoria', en: 'Improvement' },
+    fix: { pt: 'Correção', en: 'Fix' }
   };
 
   const TEXT = {
@@ -97,19 +97,6 @@
     }
   };
 
-  const makeIcon = (id) => {
-    const wrap = document.createElement('span');
-    wrap.className = 'news-card__icon';
-    wrap.setAttribute('aria-hidden', 'true');
-    const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
-    svg.setAttribute('class', 'icon');
-    const use = document.createElementNS('http://www.w3.org/2000/svg', 'use');
-    use.setAttribute('href', id);
-    svg.appendChild(use);
-    wrap.appendChild(svg);
-    return wrap;
-  };
-
   const makeCard = (item) => {
     const category = CATEGORIES[item.category] ? item.category : 'feature';
     const meta = CATEGORIES[category];
@@ -138,7 +125,6 @@
 
     const top = document.createElement('div');
     top.className = 'news-card__top';
-    top.appendChild(makeIcon(meta.icon));
 
     const tag = document.createElement('span');
     tag.className = `news-card__tag news-card__tag--${category}`;
