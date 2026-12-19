@@ -4,6 +4,18 @@
 
   const STRINGS = [
   [
+    "Entrar no servidor",
+    "Join the server"
+  ],
+  [
+    "Abrir o Discord",
+    "Open Discord"
+  ],
+  [
+    "Conte o que aconteceu no Discord do SAGUAS Client. Se puder, mande uma captura de tela e diga em qual mapa ou servidor você estava. Para problemas da base DDNet, use os canais oficiais do DDNet.",
+    "Tell us what happened on the SAGUAS Client Discord. If you can, send a screenshot and say which map or server you were on. For issues with the DDNet base, use the official DDNet channels."
+  ],
+  [
     "O que o cliente envia pela internet?",
     "What does the client send over the internet?"
   ],
@@ -540,8 +552,8 @@
     "asked questions."
   ],
   [
-    "O básico sobre instalação, atualização, gratuidade e escopo do SAGUAS Client 1.1.0. Se o seu canal de suporte ainda não aparecer, veja a seção",
-    "The basics about installing, updating, pricing and scope of SAGUAS Client 1.1.0. If your support channel isn't listed yet, check the"
+    "O básico sobre instalação, atualização, gratuidade e escopo do SAGUAS Client 1.1.0. Não achou a resposta? Fale com a gente pelo Discord, na seção",
+    "The basics about installing, updating, pricing and scope of SAGUAS Client 1.1.0. Can't find your answer? Talk to us on Discord, in the"
   ],
   [
     ".",
@@ -620,8 +632,8 @@
     "in the community."
   ],
   [
-    "O SAGUAS Client nasce da comunidade DDNet. Estes são os canais oficiais do DDNet; os canais próprios do SAGUAS aparecem aqui assim que forem publicados.",
-    "SAGUAS Client is born from the DDNet community. These are the official DDNet channels; SAGUAS's own channels will appear here once they are published."
+    "Entre no servidor do SAGUAS Client ou acompanhe os canais oficiais do DDNet.",
+    "Join the SAGUAS Client server or follow the official DDNet channels."
   ],
   [
     "Comunidade DDNet",
@@ -660,12 +672,12 @@
     "SAGUAS channels"
   ],
   [
-    "Discord, suporte e redes sociais",
-    "Discord, support and social media"
+    "Discord do SAGUAS Client",
+    "SAGUAS Client Discord"
   ],
   [
-    "Os canais oficiais do SAGUAS ainda não foram publicados. Quando o Discord, o suporte e as redes sociais forem definidos, eles aparecerão aqui.",
-    "Official SAGUAS channels have not been published yet. When Discord, support and social media are defined, they will appear here."
+    "Tire dúvidas, relate problemas, mande ideias e encontre gente para jogar.",
+    "Ask questions, report problems, share ideas and find people to play with."
   ],
   [
     "Um cliente DDNet 20.2.1 feito no Brasil, com chat de voz, modo foco e estatísticas de mapa — sem alterar o jogo.",

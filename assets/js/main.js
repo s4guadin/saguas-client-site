@@ -38,9 +38,10 @@
     ([, url]) => typeof url === 'string' && url.trim() !== ''
   );
   const channelsList = $('#channels-list');
-  if (activeChannels.length && channelsList) {
-    channelsList.innerHTML = '';
-    activeChannels.forEach(([key, url]) => {
+  const otherChannels = activeChannels.filter(([key]) => key !== 'discord');
+  if (otherChannels.length && channelsList) {
+    channelsList.hidden = false;
+    otherChannels.forEach(([key, url]) => {
       const meta = CHANNEL_META[key] || { label: key, icon: '#i-external' };
       const link = document.createElement('a');
       link.className = 'channel-link';
@@ -57,10 +58,6 @@
       link.appendChild(document.createTextNode(meta.label));
       channelsList.appendChild(link);
     });
-    const status = $('#channels-status');
-    if (status) {
-      status.textContent = 'Canais oficiais do SAGUAS Client. Os links abrem em uma nova aba.';
-    }
   }
   $$('[data-site-link]').forEach((el) => {
     const key = el.dataset.siteLink;

@@ -14,7 +14,7 @@ window.SAGUAS_CONFIG = {
   },
   // Official SAGUAS channels. Fill when published, e.g. "https://discord.gg/xxxx".
   links: {
-    discord: "",
+    discord: "https://discord.gg/2TJWkMRv29",
     support: "",
     youtube: "",
     x: "",

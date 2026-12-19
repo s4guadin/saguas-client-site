@@ -1677,8 +1677,7 @@ main {
   justify-content: space-between;
   gap: 24px;
   flex-wrap: wrap;
-  padding-top: 28px;
-  border-top: 1px solid var(--border);
+  margin-bottom: 32px;
 }
 
 .saguas-channels__copy {
@@ -1687,6 +1686,10 @@ main {
 
 .saguas-channels__copy p {
   color: var(--text-2);
+}
+
+.channels[hidden] {
+  display: none !important;
 }
 
 .channels {
