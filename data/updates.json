@@ -1,12 +1,177 @@
 {
   "schema": 2,
-  "updatedAt": "2026-12-19T22:00:00.000Z",
+  "updatedAt": "2026-12-22T00:00:00.000Z",
   "scan": {
-    "lastSha": "a5ad0750aa8bdfcabeaad93daf55431d8e89b1ba",
-    "at": "2026-12-19T22:00:00.000Z",
+    "lastSha": "54f2eed872c6d88e54065952fe3198e1f68e06e2",
+    "at": "2026-12-22T00:00:00.000Z",
     "branch": "main"
   },
   "items": [
+    {
+      "id": "chat-translation-b9b08ae",
+      "status": "approved",
+      "category": "feature",
+      "date": "2026-12-21",
+      "title": "Tradução do chat",
+      "title_en": "Chat translation",
+      "summary": "Jogue com gente de qualquer país: a tradução aparece numa linha menor, embaixo da mensagem original. Você também pode escrever em português e enviar em outro idioma. São 32 idiomas. Vem ligada e usa o Google Tradutor, que recebe as mensagens do chat, inclusive as de equipe e os sussurros. Dá para desligar nas configurações do SAGUAS.",
+      "summary_en": "Play with people from any country: the translation appears on a smaller line below the original message. You can also write in your language and send in another. 32 languages. It is on by default and uses Google Translate, which receives the chat messages, including team messages and whispers. You can turn it off in the SAGUAS settings.",
+      "image": "",
+      "link": "",
+      "commit": "b9b08aeeb09d79cbd6c7a354869dd8cab80d26c1",
+      "commitUrl": "https://github.com/s4guadin/saguas-client/commit/b9b08aeeb09d79cbd6c7a354869dd8cab80d26c1",
+      "source": "manual",
+      "verified": true,
+      "needsReview": false,
+      "checks": [
+        {
+          "key": "code",
+          "label": "Texto conferido com o código do cliente",
+          "ok": true,
+          "level": "required"
+        },
+        {
+          "key": "package",
+          "label": "Disponível no pacote 1.1.1",
+          "ok": true,
+          "level": "required"
+        }
+      ],
+      "createdAt": "2026-12-22T00:00:00.000Z",
+      "publishedAt": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": "kog-achievements-1196b63",
+      "status": "approved",
+      "category": "feature",
+      "date": "2026-12-19",
+      "title": "Conquistas do KoG com cargos no Discord",
+      "title_en": "KoG achievements with Discord roles",
+      "summary": "Entre com o Discord, vincule seu nick do KoG e cumpra objetivos para ganhar cargos no servidor do SAGUAS. O login é opcional e acontece no navegador. Confira o nick antes de vincular: não dá para trocar depois.",
+      "summary_en": "Log in with Discord, link your KoG name and complete goals to earn roles on the SAGUAS server. Logging in is optional and happens in your browser. Check the name before linking it: it cannot be changed later.",
+      "image": "",
+      "link": "",
+      "commit": "1196b634597aa7283319732f82bb43aaa7c86f81",
+      "commitUrl": "https://github.com/s4guadin/saguas-client/commit/1196b634597aa7283319732f82bb43aaa7c86f81",
+      "source": "manual",
+      "verified": true,
+      "needsReview": false,
+      "checks": [
+        {
+          "key": "code",
+          "label": "Texto conferido com o código do cliente",
+          "ok": true,
+          "level": "required"
+        },
+        {
+          "key": "package",
+          "label": "Disponível no pacote 1.1.1",
+          "ok": true,
+          "level": "required"
+        }
+      ],
+      "createdAt": "2026-12-22T00:00:00.000Z",
+      "publishedAt": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": "spectator-names-1196b63",
+      "status": "approved",
+      "category": "feature",
+      "date": "2026-12-19",
+      "title": "Veja quem está te observando",
+      "title_en": "See who is watching you",
+      "summary": "Os nomes aparecem embaixo da contagem de espectadores. Quando o servidor não permite ter certeza, o nome vem com um ? ao lado. Dá para desligar nas configurações.",
+      "summary_en": "Names appear below the spectator count. When the server does not make it certain, the name comes with a ? next to it. You can turn it off in the settings.",
+      "image": "",
+      "link": "",
+      "commit": "1196b634597aa7283319732f82bb43aaa7c86f81",
+      "commitUrl": "https://github.com/s4guadin/saguas-client/commit/1196b634597aa7283319732f82bb43aaa7c86f81",
+      "source": "manual",
+      "verified": true,
+      "needsReview": false,
+      "checks": [
+        {
+          "key": "code",
+          "label": "Texto conferido com o código do cliente",
+          "ok": true,
+          "level": "required"
+        },
+        {
+          "key": "package",
+          "label": "Disponível no pacote 1.1.1",
+          "ok": true,
+          "level": "required"
+        }
+      ],
+      "createdAt": "2026-12-22T00:00:00.000Z",
+      "publishedAt": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": "voice-fix-54f2eed",
+      "status": "approved",
+      "category": "fix",
+      "date": "2026-12-21",
+      "title": "Chat de voz: agora todo mundo se ouve",
+      "title_en": "Voice chat: now everyone hears each other",
+      "summary": "Corrigimos o caso em que duas pessoas entravam na mesma sala e não se ouviam. As configurações ganharam um medidor de microfone, que avisa quando sua voz está baixa demais ou quando falta escolher a tecla para falar. O aviso na tela agora mostra o tee de cada pessoa.",
+      "summary_en": "We fixed a case where two people joined the same room and could not hear each other. The settings now have a microphone meter that tells you when your voice is too quiet or when you still need to choose a push-to-talk key. The on-screen list now shows each person’s tee.",
+      "image": "",
+      "link": "",
+      "commit": "54f2eed872c6d88e54065952fe3198e1f68e06e2",
+      "commitUrl": "https://github.com/s4guadin/saguas-client/commit/54f2eed872c6d88e54065952fe3198e1f68e06e2",
+      "source": "manual",
+      "verified": true,
+      "needsReview": false,
+      "checks": [
+        {
+          "key": "code",
+          "label": "Texto conferido com o código do cliente",
+          "ok": true,
+          "level": "required"
+        },
+        {
+          "key": "package",
+          "label": "Disponível no pacote 1.1.1",
+          "ok": true,
+          "level": "required"
+        }
+      ],
+      "createdAt": "2026-12-22T00:00:00.000Z",
+      "publishedAt": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": "media-island-895eb4d",
+      "status": "approved",
+      "category": "improvement",
+      "date": "2026-12-19",
+      "title": "Player de música mais discreto",
+      "title_en": "A more discreet music player",
+      "summary": "Com o chat fechado, fica só o símbolo do SAGUAS, com pequenas ondas de som enquanto a música toca. Ao abrir o chat, ele cresce até virar o player completo.",
+      "summary_en": "With the chat closed, only the SAGUAS symbol stays, with small sound waves while music plays. When you open the chat, it grows into the full player.",
+      "image": "",
+      "link": "",
+      "commit": "895eb4d84f1608d0c9b26f2ad16c74c0c160a3c4",
+      "commitUrl": "https://github.com/s4guadin/saguas-client/commit/895eb4d84f1608d0c9b26f2ad16c74c0c160a3c4",
+      "source": "manual",
+      "verified": true,
+      "needsReview": false,
+      "checks": [
+        {
+          "key": "code",
+          "label": "Texto conferido com o código do cliente",
+          "ok": true,
+          "level": "required"
+        },
+        {
+          "key": "package",
+          "label": "Disponível no pacote 1.1.1",
+          "ok": true,
+          "level": "required"
+        }
+      ],
+      "createdAt": "2026-12-22T00:00:00.000Z",
+      "publishedAt": "2026-12-22T00:00:00.000Z"
+    },
     {
       "id": "voice-chat-6807984",
       "status": "approved",

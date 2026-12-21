@@ -4,6 +4,74 @@
 
   const STRINGS = [
   [
+    "A tradução do chat vem ligada. Para traduzir, o cliente envia ao Google Tradutor as mensagens que você recebe, inclusive as de equipe e os sussurros. Se o Google bloquear sua conexão, elas passam pelo servidor SAGUAS. Você pode desligar em Configurações, Saguas, Tradução.",
+    "Chat translation is on by default. To translate, the client sends the messages you receive to Google Translate, including team messages and whispers. If Google blocks your connection, they go through the SAGUAS server. You can turn it off in Settings, Saguas, Translation."
+  ],
+  [
+    "O login com Discord é opcional. Ao vincular seu nick do KoG, ele e seus pontos vão para o servidor de conquistas do SAGUAS.",
+    "Logging in with Discord is optional. When you link your KoG name, it and your points go to the SAGUAS achievements server."
+  ],
+  [
+    "Base DDNet 20.2.1 · 21 de dezembro de 2026",
+    "Based on DDNet 20.2.1 · December 21, 2026"
+  ],
+  [
+    "Corrigido",
+    "Fixed"
+  ],
+  [
+    "Versão 1.1.0 · 19 de dezembro de 2026",
+    "Version 1.1.0 · December 19, 2026"
+  ],
+  [
+    "58,7 MB",
+    "58.7 MB"
+  ],
+  [
+    "Tradução do chat",
+    "Chat translation"
+  ],
+  [
+    "A tradução aparece embaixo da mensagem original. Suas mensagens também podem sair em outro idioma. São 32 idiomas.",
+    "The translation appears below the original message. Your messages can also go out in another language. 32 languages."
+  ],
+  [
+    "Conquistas do KoG",
+    "KoG achievements"
+  ],
+  [
+    "Entre com o Discord, vincule seu nick do KoG e receba cargos no servidor ao cumprir objetivos.",
+    "Log in with Discord, link your KoG name and receive server roles as you complete goals."
+  ],
+  [
+    "Quem está te observando",
+    "Who is watching you"
+  ],
+  [
+    "Os nomes aparecem embaixo da contagem de espectadores. Um ? marca quem talvez esteja observando.",
+    "Names appear below the spectator count. A ? marks players who may be watching."
+  ],
+  [
+    "Player de música",
+    "Music player"
+  ],
+  [
+    "Com o chat fechado, fica só o símbolo do SAGUAS com ondas de som. Ao abrir o chat, ele cresce até virar o player.",
+    "With the chat closed, only the SAGUAS symbol stays, with sound waves. Open the chat and it grows into the player."
+  ],
+  [
+    "Aviso na tela com o tee de cada pessoa e medidor de microfone nas configurações.",
+    "On-screen list with each person’s tee and a microphone meter in the settings."
+  ],
+  [
+    "Jogadores na mesma sala que não se ouviam",
+    "Players in the same room who could not hear each other"
+  ],
+  [
+    "Ao trocar de sala, duas pessoas podiam ficar em servidores de voz diferentes.",
+    "After changing rooms, two people could end up on different voice servers."
+  ],
+  [
     "Entrar no servidor",
     "Join the server"
   ],
@@ -34,10 +102,6 @@
   [
     "Melhorado",
     "Improved"
-  ],
-  [
-    "58,6 MB",
-    "58.6 MB"
   ],
   [
     "Chat de voz",
@@ -168,8 +232,8 @@
     "further."
   ],
   [
-    "Chat de voz, modo foco, estatísticas de mapa e ajustes de entrada em um cliente DDNet 20.2.1 — sem alterar o jogo, as regras ou o servidor.",
-    "Voice chat, focus mode, map statistics and input tuning in a DDNet 20.2.1 client — without changing the game, the rules or the server."
+    "Chat traduzido, chat de voz, modo foco e estatísticas de mapa em um cliente DDNet 20.2.1 — sem alterar o jogo, as regras ou o servidor.",
+    "Translated chat, voice chat, focus mode and map statistics in a DDNet 20.2.1 client — without changing the game, the rules or the server."
   ],
   [
     "Versão",
@@ -220,8 +284,8 @@
     "Nothing that changes the game."
   ],
   [
-    "Recursos reais da versão 1.1.0, organizados por área. Tudo opcional, pensado para melhorar a experiência sem mudar as regras do DDNet.",
-    "Real features from version 1.1.0, organized by area. All optional, built to improve the experience without changing DDNet's rules."
+    "Recursos reais da versão 1.1.1, organizados por área. Tudo opcional, pensado para melhorar a experiência sem mudar as regras do DDNet.",
+    "Real features from version 1.1.1, organized by area. All optional, built to improve the experience without changing DDNet's rules."
   ],
   [
     "Todos",
@@ -476,16 +540,12 @@
     "into the game?"
   ],
   [
-    "Baixe o pacote portátil do SAGUAS Client 1.1.0, extraia e execute DDNet.exe. Sem instalador — suas configurações e dados ficam guardados na sua pasta de usuário.",
-    "Download the portable SAGUAS Client 1.1.0 package, extract it and run DDNet.exe. No installer — your settings and data stay in your user folder."
+    "Baixe o pacote portátil do SAGUAS Client 1.1.1, extraia e execute DDNet.exe. Sem instalador — suas configurações e dados ficam guardados na sua pasta de usuário.",
+    "Download the portable SAGUAS Client 1.1.1 package, extract it and run DDNet.exe. No installer — your settings and data stay in your user folder."
   ],
   [
     "Ver histórico",
     "View changelog"
-  ],
-  [
-    "59,3 MB",
-    "59.3 MB"
   ],
   [
     "· Pacote ZIP portátil",
@@ -552,8 +612,8 @@
     "asked questions."
   ],
   [
-    "O básico sobre instalação, atualização, gratuidade e escopo do SAGUAS Client 1.1.0. Não achou a resposta? Fale com a gente pelo Discord, na seção",
-    "The basics about installing, updating, pricing and scope of SAGUAS Client 1.1.0. Can't find your answer? Talk to us on Discord, in the"
+    "O básico sobre instalação, atualização, gratuidade e escopo do SAGUAS Client 1.1.1. Não achou a resposta? Fale com a gente pelo Discord, na seção",
+    "The basics about installing, updating, pricing and scope of SAGUAS Client 1.1.1. Can't find your answer? Talk to us on Discord, in the"
   ],
   [
     ".",
@@ -580,8 +640,8 @@
     "How do I update?"
   ],
   [
-    "Baixe o pacote mais recente e substitua os arquivos do jogo pelos novos. Suas configurações e estatísticas ficam na pasta de usuário do DDNet, fora da pasta do jogo, e não são apagadas. O SAGUAS Client 1.1.0 não tem atualização automática.",
-    "Download the latest package and replace the game files with the new ones. Your settings and statistics stay in the DDNet user folder, outside the game folder, and are not deleted. SAGUAS Client 1.1.0 has no automatic updates."
+    "Baixe o pacote mais recente e substitua os arquivos do jogo pelos novos. Suas configurações e estatísticas ficam na pasta de usuário do DDNet, fora da pasta do jogo, e não são apagadas. O SAGUAS Client 1.1.1 não tem atualização automática.",
+    "Download the latest package and replace the game files with the new ones. Your settings and statistics stay in the DDNet user folder, outside the game folder, and are not deleted. SAGUAS Client 1.1.1 has no automatic updates."
   ],
   [
     "O cliente é gratuito?",
@@ -596,8 +656,8 @@
     "Which features are available?"
   ],
   [
-    "Chat de voz, modo foco, estatísticas de mapa, alertas e resposta automática AFK, previsão de entrada com nove modos, player de música, loja Teedata, perfil KoG, avisos do chat da Twitch, proporção de tela personalizada, selo do cliente e contagem de jogadores SAGUAS por servidor.",
-    "Voice chat, focus mode, map statistics, alerts and AFK auto-reply, input prediction with nine modes, music player, Teedata shop, KoG profile, Twitch chat notifications, custom screen ratio, client badge and SAGUAS player count per server."
+    "Tradução do chat, chat de voz, modo foco, estatísticas de mapa, conquistas do KoG com cargos no Discord, nomes de quem está te observando, alertas e resposta automática AFK, previsão de entrada com nove modos, player de música, loja Teedata, perfil KoG, avisos do chat da Twitch, proporção de tela personalizada, selo do cliente e contagem de jogadores SAGUAS por servidor.",
+    "Chat translation, voice chat, focus mode, map statistics, KoG achievements with Discord roles, names of who is watching you, alerts and AFK auto-reply, input prediction with nine modes, music player, Teedata shop, KoG profile, Twitch chat notifications, custom screen ratio, client badge and SAGUAS player count per server."
   ],
   [
     "O cliente muda o jogo ou o servidor?",
