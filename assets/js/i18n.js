@@ -4,6 +4,38 @@
 
   const STRINGS = [
   [
+    "Compartilhar a sua música vem desligado e precisa ser ligado de novo a cada vez que você abre o cliente. Só o som do seu app de música é gravado, nunca o microfone nem o resto do computador, e só enquanto alguém está ouvindo. O áudio passa por um servidor público, sem criptografia.",
+    "Sharing your music is off by default and has to be turned on again every time you open the client. Only the sound of your music app is recorded, never the microphone or the rest of the computer, and only while somebody is listening. The audio goes through a public server, without encryption."
+  ],
+  [
+    "Base DDNet 20.2.1 · 28 de dezembro de 2026",
+    "Based on DDNet 20.2.1 · December 28, 2026"
+  ],
+  [
+    "Versão 1.1.1 · 21 de dezembro de 2026",
+    "Version 1.1.1 · December 21, 2026"
+  ],
+  [
+    "59,1 MB",
+    "59.1 MB"
+  ],
+  [
+    "Música compartilhada",
+    "Shared music"
+  ],
+  [
+    "Embaixo do player aparece quem está usando o cliente. Compartilhe o som do seu app de música ou ouça a música de uma pessoa.",
+    "The people using the client appear below the player. Share the sound of your music app or listen to one person’s music."
+  ],
+  [
+    "Cortes na fala do chat de voz",
+    "Voice chat cutting out"
+  ],
+  [
+    "A voz agora prefere o HiveMQ. O servidor anterior descartava tudo acima de dez mensagens por segundo.",
+    "Voice now prefers HiveMQ. The previous server dropped everything above ten messages per second."
+  ],
+  [
     "A tradução do chat vem ligada. Para traduzir, o cliente envia ao Google Tradutor as mensagens que você recebe, inclusive as de equipe e os sussurros. Se o Google bloquear sua conexão, elas passam pelo servidor SAGUAS. Você pode desligar em Configurações, Saguas, Tradução.",
     "Chat translation is on by default. To translate, the client sends the messages you receive to Google Translate, including team messages and whispers. If Google blocks your connection, they go through the SAGUAS server. You can turn it off in Settings, Saguas, Translation."
   ],
@@ -22,10 +54,6 @@
   [
     "Versão 1.1.0 · 19 de dezembro de 2026",
     "Version 1.1.0 · December 19, 2026"
-  ],
-  [
-    "58,7 MB",
-    "58.7 MB"
   ],
   [
     "Tradução do chat",
@@ -284,8 +312,8 @@
     "Nothing that changes the game."
   ],
   [
-    "Recursos reais da versão 1.1.1, organizados por área. Tudo opcional, pensado para melhorar a experiência sem mudar as regras do DDNet.",
-    "Real features from version 1.1.1, organized by area. All optional, built to improve the experience without changing DDNet's rules."
+    "Recursos reais da versão 1.1.2, organizados por área. Tudo opcional, pensado para melhorar a experiência sem mudar as regras do DDNet.",
+    "Real features from version 1.1.2, organized by area. All optional, built to improve the experience without changing DDNet's rules."
   ],
   [
     "Todos",
@@ -540,8 +568,8 @@
     "into the game?"
   ],
   [
-    "Baixe o pacote portátil do SAGUAS Client 1.1.1, extraia e execute DDNet.exe. Sem instalador — suas configurações e dados ficam guardados na sua pasta de usuário.",
-    "Download the portable SAGUAS Client 1.1.1 package, extract it and run DDNet.exe. No installer — your settings and data stay in your user folder."
+    "Baixe o pacote portátil do SAGUAS Client 1.1.2, extraia e execute DDNet.exe. Sem instalador — suas configurações e dados ficam guardados na sua pasta de usuário.",
+    "Download the portable SAGUAS Client 1.1.2 package, extract it and run DDNet.exe. No installer — your settings and data stay in your user folder."
   ],
   [
     "Ver histórico",
@@ -612,8 +640,8 @@
     "asked questions."
   ],
   [
-    "O básico sobre instalação, atualização, gratuidade e escopo do SAGUAS Client 1.1.1. Não achou a resposta? Fale com a gente pelo Discord, na seção",
-    "The basics about installing, updating, pricing and scope of SAGUAS Client 1.1.1. Can't find your answer? Talk to us on Discord, in the"
+    "O básico sobre instalação, atualização, gratuidade e escopo do SAGUAS Client 1.1.2. Não achou a resposta? Fale com a gente pelo Discord, na seção",
+    "The basics about installing, updating, pricing and scope of SAGUAS Client 1.1.2. Can't find your answer? Talk to us on Discord, in the"
   ],
   [
     ".",
@@ -640,8 +668,8 @@
     "How do I update?"
   ],
   [
-    "Baixe o pacote mais recente e substitua os arquivos do jogo pelos novos. Suas configurações e estatísticas ficam na pasta de usuário do DDNet, fora da pasta do jogo, e não são apagadas. O SAGUAS Client 1.1.1 não tem atualização automática.",
-    "Download the latest package and replace the game files with the new ones. Your settings and statistics stay in the DDNet user folder, outside the game folder, and are not deleted. SAGUAS Client 1.1.1 has no automatic updates."
+    "Baixe o pacote mais recente e substitua os arquivos do jogo pelos novos. Suas configurações e estatísticas ficam na pasta de usuário do DDNet, fora da pasta do jogo, e não são apagadas. O SAGUAS Client 1.1.2 não tem atualização automática.",
+    "Download the latest package and replace the game files with the new ones. Your settings and statistics stay in the DDNet user folder, outside the game folder, and are not deleted. SAGUAS Client 1.1.2 has no automatic updates."
   ],
   [
     "O cliente é gratuito?",
@@ -656,8 +684,8 @@
     "Which features are available?"
   ],
   [
-    "Tradução do chat, chat de voz, modo foco, estatísticas de mapa, conquistas do KoG com cargos no Discord, nomes de quem está te observando, alertas e resposta automática AFK, previsão de entrada com nove modos, player de música, loja Teedata, perfil KoG, avisos do chat da Twitch, proporção de tela personalizada, selo do cliente e contagem de jogadores SAGUAS por servidor.",
-    "Chat translation, voice chat, focus mode, map statistics, KoG achievements with Discord roles, names of who is watching you, alerts and AFK auto-reply, input prediction with nine modes, music player, Teedata shop, KoG profile, Twitch chat notifications, custom screen ratio, client badge and SAGUAS player count per server."
+    "Tradução do chat, chat de voz, modo foco, estatísticas de mapa, conquistas do KoG com cargos no Discord, nomes de quem está te observando, alertas e resposta automática AFK, previsão de entrada com nove modos, player de música com música compartilhada, loja Teedata, perfil KoG, avisos do chat da Twitch, proporção de tela personalizada, selo do cliente e contagem de jogadores SAGUAS por servidor.",
+    "Chat translation, voice chat, focus mode, map statistics, KoG achievements with Discord roles, names of who is watching you, alerts and AFK auto-reply, input prediction with nine modes, music player with shared music, Teedata shop, KoG profile, Twitch chat notifications, custom screen ratio, client badge and SAGUAS player count per server."
   ],
   [
     "O cliente muda o jogo ou o servidor?",
