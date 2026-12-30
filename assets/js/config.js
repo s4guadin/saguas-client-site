@@ -5,12 +5,12 @@
  */
 window.SAGUAS_CONFIG = {
   download: {
-    href: "downloads/SAGUAS-Client-1.1.2-win64.zip",
-    fileName: "SAGUAS-Client-1.1.2-win64.zip",
-    version: "1.1.2",
+    href: "downloads/SAGUAS-Client-1.2.0-win64.zip",
+    fileName: "SAGUAS-Client-1.2.0-win64.zip",
+    version: "1.2.0",
     base: "DDNet 20.2.1",
     size: "59,1 MB",
-    sha256: "384DBAD3CB45778F26BED7AABF99C561BD51A20893943967DF89C2798851275A",
+    sha256: "2C714CA5FD4BF20AEB71C37AB0B21BAF5A725939E95558A5CD643B24BD8C45A2",
   },
   // Official SAGUAS channels. Fill when published, e.g. "https://discord.gg/xxxx".
   links: {

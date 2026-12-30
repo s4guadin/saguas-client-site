@@ -1,12 +1,309 @@
 {
   "schema": 2,
-  "updatedAt": "2026-12-28T00:00:00.000Z",
+  "updatedAt": "2026-12-29T15:00:00.000Z",
   "scan": {
-    "lastSha": "f67c029712af80e31cf3de65b84c7f722c35e786",
-    "at": "2026-12-28T00:00:00.000Z",
+    "lastSha": "1d5da2bbbd39489f933e2be3338b1a5aea4c13d8",
+    "at": "2026-12-29T15:00:00.000Z",
     "branch": "main"
   },
   "items": [
+    {
+      "id": "input-modes-ab1b9b1",
+      "status": "approved",
+      "category": "feature",
+      "date": "2026-12-29",
+      "title": "Previsão de input refeita",
+      "title_en": "Input prediction rebuilt",
+      "summary": "Os modos antigos saíram e entraram quatro novos: Input Saguas, SG1, SG2 e SG3. Cada um tem ajuste separado para o seu tee e para os outros, interpolação e trava de parede. O gancho não aparece mais duplicado enquanto a previsão está ligada.",
+      "summary_en": "The old modes are gone and four new ones took their place: Input Saguas, SG1, SG2 and SG3. Each one is adjusted separately for your tee and for the others, with interpolation and a wall clamp. The hook no longer shows up twice while prediction is on.",
+      "image": "",
+      "link": "",
+      "commit": "ab1b9b10a2ec95c75df4467740ab8bb0b0bbea37",
+      "commitUrl": "https://github.com/s4guadin/saguas-client/commit/ab1b9b10a2ec95c75df4467740ab8bb0b0bbea37",
+      "source": "manual",
+      "verified": true,
+      "needsReview": false,
+      "checks": [
+        {
+          "key": "code",
+          "label": "Texto conferido com o código do cliente",
+          "ok": true,
+          "level": "required"
+        },
+        {
+          "key": "package",
+          "label": "Disponível no pacote 1.2.0",
+          "ok": true,
+          "level": "required"
+        }
+      ],
+      "createdAt": "2026-12-29T00:00:00.000Z",
+      "publishedAt": "2026-12-29T00:00:00.000Z"
+    },
+    {
+      "id": "antiping-improved-ae3c94f",
+      "status": "approved",
+      "category": "improvement",
+      "date": "2026-12-29",
+      "title": "AntiPing sem os pulos dos outros",
+      "title_en": "AntiPing without the jumps of other tees",
+      "summary": "Quando o AntiPing erra o palpite, o tee do outro jogador agora volta ao lugar aos poucos, em vez de pular. Dá também para ver onde o servidor te colocou enquanto você está congelado.",
+      "summary_en": "When antiping guesses wrong, the other tee now slides back into place instead of jumping. You can also see where the server put you while you are frozen.",
+      "image": "",
+      "link": "",
+      "commit": "ae3c94f0d8768295d5075b8450691e3bccb9b329",
+      "commitUrl": "https://github.com/s4guadin/saguas-client/commit/ae3c94f0d8768295d5075b8450691e3bccb9b329",
+      "source": "manual",
+      "verified": true,
+      "needsReview": false,
+      "checks": [
+        {
+          "key": "code",
+          "label": "Texto conferido com o código do cliente",
+          "ok": true,
+          "level": "required"
+        },
+        {
+          "key": "package",
+          "label": "Disponível no pacote 1.2.0",
+          "ok": true,
+          "level": "required"
+        }
+      ],
+      "createdAt": "2026-12-29T00:00:00.000Z",
+      "publishedAt": "2026-12-29T00:00:00.000Z"
+    },
+    {
+      "id": "gores-mode-ab1b9b1",
+      "status": "approved",
+      "category": "feature",
+      "date": "2026-12-29",
+      "title": "Modo gores: o martelo volta sozinho",
+      "title_en": "Gores mode: the hammer switches back on its own",
+      "summary": "Com o modo ligado, assim que a martelada acontece o cliente devolve a arma que você estava usando. A troca espera o servidor confirmar o golpe, para a martelada nunca se perder.",
+      "summary_en": "With the mode on, the weapon you were using comes back as soon as the hammer hit happens. The switch waits for the server to confirm the swing, so a hit is never lost.",
+      "image": "",
+      "link": "",
+      "commit": "ab1b9b10a2ec95c75df4467740ab8bb0b0bbea37",
+      "commitUrl": "https://github.com/s4guadin/saguas-client/commit/ab1b9b10a2ec95c75df4467740ab8bb0b0bbea37",
+      "source": "manual",
+      "verified": true,
+      "needsReview": false,
+      "checks": [
+        {
+          "key": "code",
+          "label": "Texto conferido com o código do cliente",
+          "ok": true,
+          "level": "required"
+        },
+        {
+          "key": "package",
+          "label": "Disponível no pacote 1.2.0",
+          "ok": true,
+          "level": "required"
+        }
+      ],
+      "createdAt": "2026-12-29T00:00:00.000Z",
+      "publishedAt": "2026-12-29T00:00:00.000Z"
+    },
+    {
+      "id": "auto-vote-no-ca2d38c",
+      "status": "approved",
+      "category": "feature",
+      "date": "2026-12-29",
+      "title": "Voto não automático em troca de mapa",
+      "title_en": "Automatic no vote on map changes",
+      "summary": "Se entrar uma votação de mapa quando você já está longe no run — por tempo ou por porcentagem do mapa — o cliente vota não e avisa no chat. Votações sobre jogadores nunca são respondidas por você.",
+      "summary_en": "If a map vote starts once you are deep into a run — by time or by percentage of the map — the client votes no and says so in chat. Votes about players are never answered for you.",
+      "image": "",
+      "link": "",
+      "commit": "ca2d38c18064cfcb297e7bcd297aa0dc7671855e",
+      "commitUrl": "https://github.com/s4guadin/saguas-client/commit/ca2d38c18064cfcb297e7bcd297aa0dc7671855e",
+      "source": "manual",
+      "verified": true,
+      "needsReview": false,
+      "checks": [
+        {
+          "key": "code",
+          "label": "Texto conferido com o código do cliente",
+          "ok": true,
+          "level": "required"
+        },
+        {
+          "key": "package",
+          "label": "Disponível no pacote 1.2.0",
+          "ok": true,
+          "level": "required"
+        }
+      ],
+      "createdAt": "2026-12-29T00:00:00.000Z",
+      "publishedAt": "2026-12-29T00:00:00.000Z"
+    },
+    {
+      "id": "finish-name-ab1b9b1",
+      "status": "approved",
+      "category": "feature",
+      "date": "2026-12-29",
+      "title": "Outro nome perto da chegada",
+      "title_en": "A different name near the finish",
+      "summary": "Escolha um nome para usar perto da linha de chegada e a distância que conta como perto. O cliente troca ao chegar e devolve o nome antigo quando você se afasta.",
+      "summary_en": "Pick a name to use close to the finish line and the distance that counts as close. The client switches when you get there and puts the old name back once you are away.",
+      "image": "",
+      "link": "",
+      "commit": "ab1b9b10a2ec95c75df4467740ab8bb0b0bbea37",
+      "commitUrl": "https://github.com/s4guadin/saguas-client/commit/ab1b9b10a2ec95c75df4467740ab8bb0b0bbea37",
+      "source": "manual",
+      "verified": true,
+      "needsReview": false,
+      "checks": [
+        {
+          "key": "code",
+          "label": "Texto conferido com o código do cliente",
+          "ok": true,
+          "level": "required"
+        },
+        {
+          "key": "package",
+          "label": "Disponível no pacote 1.2.0",
+          "ok": true,
+          "level": "required"
+        }
+      ],
+      "createdAt": "2026-12-29T00:00:00.000Z",
+      "publishedAt": "2026-12-29T00:00:00.000Z"
+    },
+    {
+      "id": "fast-practice-ab1b9b1",
+      "status": "approved",
+      "category": "feature",
+      "date": "2026-12-29",
+      "title": "Treino rápido sem atrapalhar o servidor",
+      "title_en": "Fast practice without touching the server",
+      "summary": "O comando sg_practice cria uma cópia local do mapa onde só você se move. Comandos como /freeze, /hammer e /tp funcionam ali dentro e não chegam ao servidor.",
+      "summary_en": "The sg_practice command builds a local copy of the map where only you move. Commands like /freeze, /hammer and /tp work in there and never reach the server.",
+      "image": "",
+      "link": "",
+      "commit": "ab1b9b10a2ec95c75df4467740ab8bb0b0bbea37",
+      "commitUrl": "https://github.com/s4guadin/saguas-client/commit/ab1b9b10a2ec95c75df4467740ab8bb0b0bbea37",
+      "source": "manual",
+      "verified": true,
+      "needsReview": false,
+      "checks": [
+        {
+          "key": "code",
+          "label": "Texto conferido com o código do cliente",
+          "ok": true,
+          "level": "required"
+        },
+        {
+          "key": "package",
+          "label": "Disponível no pacote 1.2.0",
+          "ok": true,
+          "level": "required"
+        }
+      ],
+      "createdAt": "2026-12-29T00:00:00.000Z",
+      "publishedAt": "2026-12-29T00:00:00.000Z"
+    },
+    {
+      "id": "map-progress-015c499",
+      "status": "approved",
+      "category": "feature",
+      "date": "2026-12-29",
+      "title": "Quanto falta do mapa",
+      "title_en": "How much of the map is left",
+      "summary": "Uma porcentagem em cima da contagem de espectadores mostra o quanto você já andou do mapa.",
+      "summary_en": "A percentage above the spectator count shows how far along the map you are.",
+      "image": "",
+      "link": "",
+      "commit": "015c49920c31993c9c3305be6ca2e45bed083351",
+      "commitUrl": "https://github.com/s4guadin/saguas-client/commit/015c49920c31993c9c3305be6ca2e45bed083351",
+      "source": "manual",
+      "verified": true,
+      "needsReview": false,
+      "checks": [
+        {
+          "key": "code",
+          "label": "Texto conferido com o código do cliente",
+          "ok": true,
+          "level": "required"
+        },
+        {
+          "key": "package",
+          "label": "Disponível no pacote 1.2.0",
+          "ok": true,
+          "level": "required"
+        }
+      ],
+      "createdAt": "2026-12-29T00:00:00.000Z",
+      "publishedAt": "2026-12-29T00:00:00.000Z"
+    },
+    {
+      "id": "settings-layout-53dbbb2",
+      "status": "approved",
+      "category": "improvement",
+      "date": "2026-12-29",
+      "title": "Configurações do Saguas em quatro categorias",
+      "title_en": "Saguas settings in four categories",
+      "summary": "As abas viraram um menu lateral dividido em Jogo, Aparência, Comunidade e Perfil, com um visual novo nos cartões de cada página.",
+      "summary_en": "The tabs became a side menu split into Game, Appearance, Community and Profile, with a new look for the cards on each page.",
+      "image": "",
+      "link": "",
+      "commit": "53dbbb266c7eb1ddf681ae91bd942ce389b0f6d4",
+      "commitUrl": "https://github.com/s4guadin/saguas-client/commit/53dbbb266c7eb1ddf681ae91bd942ce389b0f6d4",
+      "source": "manual",
+      "verified": true,
+      "needsReview": false,
+      "checks": [
+        {
+          "key": "code",
+          "label": "Texto conferido com o código do cliente",
+          "ok": true,
+          "level": "required"
+        },
+        {
+          "key": "package",
+          "label": "Disponível no pacote 1.2.0",
+          "ok": true,
+          "level": "required"
+        }
+      ],
+      "createdAt": "2026-12-29T00:00:00.000Z",
+      "publishedAt": "2026-12-29T00:00:00.000Z"
+    },
+    {
+      "id": "performance-ratio-6da34bf",
+      "status": "approved",
+      "category": "feature",
+      "date": "2026-12-29",
+      "title": "Modo desempenho e proporção 5:4",
+      "title_en": "Performance mode and a 5:4 ratio",
+      "summary": "O modo desempenho desliga partículas e efeitos para ganhar quadros por segundo, com opção de manter as explosões. A lista de proporções de tela ganhou o 5:4.",
+      "summary_en": "Performance mode turns off particles and effects to gain frames per second, with the option to keep explosions. The screen ratio list gained 5:4.",
+      "image": "",
+      "link": "",
+      "commit": "6da34bf9b9d9fe3f6f548fa24091f6c39d79c2fc",
+      "commitUrl": "https://github.com/s4guadin/saguas-client/commit/6da34bf9b9d9fe3f6f548fa24091f6c39d79c2fc",
+      "source": "manual",
+      "verified": true,
+      "needsReview": false,
+      "checks": [
+        {
+          "key": "code",
+          "label": "Texto conferido com o código do cliente",
+          "ok": true,
+          "level": "required"
+        },
+        {
+          "key": "package",
+          "label": "Disponível no pacote 1.2.0",
+          "ok": true,
+          "level": "required"
+        }
+      ],
+      "createdAt": "2026-12-29T00:00:00.000Z",
+      "publishedAt": "2026-12-29T00:00:00.000Z"
+    },
     {
       "id": "music-sharing-f67c029",
       "status": "approved",

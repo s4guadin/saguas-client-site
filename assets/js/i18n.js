@@ -4,12 +4,92 @@
 
   const STRINGS = [
   [
+    "Em partida",
+    "In a match"
+  ],
+  [
     "Compartilhar a sua música vem desligado e precisa ser ligado de novo a cada vez que você abre o cliente. Só o som do seu app de música é gravado, nunca o microfone nem o resto do computador, e só enquanto alguém está ouvindo. O áudio passa por um servidor público, sem criptografia.",
     "Sharing your music is off by default and has to be turned on again every time you open the client. Only the sound of your music app is recorded, never the microphone or the rest of the computer, and only while somebody is listening. The audio goes through a public server, without encryption."
   ],
   [
-    "Base DDNet 20.2.1 · 28 de dezembro de 2026",
-    "Based on DDNet 20.2.1 · December 28, 2026"
+    "Base DDNet 20.2.1 · 29 de dezembro de 2026",
+    "Based on DDNet 20.2.1 · December 29, 2026"
+  ],
+  [
+    "Versão 1.1.2 · 28 de dezembro de 2026",
+    "Version 1.1.2 · December 28, 2026"
+  ],
+  [
+    "Previsão de input refeita",
+    "Input prediction rebuilt"
+  ],
+  [
+    "Os modos antigos saíram e entraram Input Saguas, SG1, SG2 e SG3, com ajuste separado para o seu tee e para os outros. O gancho não aparece mais duplicado.",
+    "The old modes are gone and Input Saguas, SG1, SG2 and SG3 took their place, adjusted separately for your tee and for the others. The hook no longer shows up twice."
+  ],
+  [
+    "AntiPing sem os pulos dos outros",
+    "AntiPing without the jumps of other tees"
+  ],
+  [
+    "Quando o AntiPing erra o palpite, o outro tee volta ao lugar aos poucos em vez de pular. Dá para ver sua posição real enquanto está congelado.",
+    "When antiping guesses wrong, the other tee slides back into place instead of jumping. You can see your real position while frozen."
+  ],
+  [
+    "Modo gores",
+    "Gores mode"
+  ],
+  [
+    "Depois da martelada, o cliente devolve sozinho a arma que você estava usando. A troca espera o servidor confirmar o golpe.",
+    "After a hammer hit, the client brings back the weapon you were using on its own. The switch waits for the server to confirm the swing."
+  ],
+  [
+    "Voto não automático em troca de mapa",
+    "Automatic no vote on map changes"
+  ],
+  [
+    "Votação de mapa no meio de um run longo leva não, por tempo ou por porcentagem do mapa. Votações sobre jogadores ficam com você.",
+    "A map vote in the middle of a long run gets a no, by time or by percentage of the map. Votes about players stay with you."
+  ],
+  [
+    "Outro nome perto da chegada",
+    "A different name near the finish"
+  ],
+  [
+    "Escolha o nome e a distância. O cliente troca ao chegar perto e devolve o antigo quando você se afasta.",
+    "Pick the name and the distance. The client switches when you get close and puts the old one back once you are away."
+  ],
+  [
+    "Treino rápido",
+    "Fast practice"
+  ],
+  [
+    "O comando sg_practice cria uma cópia local do mapa onde só você se move. /freeze, /hammer e /tp funcionam ali e não chegam ao servidor.",
+    "The sg_practice command builds a local copy of the map where only you move. /freeze, /hammer and /tp work in there and never reach the server."
+  ],
+  [
+    "Progresso do mapa",
+    "Map progress"
+  ],
+  [
+    "Uma porcentagem em cima da contagem de espectadores mostra o quanto do mapa você já andou.",
+    "A percentage above the spectator count shows how far along the map you are."
+  ],
+  [
+    "Configurações em quatro categorias",
+    "Settings in four categories"
+  ],
+  [
+    "As abas viraram um menu lateral com Jogo, Aparência, Comunidade e Perfil, e os cartões de cada página ganharam visual novo.",
+    "The tabs became a side menu with Game, Appearance, Community and Profile, and the cards on each page got a new look."
+  ],
+  [
+    "Modo desempenho e proporção 5:4",
+    "Performance mode and a 5:4 ratio"
+  ],
+  [
+    "O modo desempenho desliga partículas e efeitos para ganhar quadros, com opção de manter as explosões. A lista de proporções ganhou o 5:4.",
+    "Performance mode turns off particles and effects to gain frames, with the option to keep explosions. The ratio list gained 5:4."
   ],
   [
     "Versão 1.1.1 · 21 de dezembro de 2026",
@@ -312,8 +392,8 @@
     "Nothing that changes the game."
   ],
   [
-    "Recursos reais da versão 1.1.2, organizados por área. Tudo opcional, pensado para melhorar a experiência sem mudar as regras do DDNet.",
-    "Real features from version 1.1.2, organized by area. All optional, built to improve the experience without changing DDNet's rules."
+    "Recursos reais da versão 1.2.0, organizados por área. Tudo opcional, pensado para melhorar a experiência sem mudar as regras do DDNet.",
+    "Real features from version 1.2.0, organized by area. All optional, built to improve the experience without changing DDNet's rules."
   ],
   [
     "Todos",
@@ -568,8 +648,8 @@
     "into the game?"
   ],
   [
-    "Baixe o pacote portátil do SAGUAS Client 1.1.2, extraia e execute DDNet.exe. Sem instalador — suas configurações e dados ficam guardados na sua pasta de usuário.",
-    "Download the portable SAGUAS Client 1.1.2 package, extract it and run DDNet.exe. No installer — your settings and data stay in your user folder."
+    "Baixe o pacote portátil do SAGUAS Client 1.2.0, extraia e execute DDNet.exe. Sem instalador — suas configurações e dados ficam guardados na sua pasta de usuário.",
+    "Download the portable SAGUAS Client 1.2.0 package, extract it and run DDNet.exe. No installer — your settings and data stay in your user folder."
   ],
   [
     "Ver histórico",
@@ -640,8 +720,8 @@
     "asked questions."
   ],
   [
-    "O básico sobre instalação, atualização, gratuidade e escopo do SAGUAS Client 1.1.2. Não achou a resposta? Fale com a gente pelo Discord, na seção",
-    "The basics about installing, updating, pricing and scope of SAGUAS Client 1.1.2. Can't find your answer? Talk to us on Discord, in the"
+    "O básico sobre instalação, atualização, gratuidade e escopo do SAGUAS Client 1.2.0. Não achou a resposta? Fale com a gente pelo Discord, na seção",
+    "The basics about installing, updating, pricing and scope of SAGUAS Client 1.2.0. Can't find your answer? Talk to us on Discord, in the"
   ],
   [
     ".",
@@ -668,8 +748,8 @@
     "How do I update?"
   ],
   [
-    "Baixe o pacote mais recente e substitua os arquivos do jogo pelos novos. Suas configurações e estatísticas ficam na pasta de usuário do DDNet, fora da pasta do jogo, e não são apagadas. O SAGUAS Client 1.1.2 não tem atualização automática.",
-    "Download the latest package and replace the game files with the new ones. Your settings and statistics stay in the DDNet user folder, outside the game folder, and are not deleted. SAGUAS Client 1.1.2 has no automatic updates."
+    "Baixe o pacote mais recente e substitua os arquivos do jogo pelos novos. Suas configurações e estatísticas ficam na pasta de usuário do DDNet, fora da pasta do jogo, e não são apagadas. O SAGUAS Client 1.2.0 não tem atualização automática.",
+    "Download the latest package and replace the game files with the new ones. Your settings and statistics stay in the DDNet user folder, outside the game folder, and are not deleted. SAGUAS Client 1.2.0 has no automatic updates."
   ],
   [
     "O cliente é gratuito?",
@@ -944,16 +1024,16 @@
     "Zoom: Main menu"
   ],
   [
-    "Partida no mapa Sunny Side Up com o HUD de tempo e o placar do cliente.",
-    "Match on the Sunny Side Up map with the time HUD and the client scoreboard."
+    "Partida num servidor de Gores, com o tempo do run e o player de música no canto.",
+    "A match on a Gores server, with the run time and the music player in the corner."
   ],
   [
-    "Ampliar: Jogabilidade em Sunny Side Up",
-    "Zoom: Gameplay on Sunny Side Up"
+    "Ampliar: Jogabilidade",
+    "Zoom: Gameplay"
   ],
   [
-    "Tee jogando o mapa Sunny Side Up com HUD de tempo e placar",
-    "Tee playing the Sunny Side Up map with time HUD and scoreboard"
+    "Tee em partida com o tempo do run e o player de música do cliente",
+    "Tee in a match with the run time and the client music player"
   ],
   [
     "Jogabilidade no mapa CTF5 com o HUD e o placar da nova versão.",
@@ -1032,8 +1112,8 @@
     "Game assets settings screen with a preview of client resources"
   ],
   [
-    "Previsão de entrada com os modos Off, Fast, Best, Saiko, Delta, F, Cloud, Meow, Snow e Next.",
-    "Input prediction with the Off, Fast, Best, Saiko, Delta, F, Cloud, Meow, Snow and Next modes."
+    "Previsão de input com os modos Desligado, Input Saguas, SG1, SG2 e SG3.",
+    "Input prediction with the Off, Input Saguas, SG1, SG2 and SG3 modes."
   ],
   [
     "Ampliar: Saguas, Entrada",
@@ -1088,8 +1168,8 @@
     "Saguas · Screen"
   ],
   [
-    "Proporção de tela personalizada com escala horizontal e proporções 4:3, 16:10, 16:9 e 21:9.",
-    "Custom screen ratio with horizontal scale and 4:3, 16:10, 16:9 and 21:9 presets."
+    "Proporção de tela personalizada com escala horizontal e proporções 5:4, 4:3, 16:10, 16:9 e 21:9.",
+    "Custom screen ratio with horizontal scale and the 5:4, 4:3, 16:10, 16:9 and 21:9 ratios."
   ],
   [
     "Ampliar: Saguas, Tela",
