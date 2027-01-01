@@ -1,12 +1,375 @@
 {
   "schema": 2,
-  "updatedAt": "2026-12-29T15:00:00.000Z",
+  "updatedAt": "2027-01-01T12:00:00.000Z",
   "scan": {
-    "lastSha": "1d5da2bbbd39489f933e2be3338b1a5aea4c13d8",
-    "at": "2026-12-29T15:00:00.000Z",
+    "lastSha": "1be77daed711aa5e0adcb03385000de58d706edd",
+    "at": "2027-01-01T12:00:00.000Z",
     "branch": "main"
   },
   "items": [
+    {
+      "id": "fullscreen-35d4ade",
+      "status": "approved",
+      "category": "feature",
+      "date": "2027-01-01",
+      "title": "Alt+Tab mais rápido em tela cheia",
+      "title_en": "A faster Alt+Tab in fullscreen",
+      "summary": "Uma opção nova em Saguas › Aparência › Tela usa a resolução do monitor, o que deixa a ida e a volta do jogo mais rápidas. Vem desligada.",
+      "summary_en": "A new option under Saguas › Appearance › Screen uses the resolution of the monitor, which makes leaving and coming back to the game faster. Off by default.",
+      "image": "",
+      "link": "",
+      "commit": "35d4ade77c8ecf6e3431443e7a082c8bb0aab9ab",
+      "commitUrl": "https://github.com/s4guadin/saguas-client/commit/35d4ade77c8ecf6e3431443e7a082c8bb0aab9ab",
+      "source": "manual",
+      "verified": true,
+      "needsReview": false,
+      "checks": [
+        {
+          "key": "code",
+          "label": "Texto conferido com o código do cliente",
+          "ok": true,
+          "level": "required"
+        },
+        {
+          "key": "package",
+          "label": "Disponível no pacote 1.5.1",
+          "ok": true,
+          "level": "required"
+        }
+      ],
+      "createdAt": "2027-01-01T12:00:00.000Z",
+      "publishedAt": "2027-01-01T12:00:00.000Z"
+    },
+    {
+      "id": "file-properties-9b8e5de",
+      "status": "approved",
+      "category": "improvement",
+      "date": "2027-01-01",
+      "title": "O jogo se identifica como SAGUAS Client",
+      "title_en": "The game identifies itself as SAGUAS Client",
+      "summary": "Nas propriedades do arquivo, o Windows agora mostra SAGUAS Client no lugar de DDNet.",
+      "summary_en": "In the file properties, Windows now shows SAGUAS Client instead of DDNet.",
+      "image": "",
+      "link": "",
+      "commit": "9b8e5de6b5ea15cf0b61c083ad2acc22b0736234",
+      "commitUrl": "https://github.com/s4guadin/saguas-client/commit/9b8e5de6b5ea15cf0b61c083ad2acc22b0736234",
+      "source": "manual",
+      "verified": true,
+      "needsReview": false,
+      "checks": [
+        {
+          "key": "code",
+          "label": "Texto conferido com o código do cliente",
+          "ok": true,
+          "level": "required"
+        },
+        {
+          "key": "package",
+          "label": "Disponível no pacote 1.5.1",
+          "ok": true,
+          "level": "required"
+        }
+      ],
+      "createdAt": "2027-01-01T12:00:00.000Z",
+      "publishedAt": "2027-01-01T12:00:00.000Z"
+    },
+    {
+      "id": "ddnet-203-f848893",
+      "status": "approved",
+      "category": "improvement",
+      "date": "2026-12-31",
+      "title": "Base atualizada para o DDNet 20.3",
+      "title_en": "Base updated to DDNet 20.3",
+      "summary": "O cliente passou a usar o DDNet 20.3, com tudo o que veio nessa versão do jogo.",
+      "summary_en": "The client moved to DDNet 20.3, with everything that came in that version of the game.",
+      "image": "",
+      "link": "",
+      "commit": "f8488932936b948e5a2844240501bcc60f59a73d",
+      "commitUrl": "https://github.com/s4guadin/saguas-client/commit/f8488932936b948e5a2844240501bcc60f59a73d",
+      "source": "manual",
+      "verified": true,
+      "needsReview": false,
+      "checks": [
+        {
+          "key": "code",
+          "label": "Texto conferido com o código do cliente",
+          "ok": true,
+          "level": "required"
+        },
+        {
+          "key": "package",
+          "label": "Disponível no pacote 1.5.1",
+          "ok": true,
+          "level": "required"
+        }
+      ],
+      "createdAt": "2026-12-31T12:00:00.000Z",
+      "publishedAt": "2026-12-31T12:00:00.000Z"
+    },
+    {
+      "id": "mention-notices-8bd9370",
+      "status": "approved",
+      "category": "fix",
+      "date": "2026-12-31",
+      "title": "Avisos de menção em inglês",
+      "title_en": "Mention notices in English",
+      "summary": "Os avisos de que alguém marcou você com o jogo minimizado apareciam em inglês.",
+      "summary_en": "The notices that somebody tagged you while the game was minimized showed up in English.",
+      "image": "",
+      "link": "",
+      "commit": "8bd93701ec267371fcdbd3d15f56a1bad7904c41",
+      "commitUrl": "https://github.com/s4guadin/saguas-client/commit/8bd93701ec267371fcdbd3d15f56a1bad7904c41",
+      "source": "manual",
+      "verified": true,
+      "needsReview": false,
+      "checks": [
+        {
+          "key": "code",
+          "label": "Texto conferido com o código do cliente",
+          "ok": true,
+          "level": "required"
+        },
+        {
+          "key": "package",
+          "label": "Disponível no pacote 1.5.1",
+          "ok": true,
+          "level": "required"
+        }
+      ],
+      "createdAt": "2026-12-31T12:00:00.000Z",
+      "publishedAt": "2026-12-31T12:00:00.000Z"
+    },
+    {
+      "id": "self-update-234a3e4",
+      "status": "approved",
+      "category": "feature",
+      "date": "2026-12-31",
+      "title": "O cliente se atualiza sozinho",
+      "title_en": "The client updates itself",
+      "summary": "Com o jogo aberto no menu, o cliente procura versões novas, baixa o que mudou e troca os arquivos. Dá para desligar em Saguas › Perfil › Créditos.",
+      "summary_en": "With the game open on the menu, the client looks for new versions, downloads what changed and swaps the files. It can be turned off in Saguas › Profile › Credits.",
+      "image": "",
+      "link": "",
+      "commit": "234a3e4473782931c3390af64b87353cfafe5af2",
+      "commitUrl": "https://github.com/s4guadin/saguas-client/commit/234a3e4473782931c3390af64b87353cfafe5af2",
+      "source": "manual",
+      "verified": true,
+      "needsReview": false,
+      "checks": [
+        {
+          "key": "code",
+          "label": "Texto conferido com o código do cliente",
+          "ok": true,
+          "level": "required"
+        },
+        {
+          "key": "package",
+          "label": "Disponível no pacote 1.5.1",
+          "ok": true,
+          "level": "required"
+        }
+      ],
+      "createdAt": "2026-12-31T12:00:00.000Z",
+      "publishedAt": "2026-12-31T12:00:00.000Z"
+    },
+    {
+      "id": "live-promo-234a3e4",
+      "status": "approved",
+      "category": "feature",
+      "date": "2026-12-31",
+      "title": "Divulgação da sua live",
+      "title_en": "Announcing your stream",
+      "summary": "Quando você está ao vivo na Twitch, o cliente avisa no chat geral do servidor. Vem desligada.",
+      "summary_en": "When you are live on Twitch, the client tells the server chat. Off by default.",
+      "image": "",
+      "link": "",
+      "commit": "234a3e4473782931c3390af64b87353cfafe5af2",
+      "commitUrl": "https://github.com/s4guadin/saguas-client/commit/234a3e4473782931c3390af64b87353cfafe5af2",
+      "source": "manual",
+      "verified": true,
+      "needsReview": false,
+      "checks": [
+        {
+          "key": "code",
+          "label": "Texto conferido com o código do cliente",
+          "ok": true,
+          "level": "required"
+        },
+        {
+          "key": "package",
+          "label": "Disponível no pacote 1.5.1",
+          "ok": true,
+          "level": "required"
+        }
+      ],
+      "createdAt": "2026-12-31T12:00:00.000Z",
+      "publishedAt": "2026-12-31T12:00:00.000Z"
+    },
+    {
+      "id": "gores-hammer-234a3e4",
+      "status": "approved",
+      "category": "feature",
+      "date": "2026-12-31",
+      "title": "Martelo do Gores",
+      "title_en": "Gores hammer",
+      "summary": "Com a pistola na mão, o clique bate com o martelo e o gancho traz a pistola de volta.",
+      "summary_en": "With the gun in hand, the click hits with the hammer and the hook brings the gun back.",
+      "image": "",
+      "link": "",
+      "commit": "234a3e4473782931c3390af64b87353cfafe5af2",
+      "commitUrl": "https://github.com/s4guadin/saguas-client/commit/234a3e4473782931c3390af64b87353cfafe5af2",
+      "source": "manual",
+      "verified": true,
+      "needsReview": false,
+      "checks": [
+        {
+          "key": "code",
+          "label": "Texto conferido com o código do cliente",
+          "ok": true,
+          "level": "required"
+        },
+        {
+          "key": "package",
+          "label": "Disponível no pacote 1.5.1",
+          "ok": true,
+          "level": "required"
+        }
+      ],
+      "createdAt": "2026-12-31T12:00:00.000Z",
+      "publishedAt": "2026-12-31T12:00:00.000Z"
+    },
+    {
+      "id": "dark-petrol-234a3e4",
+      "status": "approved",
+      "category": "improvement",
+      "date": "2026-12-31",
+      "title": "Visual em verde petróleo escuro",
+      "title_en": "A dark petrol look",
+      "summary": "As cores do cliente mudaram para um verde petróleo escuro. Junto com elas, o treino rápido saiu do cliente.",
+      "summary_en": "The colours of the client moved to a dark petrol green. Along with them, fast practice left the client.",
+      "image": "",
+      "link": "",
+      "commit": "234a3e4473782931c3390af64b87353cfafe5af2",
+      "commitUrl": "https://github.com/s4guadin/saguas-client/commit/234a3e4473782931c3390af64b87353cfafe5af2",
+      "source": "manual",
+      "verified": true,
+      "needsReview": false,
+      "checks": [
+        {
+          "key": "code",
+          "label": "Texto conferido com o código do cliente",
+          "ok": true,
+          "level": "required"
+        },
+        {
+          "key": "package",
+          "label": "Disponível no pacote 1.5.1",
+          "ok": true,
+          "level": "required"
+        }
+      ],
+      "createdAt": "2026-12-31T12:00:00.000Z",
+      "publishedAt": "2026-12-31T12:00:00.000Z"
+    },
+    {
+      "id": "shop-crash-1841f58",
+      "status": "approved",
+      "category": "fix",
+      "date": "2026-12-31",
+      "title": "Queda ao baixar skin dentro de um servidor",
+      "title_en": "Crash when downloading a skin inside a server",
+      "summary": "O jogo fechava ao baixar uma skin pela Loja enquanto você estava em um servidor.",
+      "summary_en": "The game closed when downloading a skin from the Shop while you were on a server.",
+      "image": "",
+      "link": "",
+      "commit": "1841f581c51f7229518fe5c7e31a447d0ca527d9",
+      "commitUrl": "https://github.com/s4guadin/saguas-client/commit/1841f581c51f7229518fe5c7e31a447d0ca527d9",
+      "source": "manual",
+      "verified": true,
+      "needsReview": false,
+      "checks": [
+        {
+          "key": "code",
+          "label": "Texto conferido com o código do cliente",
+          "ok": true,
+          "level": "required"
+        },
+        {
+          "key": "package",
+          "label": "Disponível no pacote 1.5.1",
+          "ok": true,
+          "level": "required"
+        }
+      ],
+      "createdAt": "2026-12-31T12:00:00.000Z",
+      "publishedAt": "2026-12-31T12:00:00.000Z"
+    },
+    {
+      "id": "team-chat-7ad4759",
+      "status": "approved",
+      "category": "feature",
+      "date": "2026-12-30",
+      "title": "Recados da equipe SAGUAS no chat",
+      "title_en": "Notes from the SAGUAS team in the chat",
+      "summary": "A equipe do cliente pode mandar avisos que aparecem no chat do jogo para quem usa o SAGUAS.",
+      "summary_en": "The client team can send notes that show up in the game chat for everyone using SAGUAS.",
+      "image": "",
+      "link": "",
+      "commit": "7ad47592dd6b850b459131ec8606e3066ddd9fd3",
+      "commitUrl": "https://github.com/s4guadin/saguas-client/commit/7ad47592dd6b850b459131ec8606e3066ddd9fd3",
+      "source": "manual",
+      "verified": true,
+      "needsReview": false,
+      "checks": [
+        {
+          "key": "code",
+          "label": "Texto conferido com o código do cliente",
+          "ok": true,
+          "level": "required"
+        },
+        {
+          "key": "package",
+          "label": "Disponível no pacote 1.5.1",
+          "ok": true,
+          "level": "required"
+        }
+      ],
+      "createdAt": "2026-12-30T12:00:00.000Z",
+      "publishedAt": "2026-12-30T12:00:00.000Z"
+    },
+    {
+      "id": "alttab-mouse-82480e4",
+      "status": "approved",
+      "category": "fix",
+      "date": "2026-12-30",
+      "title": "Mouse parado depois de Alt+Tab",
+      "title_en": "Mouse stuck after Alt+Tab",
+      "summary": "Ao voltar para o jogo com o chat aberto, o mouse ficava sem responder.",
+      "summary_en": "Coming back to the game with the chat open left the mouse unresponsive.",
+      "image": "",
+      "link": "",
+      "commit": "82480e4b51d3c9f4665fe2ab8827c40a42e209a9",
+      "commitUrl": "https://github.com/s4guadin/saguas-client/commit/82480e4b51d3c9f4665fe2ab8827c40a42e209a9",
+      "source": "manual",
+      "verified": true,
+      "needsReview": false,
+      "checks": [
+        {
+          "key": "code",
+          "label": "Texto conferido com o código do cliente",
+          "ok": true,
+          "level": "required"
+        },
+        {
+          "key": "package",
+          "label": "Disponível no pacote 1.5.1",
+          "ok": true,
+          "level": "required"
+        }
+      ],
+      "createdAt": "2026-12-30T12:00:00.000Z",
+      "publishedAt": "2026-12-30T12:00:00.000Z"
+    },
     {
       "id": "input-modes-ab1b9b1",
       "status": "approved",

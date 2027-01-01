@@ -4,6 +4,130 @@
 
   const STRINGS = [
   [
+    "Versão 1.5.0 · 31 de dezembro de 2026",
+    "Version 1.5.0 · December 31, 2026"
+  ],
+  [
+    "Alt+Tab mais rápido em tela cheia",
+    "A faster Alt+Tab in fullscreen"
+  ],
+  [
+    "Uma opção nova em Saguas › Aparência › Tela usa a resolução do monitor, o que deixa a ida e a volta do jogo mais rápidas. Vem desligada.",
+    "A new option under Saguas › Appearance › Screen uses the resolution of the monitor, which makes leaving and coming back to the game faster. Off by default."
+  ],
+  [
+    "O jogo se identifica como SAGUAS Client",
+    "The game identifies itself as SAGUAS Client"
+  ],
+  [
+    "Nas propriedades do arquivo, o Windows agora mostra SAGUAS Client no lugar de DDNet.",
+    "In the file properties, Windows now shows SAGUAS Client instead of DDNet."
+  ],
+  [
+    "Base DDNet 20.3 · 1º de janeiro de 2027",
+    "Based on DDNet 20.3 · January 1, 2027"
+  ],
+  [
+    "Versão 1.4.1 · 31 de dezembro de 2026",
+    "Version 1.4.1 · December 31, 2026"
+  ],
+  [
+    "Versão 1.4.0 · 31 de dezembro de 2026",
+    "Version 1.4.0 · December 31, 2026"
+  ],
+  [
+    "Versão 1.3.0 · 30 de dezembro de 2026",
+    "Version 1.3.0 · December 30, 2026"
+  ],
+  [
+    "Versão 1.2.0 · 29 de dezembro de 2026",
+    "Version 1.2.0 · December 29, 2026"
+  ],
+  [
+    "Removido",
+    "Removed"
+  ],
+  [
+    "Base DDNet 20.3",
+    "Based on DDNet 20.3"
+  ],
+  [
+    "O cliente passou a usar o DDNet 20.3, com tudo o que veio nessa versão do jogo.",
+    "The client moved to DDNet 20.3, with everything that came in that version of the game."
+  ],
+  [
+    "Avisos de menção em inglês",
+    "Mention notices in English"
+  ],
+  [
+    "Os avisos de que alguém marcou você com o jogo minimizado apareciam em inglês.",
+    "The notices that somebody tagged you while the game was minimized showed up in English."
+  ],
+  [
+    "Atualização automática",
+    "Automatic updates"
+  ],
+  [
+    "Com o jogo no menu, o cliente procura versões novas e se atualiza sozinho. Dá para desligar em Saguas › Perfil › Créditos.",
+    "With the game on the menu, the client looks for new versions and updates itself. It can be turned off in Saguas › Profile › Credits."
+  ],
+  [
+    "Divulgação da live",
+    "Live announcement"
+  ],
+  [
+    "Avisa no chat geral do servidor quando você está ao vivo na Twitch. Vem desligada.",
+    "It tells the server chat when you are live on Twitch. Off by default."
+  ],
+  [
+    "Martelo do Gores",
+    "Gores hammer"
+  ],
+  [
+    "Com a pistola na mão, o clique bate com o martelo e o gancho volta para a pistola.",
+    "With the gun in hand, the click hits with the hammer and the hook brings the gun back."
+  ],
+  [
+    "Cores novas",
+    "New colours"
+  ],
+  [
+    "O visual do cliente passou para o verde petróleo escuro.",
+    "The look of the client moved to dark petrol green."
+  ],
+  [
+    "Queda ao baixar skin dentro de um servidor",
+    "Crash when downloading a skin inside a server"
+  ],
+  [
+    "O jogo fechava ao baixar uma skin pela Loja enquanto você estava em um servidor.",
+    "The game closed when downloading a skin from the Shop while you were on a server."
+  ],
+  [
+    "Praticar",
+    "Practice"
+  ],
+  [
+    "O treino numa cópia local do mapa saiu do cliente.",
+    "Practice on a local copy of the map left the client."
+  ],
+  [
+    "Mensagens da equipe SAGUAS",
+    "Messages from the SAGUAS team"
+  ],
+  [
+    "Recados da equipe do cliente aparecem no chat do jogo.",
+    "Notes from the client team appear in the game chat."
+  ],
+  [
+    "Mouse parado depois de Alt+Tab",
+    "Mouse stuck after Alt+Tab"
+  ],
+  [
+    "Ao voltar para o jogo com o chat aberto, o mouse ficava sem responder.",
+    "Coming back to the game with the chat open left the mouse unresponsive."
+  ],
+  [
     "Em partida",
     "In a match"
   ],
@@ -12,8 +136,8 @@
     "Sharing your music is off by default and has to be turned on again every time you open the client. Only the sound of your music app is recorded, never the microphone or the rest of the computer, and only while somebody is listening. The audio goes through a public server, without encryption."
   ],
   [
-    "Base DDNet 20.2.1 · 29 de dezembro de 2026",
-    "Based on DDNet 20.2.1 · December 29, 2026"
+    "Base DDNet 20.3 · 29 de dezembro de 2026",
+    "Based on DDNet 20.3 · December 29, 2026"
   ],
   [
     "Versão 1.1.2 · 28 de dezembro de 2026",
@@ -124,8 +248,8 @@
     "Logging in with Discord is optional. When you link your KoG name, it and your points go to the SAGUAS achievements server."
   ],
   [
-    "Base DDNet 20.2.1 · 21 de dezembro de 2026",
-    "Based on DDNet 20.2.1 · December 21, 2026"
+    "Base DDNet 20.3 · 21 de dezembro de 2026",
+    "Based on DDNet 20.3 · December 21, 2026"
   ],
   [
     "Corrigido",
@@ -200,8 +324,8 @@
     "The SAGUAS player count sends your nickname and current server to a public service. It is on by default and can be turned off in the SAGUAS settings. Voice chat is off by default; when you turn it on, audio goes through public servers without encryption, and anyone who knows the room name can listen. Do not use it for private matters."
   ],
   [
-    "Base DDNet 20.2.1 · 19 de dezembro de 2026",
-    "Based on DDNet 20.2.1 · December 19, 2026"
+    "Base DDNet 20.3 · 19 de dezembro de 2026",
+    "Based on DDNet 20.3 · December 19, 2026"
   ],
   [
     "Novo",
@@ -324,8 +448,8 @@
     "Explore features"
   ],
   [
-    "DDNet 20.2.1 · Cliente customizado",
-    "DDNet 20.2.1 · Custom client"
+    "DDNet 20.3 · Cliente customizado",
+    "DDNet 20.3 · Custom client"
   ],
   [
     "Leve sua",
@@ -340,8 +464,8 @@
     "further."
   ],
   [
-    "Chat traduzido, chat de voz, modo foco e estatísticas de mapa em um cliente DDNet 20.2.1 — sem alterar o jogo, as regras ou o servidor.",
-    "Translated chat, voice chat, focus mode and map statistics in a DDNet 20.2.1 client — without changing the game, the rules or the server."
+    "Chat traduzido, chat de voz, modo foco e estatísticas de mapa em um cliente DDNet 20.3 — sem alterar o jogo, as regras ou o servidor.",
+    "Translated chat, voice chat, focus mode and map statistics in a DDNet 20.3 client — without changing the game, the rules or the server."
   ],
   [
     "Versão",
@@ -392,8 +516,8 @@
     "Nothing that changes the game."
   ],
   [
-    "Recursos reais da versão 1.2.0, organizados por área. Tudo opcional, pensado para melhorar a experiência sem mudar as regras do DDNet.",
-    "Real features from version 1.2.0, organized by area. All optional, built to improve the experience without changing DDNet's rules."
+    "Recursos reais da versão 1.5.1, organizados por área. Tudo opcional, pensado para melhorar a experiência sem mudar as regras do DDNet.",
+    "Real features from version 1.5.1, organized by area. All optional, built to improve the experience without changing DDNet's rules."
   ],
   [
     "Todos",
@@ -572,8 +696,8 @@
     "in action."
   ],
   [
-    "Capturas reais da nova versão do SAGUAS Client, com o visual em verde, azul e amarelo. Clique em qualquer imagem para ampliar e navegar pela galeria.",
-    "Real screenshots of the new SAGUAS Client version, with its green, blue and yellow look. Click any image to enlarge and browse the gallery."
+    "Capturas reais do SAGUAS Client, feitas na versão 1.2.0. Clique em qualquer imagem para ampliar e navegar pela galeria.",
+    "Real screenshots of SAGUAS Client, taken on version 1.2.0. Click any image to enlarge and browse the gallery."
   ],
   [
     "Todas",
@@ -624,8 +748,8 @@
     "Room for gameplay clips"
   ],
   [
-    "Área pronta para receber vídeos oficiais do SAGUAS Client diretamente na página. A galeria acima reúne capturas reais da nova versão do SAGUAS Client.",
-    "A space ready for official SAGUAS Client videos right on the page. The gallery above collects real screenshots of the new SAGUAS Client version."
+    "Área pronta para receber vídeos oficiais do SAGUAS Client diretamente na página. A galeria acima reúne capturas reais do SAGUAS Client.",
+    "A space ready for official SAGUAS Client videos right on the page. The gallery above collects real screenshots of SAGUAS Client."
   ],
   [
     "Em breve",
@@ -648,8 +772,8 @@
     "into the game?"
   ],
   [
-    "Baixe o pacote portátil do SAGUAS Client 1.2.0, extraia e execute DDNet.exe. Sem instalador — suas configurações e dados ficam guardados na sua pasta de usuário.",
-    "Download the portable SAGUAS Client 1.2.0 package, extract it and run DDNet.exe. No installer — your settings and data stay in your user folder."
+    "Baixe o pacote portátil do SAGUAS Client 1.5.1, extraia e execute DDNet.exe. Sem instalador — suas configurações e dados ficam guardados na sua pasta de usuário.",
+    "Download the portable SAGUAS Client 1.5.1 package, extract it and run DDNet.exe. No installer — your settings and data stay in your user folder."
   ],
   [
     "Ver histórico",
@@ -720,8 +844,8 @@
     "asked questions."
   ],
   [
-    "O básico sobre instalação, atualização, gratuidade e escopo do SAGUAS Client 1.2.0. Não achou a resposta? Fale com a gente pelo Discord, na seção",
-    "The basics about installing, updating, pricing and scope of SAGUAS Client 1.2.0. Can't find your answer? Talk to us on Discord, in the"
+    "O básico sobre instalação, atualização, gratuidade e escopo do SAGUAS Client 1.5.1. Não achou a resposta? Fale com a gente pelo Discord, na seção",
+    "The basics about installing, updating, pricing and scope of SAGUAS Client 1.5.1. Can't find your answer? Talk to us on Discord, in the"
   ],
   [
     ".",
@@ -748,16 +872,16 @@
     "How do I update?"
   ],
   [
-    "Baixe o pacote mais recente e substitua os arquivos do jogo pelos novos. Suas configurações e estatísticas ficam na pasta de usuário do DDNet, fora da pasta do jogo, e não são apagadas. O SAGUAS Client 1.2.0 não tem atualização automática.",
-    "Download the latest package and replace the game files with the new ones. Your settings and statistics stay in the DDNet user folder, outside the game folder, and are not deleted. SAGUAS Client 1.2.0 has no automatic updates."
+    "Da 1.4.0 em diante o cliente se atualiza sozinho: deixe o jogo aberto no menu e ele baixa a versão nova. Dá para desligar em Configurações › Saguas › Perfil › Créditos. Vindo de uma versão mais antiga, baixe o pacote uma vez e substitua os arquivos do jogo. Suas configurações e estatísticas ficam na pasta de usuário do DDNet, fora da pasta do jogo, e não são apagadas.",
+    "From 1.4.0 on the client updates itself: leave the game open on the menu and it downloads the new version. It can be turned off in Settings › Saguas › Profile › Credits. Coming from an older version, download the package once and replace the game files. Your settings and statistics stay in the DDNet user folder, outside the game folder, and are not deleted."
   ],
   [
     "O cliente é gratuito?",
     "Is the client free?"
   ],
   [
-    "Sim. O SAGUAS Client é gratuito, sem mensalidade ou assinatura. A base DDNet 20.2.1 e o código do cliente seguem a licença zlib. O executável não tem assinatura digital nesta versão, então o Windows SmartScreen pode exibir um aviso ao abrir.",
-    "Yes. SAGUAS Client is free, with no subscription. The DDNet 20.2.1 base and the client code follow the zlib license. The executable is not digitally signed in this version, so Windows SmartScreen may show a warning when you open it."
+    "Sim. O SAGUAS Client é gratuito, sem mensalidade ou assinatura. A base DDNet 20.3 e o código do cliente seguem a licença zlib. O executável não tem assinatura digital nesta versão, então o Windows SmartScreen pode exibir um aviso ao abrir.",
+    "Yes. SAGUAS Client is free, with no subscription. The DDNet 20.3 base and the client code follow the zlib license. The executable is not digitally signed in this version, so Windows SmartScreen may show a warning when you open it."
   ],
   [
     "Quais funcionalidades estão disponíveis?",
@@ -848,16 +972,16 @@
     "Ask questions, report problems, share ideas and find people to play with."
   ],
   [
-    "Um cliente DDNet 20.2.1 feito no Brasil, com chat de voz, modo foco e estatísticas de mapa — sem alterar o jogo.",
-    "A DDNet 20.2.1 client made in Brazil, with voice chat, focus mode and map statistics — without changing the game."
+    "Um cliente DDNet 20.3 feito no Brasil, com chat de voz, modo foco e estatísticas de mapa — sem alterar o jogo.",
+    "A DDNet 20.3 client made in Brazil, with voice chat, focus mode and map statistics — without changing the game."
   ],
   [
     "Histórico",
     "Changelog"
   ],
   [
-    "© 2026 SAGUAS Client. Base DDNet 20.2.1 © DDNet Team · licença zlib. Projeto baseado em DDNet, não mantido pela equipe do DDNet. Créditos de referência: TClient e BestClient.",
-    "© 2026 SAGUAS Client. DDNet 20.2.1 base © DDNet Team · zlib license. Project based on DDNet, not maintained by the DDNet team. Reference credits: TClient and BestClient."
+    "© 2026 SAGUAS Client. Base DDNet 20.3 © DDNet Team · licença zlib. Projeto baseado em DDNet, não mantido pela equipe do DDNet. Créditos de referência: TClient e BestClient.",
+    "© 2026 SAGUAS Client. DDNet 20.3 base © DDNet Team · zlib license. Project based on DDNet, not maintained by the DDNet team. Reference credits: TClient and BestClient."
   ],
   [
     "Voltar ao topo",
@@ -876,8 +1000,8 @@
     "Next"
   ],
   [
-    "Base DDNet 20.2.1 · Etapas 0 a 7 concluídas",
-    "DDNet 20.2.1 base · Stages 0 to 7 complete"
+    "Base DDNet 20.3 · Etapas 0 a 7 concluídas",
+    "DDNet 20.3 base · Stages 0 to 7 complete"
   ],
   [
     "Estúdio de temas, notas, sincronização e kit de demos",
@@ -932,28 +1056,28 @@
     "Foundation"
   ],
   [
-    "Base DDNet 20.2.1 preparada para receber as modificações do SAGUAS Client.",
-    "DDNet 20.2.1 base prepared to receive the SAGUAS Client changes."
+    "Base DDNet 20.3 preparada para receber as modificações do SAGUAS Client.",
+    "DDNet 20.3 base prepared to receive the SAGUAS Client changes."
   ],
   [
     "Fora desta versão: chat de voz, mídia no chat, multimapas e minijogos.",
     "Not in this version: voice chat, chat media, multimapping and minigames."
   ],
   [
-    "SAGUAS Client — DDNet 20.2.1 customizado",
-    "SAGUAS Client — Custom DDNet 20.2.1"
+    "SAGUAS Client — DDNet 20.3 customizado",
+    "SAGUAS Client — Custom DDNet 20.3"
   ],
   [
-    "SAGUAS Client: cliente DDNet 20.2.1 com editor de HUD, temas, ferramentas de treino, novidades, galeria e download, customizado no Brasil. Sem alterar o jogo.",
-    "SAGUAS Client: a DDNet 20.2.1 client with HUD editor, themes, training tools, news, gallery and download, customized in Brazil. Without changing the game."
+    "SAGUAS Client: cliente DDNet 20.3 com editor de HUD, temas, ferramentas de treino, novidades, galeria e download, customizado no Brasil. Sem alterar o jogo.",
+    "SAGUAS Client: a DDNet 20.3 client with HUD editor, themes, training tools, news, gallery and download, customized in Brazil. Without changing the game."
   ],
   [
     "SAGUAS Client — Leve sua experiência DDNet mais longe.",
     "SAGUAS Client — Take your DDNet experience further."
   ],
   [
-    "Cliente DDNet 20.2.1 customizado: editor de HUD, estúdio de temas, Laboratório Sg, previsão de chegada e mais. Grátis para Windows x64.",
-    "Custom DDNet 20.2.1 client: HUD editor, Theme Studio, Sg Lab, finish prediction and more. Free for Windows x64."
+    "Cliente DDNet 20.3 customizado: editor de HUD, estúdio de temas, Laboratório Sg, previsão de chegada e mais. Grátis para Windows x64.",
+    "Custom DDNet 20.3 client: HUD editor, Theme Studio, Sg Lab, finish prediction and more. Free for Windows x64."
   ],
   [
     "SAGUAS Client — início",
